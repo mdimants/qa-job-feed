@@ -1,12 +1,12 @@
 {
  "generated": "2026-11-29",
- "total_jobs": 1211,
- "raw_found": 4782,
- "remote_jobs": 1111,
+ "total_jobs": 1209,
+ "raw_found": 4655,
+ "remote_jobs": 1109,
  "remote_share": 91.7,
  "new_last_7_days": 259,
- "companies": 820,
- "remote_companies": 762,
+ "companies": 819,
+ "remote_companies": 761,
  "categories": [
   [
    "QA Engineer",
@@ -42,7 +42,7 @@
   ],
   [
    "Junior QA Engineer",
-   26
+   25
   ],
   [
    "QA Lead",
@@ -68,7 +68,7 @@
  "seniority": [
   [
    "Mid-level",
-   728
+   727
   ],
   [
    "Senior",
@@ -80,13 +80,13 @@
   ],
   [
    "Junior",
-   53
+   52
   ]
  ],
  "job_types": [
   [
    "fulltime",
-   1008
+   1007
   ],
   [
    "contract",
@@ -98,7 +98,7 @@
   ],
   [
    "internship",
-   12
+   11
   ],
   [
    "temporary",
@@ -107,7 +107,7 @@
  ],
  "salary_disclosed_share": 19.2,
  "salary_overall": {
-  "n": 232,
+  "n": 231,
   "p25": 82000.0,
   "median": 110000.0,
   "p75": 135000.0
@@ -194,23 +194,23 @@
    "p75": 132000.0
   },
   "Junior": {
-   "n": 14,
-   "p25": 60000.0,
-   "median": 80000.0,
+   "n": 13,
+   "p25": 65000.0,
+   "median": 85000.0,
    "p75": 98000.0
   }
  },
- "jobs_with_description": 1174,
+ "jobs_with_description": 1172,
  "tools": [
   [
    "Selenium",
    341,
-   29.0
+   29.1
   ],
   [
    "Playwright",
    307,
-   26.1
+   26.2
   ],
   [
    "SQL",
@@ -220,17 +220,17 @@
   [
    "Jira",
    281,
-   23.9
+   24.0
   ],
   [
    "Postman",
    240,
-   20.4
+   20.5
   ],
   [
    "Cypress",
    201,
-   17.1
+   17.2
   ],
   [
    "AWS",
@@ -240,17 +240,22 @@
   [
    "Jenkins",
    153,
-   13.0
+   13.1
   ],
   [
    "AI / LLM testing",
-   153,
+   152,
    13.0
   ],
   [
    "Docker",
    130,
    11.1
+  ],
+  [
+   "JMeter",
+   128,
+   10.9
   ],
   [
    "JMeter",
@@ -327,7 +332,7 @@
   [
    "JavaScript",
    254,
-   21.6
+   21.7
   ],
   [
    "Java",
@@ -368,7 +373,7 @@
  "countries": [
   [
    "United States",
-   402
+   401
   ],
   [
    "India",
@@ -479,11 +484,11 @@
    4
   ],
   [
-   "Italy",
+   "Hungary",
    4
   ],
   [
-   "Hungary",
+   "Italy",
    4
   ]
  ],
@@ -519,21 +524,6 @@
    "median_salary_usd": null
   },
   {
-   "company": "CACI International",
-   "remote_jobs": 10,
-   "url": "",
-   "logo": "https://cdn-images.himalayas.app/3dlhn0q4j5q3ax2oqnoh9nstwpza",
-   "example_titles": [
-    "NeoLoad Performance Test Engineer",
-    "SAP SCM Software Test Engineer",
-    "Data Test Engineer"
-   ],
-   "where": [
-    "United States"
-   ],
-   "median_salary_usd": 117000.0
-  },
-  {
    "company": "Flosum",
    "remote_jobs": 10,
    "url": "",
@@ -563,6 +553,21 @@
     "United States"
    ],
    "median_salary_usd": 184000.0
+  },
+  {
+   "company": "CACI International",
+   "remote_jobs": 9,
+   "url": "",
+   "logo": "https://cdn-images.himalayas.app/3dlhn0q4j5q3ax2oqnoh9nstwpza",
+   "example_titles": [
+    "NeoLoad Performance Test Engineer",
+    "SAP SCM Software Test Engineer",
+    "Data Test Engineer"
+   ],
+   "where": [
+    "United States"
+   ],
+   "median_salary_usd": 117000.0
   },
   {
    "company": "Veeva Systems",
