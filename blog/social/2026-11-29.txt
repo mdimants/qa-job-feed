@@ -1,0 +1,15 @@
+73% of QA job descriptions mention test automation. Only 19% mention manual testing.
+
+We read 1,117 open QA job posts to see what employers want on a resume:
+- Selenium appears in 29% of posts, Playwright in 26%, SQL and Jira in about 24% each.
+- CI/CD shows up in 41% and API testing in 39%, so a UI-only resume looks narrow.
+- The median experience requirement is 4 years. The most common minimums are 5 and 3 years.
+- ISTQB is mentioned in fewer than 1 in 10 posts. Named tools and real results matter more.
+
+The article also covers how to structure each section, how to write bullets with numbers and the mistakes that cost interviews.
+
+What is the one line on your QA resume that gets the most questions in interviews?
+
+Full article: https://www.qajobboard.com/blog/qa-engineer-resume-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #QAResume

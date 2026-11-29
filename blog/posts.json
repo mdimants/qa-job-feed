@@ -5,10 +5,10 @@
   "excerpt": "We analysed every QA job post with a published salary. Median pay, ranges by seniority and role, and what pushes a QA salary up.",
   "tags": "salary, qa engineer, sdet, career",
   "meta_title": "QA Engineer Salary 2026: $110k Median (Real Job Post Data)",
-  "meta_description": "QA engineer salaries in 2026 from real job posts: $110k median, SDET $121k, junior $84k. Pay by seniority and role, updated November 2026.",
+  "meta_description": "QA engineer salaries in 2026 from real job posts: $110k median, SDET $121k, junior $85k. Pay by seniority and role, updated November 29.",
   "published": "2026-11-05",
   "jb_id": 3009,
-  "updated": "2026-11-15"
+  "updated": "2026-11-29"
  },
  {
   "slug": "most-in-demand-qa-automation-tools-2026",
@@ -334,5 +334,14 @@
   "meta_description": "SDET jobs pay a median $121k vs $98k for QA engineers. Compare skills, tools, seniority and demand from 1,204 real QA job posts.",
   "published": "2026-11-28",
   "jb_id": 3163
+ },
+ {
+  "slug": "qa-engineer-resume-2026",
+  "title": "How to Write a QA Engineer Resume That Gets Interviews (2026)",
+  "excerpt": "We read 1,117 QA job descriptions to see what employers ask for: automation in 73%, a median of 4 years' experience, and the tools to name on your resume.",
+  "tags": "resume, cv, qa engineer, career",
+  "meta_title": "QA Engineer Resume 2026: What 1,100+ Job Posts Ask For",
+  "meta_description": "What to put on a QA engineer resume, from 1,117 job posts: automation in 73%, Selenium 29%, Playwright 26%, median 4 years. Structure, examples, FAQ.",
+  "published": "2026-11-29"
  }
 ]

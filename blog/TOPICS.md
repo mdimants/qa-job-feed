@@ -54,7 +54,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] Playwright vs Selenium vs Cypress: What Employers Ask For in 2026 — 2026-11-17, /blog/playwright-vs-selenium-vs-cypress-2026
 - [ ] Manual QA Tester Jobs in 2026: Is Manual Testing Still Hiring?
 - [x] QA Automation Engineer Interview Questions (with Answers) — 2026-11-15, /blog/qa-automation-engineer-interview-questions
-- [ ] How to Write a QA Engineer Resume That Gets Interviews
+- [x] How to Write a QA Engineer Resume That Gets Interviews — 2026-11-29, /blog/qa-engineer-resume-2026 (svētdienā atjaunots arī /blog/qa-engineer-salary-2026)
 - [ ] QA Lead vs Test Manager: Responsibilities and Pay
 - [x] Performance Testing Jobs: k6, JMeter and Gatling Demand — 2026-11-24, /blog/performance-testing-jobs-2026
 - [x] Mobile QA Jobs: Appium, Detox, XCUITest and Espresso — 2026-11-27, /blog/mobile-qa-jobs-2026
