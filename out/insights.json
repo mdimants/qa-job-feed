@@ -1,16 +1,16 @@
 {
  "generated": "2026-11-29",
- "total_jobs": 1209,
- "raw_found": 4655,
- "remote_jobs": 1109,
- "remote_share": 91.7,
- "new_last_7_days": 259,
- "companies": 819,
- "remote_companies": 761,
+ "total_jobs": 1225,
+ "raw_found": 5431,
+ "remote_jobs": 1124,
+ "remote_share": 91.8,
+ "new_last_7_days": 264,
+ "companies": 828,
+ "remote_companies": 770,
  "categories": [
   [
    "QA Engineer",
-   340
+   343
   ],
   [
    "QA Automation Engineer",
@@ -18,11 +18,11 @@
   ],
   [
    "Senior QA Engineer",
-   141
+   147
   ],
   [
    "Software Tester",
-   136
+   140
   ],
   [
    "QA Analyst",
@@ -42,18 +42,18 @@
   ],
   [
    "Junior QA Engineer",
-   25
+   26
   ],
   [
    "QA Lead",
    24
   ],
   [
-   "Test Manager",
-   23
+   "Performance Tester",
+   24
   ],
   [
-   "Performance Tester",
+   "Test Manager",
    23
   ],
   [
@@ -68,15 +68,15 @@
  "seniority": [
   [
    "Mid-level",
-   727
+   732
   ],
   [
    "Senior",
-   251
+   254
   ],
   [
    "Lead / Manager",
-   179
+   186
   ],
   [
    "Junior",
@@ -86,11 +86,11 @@
  "job_types": [
   [
    "fulltime",
-   1007
+   1020
   ],
   [
    "contract",
-   167
+   169
   ],
   [
    "parttime",
@@ -105,9 +105,9 @@
    7
   ]
  ],
- "salary_disclosed_share": 19.2,
+ "salary_disclosed_share": 19.3,
  "salary_overall": {
-  "n": 231,
+  "n": 237,
   "p25": 82000.0,
   "median": 110000.0,
   "p75": 135000.0
@@ -156,10 +156,10 @@
    "p75": 140000.0
   },
   "Software Tester": {
-   "n": 23,
-   "p25": 59000.0,
-   "median": 100000.0,
-   "p75": 118000.0
+   "n": 24,
+   "p25": 60000.0,
+   "median": 105000.0,
+   "p75": 119000.0
   },
   "Test Manager": {
    "n": 11,
@@ -168,10 +168,10 @@
    "p75": 182000.0
   },
   "Senior QA Engineer": {
-   "n": 37,
+   "n": 41,
    "p25": 115000.0,
    "median": 128000.0,
-   "p75": 146000.0
+   "p75": 162000.0
   }
  },
  "salary_by_seniority": {
@@ -182,10 +182,10 @@
    "p75": 117000.0
   },
   "Lead / Manager": {
-   "n": 59,
-   "p25": 98000.0,
-   "median": 137000.0,
-   "p75": 161000.0
+   "n": 64,
+   "p25": 102000.0,
+   "median": 139000.0,
+   "p75": 162000.0
   },
   "Senior": {
    "n": 45,
@@ -200,102 +200,97 @@
    "p75": 98000.0
   }
  },
- "jobs_with_description": 1172,
+ "jobs_with_description": 1188,
  "tools": [
   [
    "Selenium",
-   341,
-   29.1
+   342,
+   28.8
   ],
   [
    "Playwright",
    307,
-   26.2
+   25.8
   ],
   [
    "SQL",
-   285,
-   24.3
+   287,
+   24.2
   ],
   [
    "Jira",
    281,
-   24.0
+   23.7
   ],
   [
    "Postman",
    240,
-   20.5
+   20.2
   ],
   [
    "Cypress",
    201,
-   17.2
+   16.9
   ],
   [
    "AWS",
    164,
-   14.0
+   13.8
+  ],
+  [
+   "AI / LLM testing",
+   154,
+   13.0
   ],
   [
    "Jenkins",
    153,
-   13.1
-  ],
-  [
-   "AI / LLM testing",
-   152,
-   13.0
+   12.9
   ],
   [
    "Docker",
    130,
-   11.1
-  ],
-  [
-   "JMeter",
-   128,
    10.9
   ],
   [
    "JMeter",
    128,
-   10.9
+   10.8
   ],
   [
    "GitHub Actions",
-   122,
+   123,
    10.4
   ],
   [
    "REST Assured",
    101,
-   8.6
+   8.5
   ],
   [
    "Kubernetes",
    94,
-   8.0
+   7.9
   ],
   [
    "Appium",
    94,
-   8.0
+   7.9
   ],
   [
    "Cucumber/BDD",
    93,
-   7.9
+   7.8
   ],
   [
    "TestRail",
    91,
-   7.8
+   7.7
   ],
   [
    "k6",
    73,
-   6.2
+   6.1
   ],
   [
    "Gatling",
@@ -326,28 +321,28 @@
  "languages": [
   [
    "Python",
-   285,
-   24.3
+   287,
+   24.2
   ],
   [
    "JavaScript",
    254,
-   21.7
+   21.4
   ],
   [
    "Java",
-   229,
-   19.5
+   230,
+   19.4
   ],
   [
    "TypeScript",
    187,
-   15.9
+   15.7
   ],
   [
    "C#",
-   91,
-   7.8
+   92,
+   7.7
   ],
   [
    "Kotlin",
@@ -373,7 +368,7 @@
  "countries": [
   [
    "United States",
-   401
+   412
   ],
   [
    "India",
@@ -393,7 +388,7 @@
   ],
   [
    "United Kingdom",
-   32
+   33
   ],
   [
    "Mexico",
@@ -405,7 +400,7 @@
   ],
   [
    "Germany",
-   26
+   27
   ],
   [
    "Spain",
@@ -428,6 +423,10 @@
    13
   ],
   [
+   "Egypt",
+   13
+  ],
+  [
    "Pakistan",
    12
   ],
@@ -437,10 +436,6 @@
   ],
   [
    "Argentina",
-   12
-  ],
-  [
-   "Egypt",
    12
   ],
   [
@@ -726,6 +721,22 @@
    "median_salary_usd": 120000.0
   },
   {
+   "company": "Welo Global",
+   "remote_jobs": 5,
+   "url": "",
+   "logo": "https://cdn-images.himalayas.app/qm45ge9z7ovif6tgv4leq7re76kc",
+   "example_titles": [
+    "Maps Quality Tester- English (Austin)",
+    "Crux - Video and Audio QA - French (France)",
+    "Crux - Video and Audio QA - Indonesian (Indonesia)"
+   ],
+   "where": [
+    "United States",
+    "France"
+   ],
+   "median_salary_usd": null
+  },
+  {
    "company": "Upgrade",
    "remote_jobs": 5,
    "url": "",
@@ -804,20 +815,20 @@
    "median_salary_usd": 34000.0
   },
   {
-   "company": "Welo Global",
+   "company": "micro1",
    "remote_jobs": 4,
    "url": "",
-   "logo": "https://cdn-images.himalayas.app/qm45ge9z7ovif6tgv4leq7re76kc",
+   "logo": "https://cdn-images.himalayas.app/91oa56akgt3qjqc1nh3uoruub40c",
    "example_titles": [
-    "Crux - Video and Audio QA - French (France)",
-    "Crux - Video and Audio QA - English (US)",
-    "Crux - Video and Audio QA - German (Germany)"
+    "AI Product Tester (Consumer Safety & Security)",
+    "Electronics Assembly Quality Engineer",
+    "Dimensional Metrology Quality Engineer"
    ],
    "where": [
-    "France",
-    "United States"
+    "United States",
+    "Worldwide"
    ],
-   "median_salary_usd": null
+   "median_salary_usd": 330000.0
   },
   {
    "company": "General Dynamics Information Technology",
@@ -1318,8 +1329,8 @@
    "url": "",
    "logo": "https://cdn-images.himalayas.app/19vp1tj2hiu3u6c0ayy4u95l8ca4",
    "example_titles": [
-    "Tester",
     "Quality Manager & Automation Tester",
+    "Tester",
     "Quality Engineer"
    ],
    "where": [
@@ -1406,20 +1417,33 @@
    "median_salary_usd": null
   },
   {
-   "company": "micro1",
+   "company": "Softtest pays",
    "remote_jobs": 3,
    "url": "",
-   "logo": "https://cdn-images.himalayas.app/91oa56akgt3qjqc1nh3uoruub40c",
+   "logo": "",
    "example_titles": [
-    "Dimensional Metrology Quality Engineer",
-    "Electronics Assembly Quality Engineer",
-    "Member of Technical Staff, Quality Engineering"
+    "Test Engineer",
+    "Workday Testers",
+    "Software Tester"
    ],
    "where": [
-    "Worldwide",
-    "United States"
+    "Australia"
    ],
-   "median_salary_usd": 330000.0
+   "median_salary_usd": null
+  },
+  {
+   "company": "SPD Technology",
+   "remote_jobs": 2,
+   "url": "",
+   "logo": "https://cdn-images.himalayas.app/9b1jau9pbhsywjotxvzhh93ha6c9",
+   "example_titles": [
+    "Senior Test Automation Engineer - Hardware-in-the-Loop (HIL) Verification",
+    "Senior QA Automation Engineer (6 month contract)"
+   ],
+   "where": [
+    "Ukraine"
+   ],
+   "median_salary_usd": null
   },
   {
    "company": "Softtest pays",
@@ -1662,6 +1686,20 @@
     "United States"
    ],
    "median_salary_usd": 134000.0
+  },
+  {
+   "company": "Forbes",
+   "remote_jobs": 2,
+   "url": "",
+   "logo": "https://cdn-images.himalayas.app/slpidjuvxaj4m1xkcnvxb1xxxehi",
+   "example_titles": [
+    "Product Testing Lead",
+    "Product Tester, Health"
+   ],
+   "where": [
+    "United States"
+   ],
+   "median_salary_usd": null
   },
   {
    "company": "PM Consulting",
@@ -2253,6 +2291,21 @@
    "median_salary_usd": null
   },
   {
+   "company": "Metasource",
+   "remote_jobs": 2,
+   "url": "",
+   "logo": "",
+   "example_titles": [
+    "Quality Assurance Manager (Toy/ Garment/ Footwear - Remote)",
+    "QA/QC Manager (Garment/Footwear/Toys - Bangladesh)"
+   ],
+   "where": [
+    "Vietnam",
+    "Bangladesh"
+   ],
+   "median_salary_usd": null
+  },
+  {
    "company": "PLATO",
    "remote_jobs": 2,
    "url": "",
@@ -2314,8 +2367,8 @@
    "url": "",
    "logo": "https://cdn-images.himalayas.app/vugic74mj0xq2xp9missgijjjfii",
    "example_titles": [
-    "Quality Engineer (SDET)",
-    "Platform Quality Engineer"
+    "Platform Quality Engineer",
+    "Quality Engineer (SDET)"
    ],
    "where": [
     "United Kingdom"
@@ -2660,45 +2713,6 @@
     "Worldwide"
    ],
    "median_salary_usd": null
-  },
-  {
-   "company": "McGraw Hill",
-   "remote_jobs": 1,
-   "url": "",
-   "logo": "",
-   "example_titles": [
-    "QA Automation Test Analyst"
-   ],
-   "where": [
-    "India"
-   ],
-   "median_salary_usd": null
-  },
-  {
-   "company": "Compass UOL",
-   "remote_jobs": 1,
-   "url": "",
-   "logo": "https://cdn-images.himalayas.app/f0hl3q6mc0gxiv4obosl9b12zp90",
-   "example_titles": [
-    "QA Test Automation | Mid"
-   ],
-   "where": [
-    "Brazil"
-   ],
-   "median_salary_usd": null
-  },
-  {
-   "company": "Leidos",
-   "remote_jobs": 1,
-   "url": "",
-   "logo": "https://cdn-images.himalayas.app/xvs9cfj7xl5w40ttgh25x1hxg46b",
-   "example_titles": [
-    "Test Engineer"
-   ],
-   "where": [
-    "United Kingdom"
-   ],
-   "median_salary_usd": 65000.0
   }
  ],
  "sources_errors": 0
