@@ -1,20 +1,20 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "posts": [
     {
       "time_utc": "06:00",
       "type": "remote_roundup",
-      "text": "🌍 New remote QA jobs today\n\n▪️ Software Test Engineer – SwissPeak Partners GmbH · Remote (Worldwide)\n▪️ Automation Test Engineer (f/m/d) – Black Semiconductor · Remote (Germany)\n▪️ LQA Game Tester (European Spanish) - Freelance Remote – Side · Remote (Portugal)\n▪️ Email Developer & QA Specialist – Imprint · Remote (USA) · 150,000–180,000 USD/year\n▪️ Sr. Security Engineer (Penetration Testing) – CertiK · Remote (USA)\n▪️ Quality Engineer - Automation – InfoTrust · Remote (India)\n\nAll remote QA, SDET and testing jobs:\nhttps://www.qajobboard.com/s/remote-jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #RemoteJobs"
+      "text": "🌍 New remote QA jobs today\n\n▪️ Manual QA Engineer (Mid-Level) – Sedona Digital · Remote (Serbia)\n▪️ Implementation QA Specialist – Clariti · Remote (Canada) · 88,000–110,000 CAD/year\n▪️ Quality Assurance Data Analyst – Paradigm Information Services, Inc. · Remote (USA) · 33–38 USD/year\n▪️ Middle QA Automation Engineer – Akvelon · Remote (Serbia)\n▪️ Penetration Tester - Poland – Cognisys · Remote (Poland) · 90,000–230,000 PLN/year\n▪️ Senior Test Automation Engineer – SWBC · Remote (USA)\n\nAll remote QA, SDET and testing jobs:\nhttps://www.qajobboard.com/s/remote-jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #RemoteJobs"
     },
     {
       "time_utc": "10:30",
       "type": "job_of_the_day",
-      "text": "🔥 QA job of the day\n\nSenior Test Automation Engineer I (SDET)\n🏢 iRhythm\n📍 Remote (USA)\n💰 115,000–149,000 USD/year\n\nApply here 👇\nhttps://www.qajobboard.com/jobs/senior-test-automation-engineer-i-sdet-d529393f\n\nKnow someone who would fit? Tag them in the comments.\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
+      "text": "🔥 QA job of the day\n\nSoftware Test Engineer\n🏢 Peraton\n📍 Remote (USA)\n💰 80,000–128,000 USD/year\n\nApply here 👇\nhttps://www.qajobboard.com/jobs/software-test-engineer-eb7bb115\n\nKnow someone who would fit? Tag them in the comments.\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
     },
     {
       "time_utc": "15:30",
       "type": "theme",
-      "text": "📊 QA job market this week\n\n160 new QA and testing jobs on QA Job Board\n112 of them remote\n\nMost hiring:\n▪️ Testlio (9)\n▪️ Bosch Group (4)\n▪️ Endava (3)\n▪️ Humana (3)\n▪️ SwissPeak Partners GmbH (2)\n\nMost wanted roles:\n▪️ QA Engineer (44)\n▪️ Software Tester (23)\n▪️ QA Automation Engineer (22)\n\nSee all: https://www.qajobboard.com/jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
+      "text": "💡 QA career tip: AI in QA\n\nTeams use AI to write test ideas, generate data and draft test code. The skill companies pay for is judging the output: is the test meaningful, does it really check the requirement?\n\nWhat would you add? 👇\n\nNew QA jobs every day: https://www.qajobboard.com/jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #CareerTips"
     }
   ]
 }
