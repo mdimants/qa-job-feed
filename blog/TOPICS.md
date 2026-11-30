@@ -61,7 +61,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] API Testing Skills Employers Want (Postman, REST Assured) — 2026-11-27, /blog/api-testing-jobs-2026
 - [ ] Python vs Java vs TypeScript for Test Automation Jobs
 - [x] QA Jobs in India: Remote Roles You Can Apply For — 2026-11-26, /blog/qa-jobs-in-india-2026
-- [ ] QA Jobs in Europe: Countries With the Most Openings
+- [x] QA Jobs in Europe: Countries With the Most Openings — 2026-11-30, /blog/qa-jobs-in-europe-2026 (prioritāšu saraksts izsmelts; junior Europe un Baltics joprojām <15)
 - [x] QA Jobs in the United States: Salaries and Remote Options — 2026-11-26, /blog/qa-jobs-in-the-united-states-2026
 - [ ] QA Jobs in the UK: Salary Ranges and Top Employers
 - [ ] QA Jobs in Germany (English-Speaking Roles)
