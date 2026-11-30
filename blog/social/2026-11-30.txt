@@ -1,0 +1,15 @@
+Poland has more open QA jobs than any other country in Europe: 63 right now, from 49 different employers.
+
+We counted 412 QA and testing jobs open to candidates in Europe, from 257 companies:
+- Poland 63, United Kingdom 44, Germany 33, Ukraine 30
+- Playwright beats Selenium in Europe (26.5% vs 23.3% of descriptions), while Selenium still leads on the whole board
+- 22% of European roles are contracts, most of them in Poland, Ukraine and Serbia
+- Only 10 of the 412 titles are junior, intern or graduate roles
+
+Greece has 14 jobs, but 13 come from one company. Count employers, not just jobs.
+
+Which European country would you pick for your next QA role, and why?
+
+Full article: https://www.qajobboard.com/blog/qa-jobs-in-europe-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #RemoteJobsEurope
