@@ -364,5 +364,14 @@
   "meta_description": "Python appears in 25.2% of QA job posts, Java 19.8%, TypeScript 16.4%. Framework pairs, salaries and remote share by language, from real QA job data.",
   "published": "2026-11-30",
   "jb_id": 3179
+ },
+ {
+  "slug": "qa-jobs-in-the-uk-2026",
+  "title": "QA Jobs in the UK (2026): Remote Roles, Pay and Top Employers",
+  "excerpt": "75 open QA jobs in the UK from 60 employers: 41 remote UK-only roles, salary examples from GBP 40,000 to 90,200, and the skills UK employers ask for.",
+  "tags": "uk, united kingdom, qa jobs, remote, penetration testing, ir35",
+  "meta_title": "QA Jobs in the UK 2026: Remote Roles, Pay, Employers",
+  "meta_description": "75 open QA jobs in the UK from 60 employers. 41 are remote UK-only, pay examples GBP 40k to 90k, and the CI/CD, API and Python skills employers want.",
+  "published": "2026-12-02"
  }
 ]

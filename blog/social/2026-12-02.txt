@@ -1,0 +1,15 @@
+The UK has 75 open QA jobs right now, from 60 employers, and not one title says junior.
+
+What we found in the UK listings:
+- 41 of the 75 are remote, but almost all are UK-only and need an existing right to work
+- Only 4 ads publish a yearly salary, from GBP 40,000 to GBP 90,200
+- CI/CD (36 ads) and API testing (30) are named far more often than Selenium (9) or Playwright (7)
+- 6 roles are penetration testing jobs, a big share of the security testing work on the whole board
+
+Contracts quote day rates around GBP 400 to 500, mostly outside IR35.
+
+If you test in the UK, what matters more to you in a new role: remote, pay transparency or IR35 status?
+
+Full article: https://www.qajobboard.com/blog/qa-jobs-in-the-uk-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #UKJobs
