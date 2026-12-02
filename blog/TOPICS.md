@@ -67,7 +67,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [ ] QA Jobs in Germany (English-Speaking Roles)
 - [ ] QA Jobs in Poland, Romania and Ukraine
 - [x] QA Jobs in Latin America for Remote US Companies — 2026-11-26, /blog/qa-jobs-in-latin-america-2026
-- [ ] Testing AI and LLM Features: The New QA Skill
+- [x] Testing AI and LLM Features: The New QA Skill — 2026-12-02, /blog/ai-testing-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts)
 - [x] How to Hire a QA Engineer in 2026 (Guide for Startups) — 2026-11-06, /blog/how-to-hire-a-qa-engineer-2026
 - [x] How Much Does a QA Engineer Cost? Salary Benchmarks for Employers — 2026-11-27, /blog/qa-engineer-cost-salary-benchmarks-2026
 - [x] Best QA Job Boards in 2026 (job seekers + employers) — 2026-11-15, /blog/best-qa-job-boards-2026
