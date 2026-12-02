@@ -74,5 +74,5 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [ ] QA Portfolio Projects That Get You Hired
 - [ ] ISTQB in 2026: Is QA Certification Still Worth It?
 - [ ] Penetration Tester Jobs: Skills and Salary
-- [ ] Contract vs Full-Time QA Jobs
+- [x] Contract vs Full-Time QA Jobs — 2026-12-02, /blog/contract-vs-full-time-qa-jobs-2026 (trešā kārta; prioritāšu saraksts izsmelts)
 - [ ] Questions to Ask in a QA Interview
