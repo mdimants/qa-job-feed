@@ -76,4 +76,5 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [ ] Penetration Tester Jobs: Skills and Salary — 2026-12-03 izlaists: tikai 8 darbi (<15)
 - [x] QA Jobs in the Philippines: Remote Software Testing Roles (→ /s/philippines-jobs; jauna tēma, ceturtdienas remote ritms) — 2026-12-03, /blog/qa-jobs-in-the-philippines-2026 (otrā kārta; prioritāšu saraksts izsmelts)
 - [x] Contract vs Full-Time QA Jobs — 2026-12-02, /blog/contract-vs-full-time-qa-jobs-2026 (trešā kārta; prioritāšu saraksts izsmelts)
+- [x] QA Analyst Jobs in 2026: Salary, Skills and Who's Hiring (→ /s/qa-analyst-jobs; jauna lomas tēma) — 2026-12-03, /blog/qa-analyst-jobs-2026 (trešā kārta, publicēts 4.12. naktī, jo palaišana aizkavējās; prioritāšu saraksts izsmelts)
 - [ ] Questions to Ask in a QA Interview
