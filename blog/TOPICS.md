@@ -72,7 +72,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] How Much Does a QA Engineer Cost? Salary Benchmarks for Employers — 2026-11-27, /blog/qa-engineer-cost-salary-benchmarks-2026
 - [x] Best QA Job Boards in 2026 (job seekers + employers) — 2026-11-15, /blog/best-qa-job-boards-2026
 - [ ] QA Portfolio Projects That Get You Hired
-- [ ] ISTQB in 2026: Is QA Certification Still Worth It?
+- [x] ISTQB in 2026: Is QA Certification Still Worth It? — 2026-12-03, /blog/istqb-certification-worth-it-2026 (prioritāšu saraksts izsmelts; ceturtdienas remote tēmu nav, kas nedublētu esošos)
 - [ ] Penetration Tester Jobs: Skills and Salary
 - [x] Contract vs Full-Time QA Jobs — 2026-12-02, /blog/contract-vs-full-time-qa-jobs-2026 (trešā kārta; prioritāšu saraksts izsmelts)
 - [ ] Questions to Ask in a QA Interview

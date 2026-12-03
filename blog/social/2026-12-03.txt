@@ -1,0 +1,15 @@
+Only 11.6% of QA job listings mention ISTQB. Most of them call it "a plus".
+
+What we found in 2,337 described QA listings:
+- 108 of the 272 ISTQB mentions say preferred, a plus or nice to have; only 8 say required
+- One in three test manager listings names ISTQB, but only 5.8% of SDET listings do
+- About a quarter of QA listings in Poland and Germany mention it, against 8.3% in the US
+- No pay premium in the ads: $110,000 median for ISTQB listings vs $117,600 for the rest
+
+If you are aiming at automation roles, a public test project still beats a certificate.
+
+Did ISTQB ever help you get a QA job, or did nobody ask?
+
+Full article: https://www.qajobboard.com/blog/istqb-certification-worth-it-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #ISTQB
