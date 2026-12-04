@@ -89,4 +89,4 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [ ] QA Jobs in Mexico and Colombia (→ /s/mexico-jobs) — pārbaudīt ≥15, nepārklāt ar Latin America
 - [ ] Selenium Jobs in 2026: Still the Most Requested Tool? (→ /jobs?q=selenium)
 - [ ] JMeter and Load Testing Interview Questions
-- [ ] Senior QA Engineer Jobs: Pay and What Seniors Are Expected to Do (→ /s/senior-qa-engineer-jobs)
+- [x] Senior QA Engineer Jobs: Pay and What Seniors Are Expected to Do (→ /s/senior-qa-engineer-jobs) — 2026-12-04, /blog/senior-qa-engineer-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts, lomas tēma nepārklājas ar rīta darba devēju rakstu)
