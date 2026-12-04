@@ -78,3 +78,15 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] Contract vs Full-Time QA Jobs — 2026-12-02, /blog/contract-vs-full-time-qa-jobs-2026 (trešā kārta; prioritāšu saraksts izsmelts)
 - [x] QA Analyst Jobs in 2026: Salary, Skills and Who's Hiring (→ /s/qa-analyst-jobs; jauna lomas tēma) — 2026-12-03, /blog/qa-analyst-jobs-2026 (trešā kārta, publicēts 4.12. naktī, jo palaišana aizkavējās; prioritāšu saraksts izsmelts)
 - [ ] Questions to Ask in a QA Interview
+- [x] Should You Put the Salary in a QA Job Post? What the Data Shows (darba devējiem, piektdienas ritms; jauna tēma) — 2026-12-04, /blog/salary-in-qa-job-posts-2026
+
+## Jaunas tēmas (pievienotas 2026-12-04; darba devēju tēmas bija izsmeltas)
+- [ ] How to Write a QA Engineer Job Description (template + tools employers name) — darba devējiem, nepārklāt ar how-to-hire
+- [ ] Hiring a Remote QA Engineer Abroad: Countries, Pay and Time Zones — darba devējiem
+- [ ] Contract QA Testers: Day Rates and When to Use Them — darba devējiem
+- [ ] QA Automation Take-Home Tasks: What to Ask Candidates — darba devējiem
+- [ ] QA Jobs in Brazil: Remote Roles for Brazilian Testers (→ /s/brazil-jobs) — pārbaudīt ≥15
+- [ ] QA Jobs in Mexico and Colombia (→ /s/mexico-jobs) — pārbaudīt ≥15, nepārklāt ar Latin America
+- [ ] Selenium Jobs in 2026: Still the Most Requested Tool? (→ /jobs?q=selenium)
+- [ ] JMeter and Load Testing Interview Questions
+- [ ] Senior QA Engineer Jobs: Pay and What Seniors Are Expected to Do (→ /s/senior-qa-engineer-jobs)
