@@ -81,7 +81,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] Should You Put the Salary in a QA Job Post? What the Data Shows (darba devējiem, piektdienas ritms; jauna tēma) — 2026-12-04, /blog/salary-in-qa-job-posts-2026
 
 ## Jaunas tēmas (pievienotas 2026-12-04; darba devēju tēmas bija izsmeltas)
-- [ ] How to Write a QA Engineer Job Description (template + tools employers name) — darba devējiem, nepārklāt ar how-to-hire
+- [x] How to Write a QA Engineer Job Description (template + tools employers name) — 2026-12-04, /blog/how-to-write-a-qa-engineer-job-description-2026 (trešā kārta; prioritāšu saraksts izsmelts, piektdienas darba devēju ritms; skaitļi no 1 642 aprakstiem, nepārklājas ar rīta algu rakstu)
 - [ ] Hiring a Remote QA Engineer Abroad: Countries, Pay and Time Zones — darba devējiem
 - [ ] Contract QA Testers: Day Rates and When to Use Them — darba devējiem
 - [ ] QA Automation Take-Home Tasks: What to Ask Candidates — darba devējiem
