@@ -1,0 +1,15 @@
+QA Job Board added 50 jobs this week. Contract roles grew by 52.
+
+Our weekly look at 1,254 open QA jobs from 805 companies:
+- Contract QA jobs went from 165 to 217, while full-time stayed at 1,004.
+- The median advertised salary rose to $112,000 (lead and manager roles: $139,000).
+- Brazil jumped from 29 to 49 jobs and passed Poland.
+- Only 16 of 159 new remote listings were open worldwide. Most were limited to one country.
+
+The article also lists 10 new QA jobs with published pay, from ERP testing to SDET and accessibility roles.
+
+Would you take a 6-month QA contract over a permanent role right now?
+
+Full article: https://www.qajobboard.com/blog/qa-jobs-weekly-2026-12-05
+
+#QA #SoftwareTesting #SDET #TestAutomation #QAJobs
