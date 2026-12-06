@@ -78,7 +78,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] QA Jobs in the Philippines: Remote Software Testing Roles (→ /s/philippines-jobs; jauna tēma, ceturtdienas remote ritms) — 2026-12-03, /blog/qa-jobs-in-the-philippines-2026 (otrā kārta; prioritāšu saraksts izsmelts)
 - [x] Contract vs Full-Time QA Jobs — 2026-12-02, /blog/contract-vs-full-time-qa-jobs-2026 (trešā kārta; prioritāšu saraksts izsmelts)
 - [x] QA Analyst Jobs in 2026: Salary, Skills and Who's Hiring (→ /s/qa-analyst-jobs; jauna lomas tēma) — 2026-12-03, /blog/qa-analyst-jobs-2026 (trešā kārta, publicēts 4.12. naktī, jo palaišana aizkavējās; prioritāšu saraksts izsmelts)
-- [ ] Questions to Ask in a QA Interview
+- [x] Questions to Ask in a QA Interview — 2026-12-06, /blog/questions-to-ask-in-a-qa-interview-2026 (trešā kārta; prioritāšu saraksts izsmelts, svētdienas intervijas ritms; skaitļi no 1 374 pēdējo 30 dienu aprakstiem, nepārklājas ar portfolio un Brazīlijas rakstiem)
 - [x] Should You Put the Salary in a QA Job Post? What the Data Shows (darba devējiem, piektdienas ritms; jauna tēma) — 2026-12-04, /blog/salary-in-qa-job-posts-2026
 
 ## Jaunas tēmas (pievienotas 2026-12-04; darba devēju tēmas bija izsmeltas)
