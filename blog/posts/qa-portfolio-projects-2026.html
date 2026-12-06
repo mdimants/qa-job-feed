@@ -1,0 +1,108 @@
+<p><em>Based on 1,190 open QA jobs on QA Job Board, December 2026.</em></p>
+
+<p>The QA portfolio projects that get you hired are the ones that copy what job posts actually ask for: a UI test suite in Selenium or Playwright, a set of API tests, a CI pipeline that runs them, and a clear written test plan with real bug reports. In today's snapshot, Selenium appears in 29.7% of QA job descriptions and Playwright in 26.2%, test plans or test cases are mentioned in 53.0% of posts, and CI/CD in 43.7%. A portfolio that shows all four tells a hiring manager you can do the job on day one.</p>
+
+<p>Few employers ask for a portfolio by name, so it will not replace your CV, but it gives you proof for every line on it. Below are five projects and what each one should contain.</p>
+
+<h2>What do QA job posts actually ask for?</h2>
+<p>We checked the 1,062 QA job descriptions in today's feed for the skills a portfolio can prove. These are the shares of posts that mention each one:</p>
+
+<table>
+<tr><th>Skill a portfolio can show</th><th>Share of QA job posts</th></tr>
+<tr><td>Test plans or test cases</td><td>53.0%</td></tr>
+<tr><td>Defects or bug reports</td><td>45.5%</td></tr>
+<tr><td>CI/CD or pipelines</td><td>43.7%</td></tr>
+<tr><td>SQL or databases</td><td>30.4%</td></tr>
+<tr><td>Git, GitHub or GitLab</td><td>27.1%</td></tr>
+<tr><td>API testing (named explicitly)</td><td>24.0%</td></tr>
+<tr><td>Mobile</td><td>21.4%</td></tr>
+<tr><td>Performance or load testing</td><td>20.1%</td></tr>
+<tr><td>Building or designing a test framework</td><td>12.2%</td></tr>
+<tr><td>Accessibility or WCAG</td><td>10.4%</td></tr>
+</table>
+
+<p>Two things stand out. The "boring" skills lead: test cases and defect reports come before any tool. And 147 posts (13.8%) ask for a UI automation tool, API testing and CI/CD in the same description. That combination is the closest thing QA hiring has to a standard job spec, and it is the backbone of the portfolio below.</p>
+
+<p>On the tool side, our daily statistics show which names to put in your repositories:</p>
+
+<table>
+<tr><th>Tool</th><th>Job posts</th><th>Share</th></tr>
+<tr><td>Selenium</td><td>340</td><td>29.7%</td></tr>
+<tr><td>Playwright</td><td>299</td><td>26.2%</td></tr>
+<tr><td>Jira</td><td>271</td><td>23.7%</td></tr>
+<tr><td>SQL</td><td>260</td><td>22.7%</td></tr>
+<tr><td>Postman</td><td>237</td><td>20.7%</td></tr>
+<tr><td>Cypress</td><td>207</td><td>18.1%</td></tr>
+<tr><td>Jenkins</td><td>140</td><td>12.2%</td></tr>
+<tr><td>GitHub Actions</td><td>111</td><td>9.7%</td></tr>
+</table>
+
+<p>For a deeper look at these tools, see <a href="https://www.qajobboard.com/blog/most-in-demand-qa-automation-tools-2026">the most in-demand QA automation tools in 2026</a>.</p>
+
+<h2>Project 1: A UI test suite for a real web app</h2>
+<p>This is the project most hiring managers will open first. Pick a public demo app built for testing practice and write 15 to 30 automated tests for a real user journey: sign up, log in, search, check out, handle an error.</p>
+<p>Choose the tool from the data, not from a tutorial. Selenium is still in the most posts, but Playwright is close behind and growing in newer listings. If you are starting from zero, Playwright with TypeScript or Python is the faster path; if you are targeting larger enterprise teams, Selenium with Java still matches more descriptions. Either way, show:</p>
+<ul>
+<li>A page object or similar structure, so tests do not repeat selectors.</li>
+<li>Stable waits instead of fixed sleeps.</li>
+<li>Test data that is created and cleaned up by the tests.</li>
+<li>A README that says what is covered and how to run it in one command.</li>
+</ul>
+<p>When it is done, look at the open roles that match it: <a href="https://www.qajobboard.com/jobs?q=playwright">browse Playwright jobs</a> or <a href="https://www.qajobboard.com/s/qa-automation-engineer-jobs">QA automation engineer jobs</a>.</p>
+
+<h2>Project 2: API tests with Postman and code</h2>
+<p>About a quarter of QA posts name API testing directly, and Postman appears in 20.7% of them. Build a small collection against a public REST API: positive cases, invalid input, missing auth, wrong status codes, and schema checks on the response. Then write the same core checks in code, with REST Assured for Java or pytest with requests for Python, so you show both the manual-exploration side and the automation side.</p>
+<p>Reviewers look for one or two tests that catch something non-obvious, such as an endpoint that accepts a negative quantity or an error message that leaks internal details. Note each finding in the README. Our guide to <a href="https://www.qajobboard.com/blog/api-testing-jobs-2026">API testing jobs and skills</a> lists what employers pair with it.</p>
+
+<h2>Project 3: Put everything in a CI pipeline</h2>
+<p>CI/CD or pipelines come up in 43.7% of QA job posts, more often than any single automation tool. Most candidates skip this step, which makes it the cheapest way to stand out. Add a GitHub Actions workflow that runs your UI and API tests on every push, stores the HTML report as an artifact, and fails the build when a test fails.</p>
+<p>GitHub Actions appears in 111 posts and Jenkins in 140, but the skill transfers: once you can read and edit one pipeline file, you can learn the other in a day. For extra credit, run the UI tests in Docker (9.5% of posts) or across two browsers.</p>
+
+<h2>Project 4: A test plan and three real bug reports</h2>
+<p>Test plans and test cases are the single most common item in QA job descriptions at 53.0%, and defects or bug reports appear in 45.5%. Automation does not replace this. Pick one feature of a real product you use, then write:</p>
+<ol>
+<li>A one-page test plan: scope, risks, what you will test and what you will not, and how you decide the feature is ready.</li>
+<li>Twenty to forty test cases in a spreadsheet or TestRail-style format, including edge cases and negative paths.</li>
+<li>Three bug reports with steps to reproduce, expected and actual results, severity, environment and a screenshot or short video.</li>
+</ol>
+<p>This is the project that matters most for manual and analyst roles, and the one junior candidates most often leave out. If you are aiming for those roles, see <a href="https://www.qajobboard.com/s/qa-analyst-jobs">QA analyst jobs</a> and our article on <a href="https://www.qajobboard.com/blog/manual-qa-tester-jobs-2026">manual QA tester jobs</a>.</p>
+
+<h2>Project 5: One specialist add-on</h2>
+<p>After the four core projects, add one smaller piece that matches the jobs you want most:</p>
+<ul>
+<li><strong>SQL checks.</strong> SQL is in 22.7% of posts. Seed a small database, run a few queries that verify data after a UI action, and explain what they prove.</li>
+<li><strong>Performance.</strong> Performance or load testing is mentioned in 20.1% of descriptions. A short JMeter (9.8% of posts) or k6 (5.1%) script with a results summary is enough.</li>
+<li><strong>Mobile.</strong> Mobile comes up in 21.4% of posts and Appium in 8.3%. A handful of Appium tests on an emulator shows you can work outside the browser.</li>
+<li><strong>Accessibility.</strong> 10.4% of posts mention accessibility or WCAG. Run an automated accessibility scan in your UI suite and file one finding as a bug.</li>
+<li><strong>AI features.</strong> AI or LLM testing appears in 14.0% of posts. A small set of checks for a chatbot's answers, with clear pass and fail rules, is still rare in portfolios.</li>
+</ul>
+
+<h2>What junior candidates should prioritise</h2>
+<p>Junior roles are a small group: 48 of today's jobs are tagged junior, and only 25 junior posts in the feed have a full description, so read these numbers as a direction, not a rule. In that group, 56.0% mention test plans or test cases, 36.0% mention Git or GitHub, and only 16.0% name API testing. Not one of the 25 asks you to build a framework from scratch.</p>
+<p>The lesson: for your first job, Projects 4 and 1 matter more than a clever framework. Junior posts with a published salary have a median of $86,000 a year, but that figure is based on only 11 posts. Start with <a href="https://www.qajobboard.com/s/junior-qa-engineer-jobs">junior QA engineer jobs</a> and our <a href="https://www.qajobboard.com/blog/how-to-get-your-first-qa-job-2026">junior QA roadmap</a>.</p>
+
+<h2>How to present the portfolio</h2>
+<ul>
+<li><strong>One GitHub profile, pinned repositories.</strong> Pin the four core projects so they are the first thing a reviewer sees.</li>
+<li><strong>README first.</strong> Each README should answer: what is tested, why, how to run it, and what you found. Most reviewers will not clone your code.</li>
+<li><strong>Link it from your CV.</strong> Put the link next to the matching skill, not only in the header. Our <a href="https://www.qajobboard.com/blog/qa-engineer-resume-2026">QA engineer resume guide</a> shows where.</li>
+<li><strong>Be ready to talk about it.</strong> Interviewers often ask you to walk through a test you wrote and what you would change. Practise with our <a href="https://www.qajobboard.com/blog/qa-automation-engineer-interview-questions">QA automation interview questions</a>.</li>
+</ul>
+<p>Most QA roles today are remote: 90.5% of the jobs we track allow it, so your portfolio is often the first and only proof a distant team sees before an interview. You can <a href="https://www.qajobboard.com/s/remote-jobs">browse remote QA jobs</a> once your projects are online.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Do I need a portfolio to get a QA job?</h3>
+<p>No, but it helps a lot, especially without professional QA experience. Few job posts ask for a portfolio directly, yet 53.0% ask for test plans or test cases and 43.7% mention CI/CD, and a portfolio is the easiest way to prove both.</p>
+<h3>What projects should a QA automation portfolio include?</h3>
+<p>Include a UI test suite, API tests, a CI pipeline that runs them, and a test plan with bug reports. 13.8% of QA job descriptions ask for UI automation, API testing and CI/CD together, so showing all three matches what employers write.</p>
+<h3>Should I use Selenium or Playwright for my portfolio?</h3>
+<p>Either works; pick the one that matches the jobs you want. Selenium is in 29.7% of QA job posts and Playwright in 26.2%, with Playwright more common in newer posts and Selenium more common in enterprise Java teams.</p>
+<h3>How many projects should a QA portfolio have?</h3>
+<p>Three to five focused projects are enough. Reviewers rarely look past the first few pinned repositories, so a clear UI suite, API tests and a test plan with real bug reports beat ten unfinished tutorials.</p>
+<h3>Where can I find QA jobs to apply for with my portfolio?</h3>
+<p>QA Job Board lists 1,190 open QA and software testing jobs, updated daily, and 90.5% of them are remote. Start with <a href="https://www.qajobboard.com/s/qa-automation-engineer-jobs">QA automation engineer jobs</a> or, if you are new to testing, <a href="https://www.qajobboard.com/s/junior-qa-engineer-jobs">junior QA engineer jobs</a>.</p>
+
+<h2>Methodology</h2>
+<p>Tool shares, salary medians, remote share and job counts come from QA Job Board's daily snapshot of 1,190 open QA jobs on December 6, 2026. Skill shares (test plans, bug reports, CI/CD, Git, API testing and others) were calculated with Python from the 1,062 job descriptions in that day's job feed (out/jobs.xml), using case-insensitive keyword matching; junior figures use posts whose category or title says junior, entry-level, graduate or intern.</p>
+
+<p>Hiring QA engineers? <a href="https://www.qajobboard.com/pricing">Post a QA job</a> on QA Job Board and reach testers who can show their work.</p>

@@ -30,7 +30,7 @@
   "meta_description": "Only 4% of QA jobs are junior. The skills, portfolio and job search plan that get beginners hired as QA testers in 2026, with real salary data.",
   "published": "2026-11-05",
   "jb_id": 3011,
-  "updated": "2026-11-15"
+  "updated": "2026-12-06"
  },
  {
   "slug": "remote-qa-jobs-2026-who-is-hiring",
@@ -474,5 +474,14 @@
   "meta_description": "Selenium is in 28.5% of QA job posts and pays a $110k median. See which roles ask for it, the languages and tools paired with it, and where to apply.",
   "published": "2026-12-05",
   "jb_id": 3281
+ },
+ {
+  "slug": "qa-portfolio-projects-2026",
+  "title": "QA Portfolio Projects That Get You Hired in 2026",
+  "excerpt": "Five QA portfolio projects built from what 1,190 job posts ask for: a UI suite, API tests, a CI pipeline, a test plan with bug reports, and one specialist add-on.",
+  "tags": "qa portfolio, qa portfolio projects, test automation portfolio, junior qa, qa jobs, playwright, selenium",
+  "meta_title": "QA Portfolio Projects That Get You Hired (2026)",
+  "meta_description": "53% of QA job posts ask for test plans and 43.7% for CI/CD. Five portfolio projects that match what employers want, and what juniors should build first.",
+  "published": "2026-12-06"
  }
 ]

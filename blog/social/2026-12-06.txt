@@ -1,0 +1,16 @@
+53% of QA job posts ask for test plans and test cases. Only a few ask for a portfolio by name, yet a portfolio is the easiest way to prove you can write them.
+
+We checked 1,062 QA job descriptions to see which portfolio projects match what employers want:
+
+- Test plans or test cases: 53.0% of posts. Bug reports: 45.5%.
+- CI/CD or pipelines: 43.7%, more than any single automation tool.
+- Selenium is in 29.7% of posts, Playwright in 26.2%.
+- 13.8% ask for UI automation, API testing and CI/CD in the same post.
+
+The five projects: a UI test suite, API tests in Postman and code, a CI pipeline that runs both, a test plan with three real bug reports, and one specialist add-on.
+
+Which project got you your first QA interview?
+
+Full article: https://www.qajobboard.com/blog/qa-portfolio-projects-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #QAPortfolio

@@ -72,7 +72,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] How to Hire a QA Engineer in 2026 (Guide for Startups) — 2026-11-06, /blog/how-to-hire-a-qa-engineer-2026
 - [x] How Much Does a QA Engineer Cost? Salary Benchmarks for Employers — 2026-11-27, /blog/qa-engineer-cost-salary-benchmarks-2026
 - [x] Best QA Job Boards in 2026 (job seekers + employers) — 2026-11-15, /blog/best-qa-job-boards-2026
-- [ ] QA Portfolio Projects That Get You Hired
+- [x] QA Portfolio Projects That Get You Hired — 2026-12-06, /blog/qa-portfolio-projects-2026 (prioritāšu saraksts izsmelts; svētdienas CV/portfolio ritms, skaitļi no 1 062 aprakstiem)
 - [x] ISTQB in 2026: Is QA Certification Still Worth It? — 2026-12-03, /blog/istqb-certification-worth-it-2026 (prioritāšu saraksts izsmelts; ceturtdienas remote tēmu nav, kas nedublētu esošos)
 - [ ] Penetration Tester Jobs: Skills and Salary — 2026-12-03 izlaists: tikai 8 darbi (<15)
 - [x] QA Jobs in the Philippines: Remote Software Testing Roles (→ /s/philippines-jobs; jauna tēma, ceturtdienas remote ritms) — 2026-12-03, /blog/qa-jobs-in-the-philippines-2026 (otrā kārta; prioritāšu saraksts izsmelts)
