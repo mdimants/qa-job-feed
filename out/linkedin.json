@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "posts": [
     {
       "time_utc": "06:00",
       "type": "remote_roundup",
-      "text": "🌍 New remote QA jobs today\n\n▪️ QA Manual Pleno/Sênior (Remoto) – Iconit Nextgen Solutions · Remote (Brazil)\n▪️ QA Engineer (Automation) – Heymondo · Remote (Spain)\n▪️ QA Automation Engineer Sênior - Remoto – Verity · Remote (Brazil)\n▪️ Quality Assurance Engineer, 508 Compliance Specialist – Planet Technologies · Remote (USA) · 120,000–150,000 USD/year\n▪️ Quality Assurance Engineer -- Junior Product Manager | AI / Trucking – Spotter Labs · Remote (Worldwide)\n▪️ QA Automation Sênior (QA Engineer / Tester) – Otg · Remote (Argentina)\n\nAll remote QA, SDET and testing jobs:\nhttps://www.qajobboard.com/s/remote-jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #RemoteJobs"
+      "text": "🌍 New remote QA jobs today\n\n▪️ Senior QA Automation Engineer – Pavebank · Remote (Malaysia)\n▪️ Analista QA – Periferia IT · Remote (EC)\n▪️ Remote Meteorology Software QA – Scopic · Remote (Worldwide)\n▪️ SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sa – BrowserStack · Remote (India)\n▪️ QA SAP Pleno/Sênior (Remoto) – Iconit Nextgen Solutions · Remote (Brazil)\n▪️ Automation Analyst & Quality Engineer – PuzzleHR · Remote (Colombia)\n\nAll remote QA, SDET and testing jobs:\nhttps://www.qajobboard.com/s/remote-jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #RemoteJobs"
     },
     {
       "time_utc": "10:30",
       "type": "job_of_the_day",
-      "text": "🔥 QA job of the day\n\nRemote QA Test Analyst - Software Asset Management (VA ESOM)\n🏢 Kentro\n📍 Remote (USA)\n💰 90,000–105,000 USD/year\n\nApply here 👇\nhttps://www.qajobboard.com/jobs/remote-qa-test-analyst-software-asset-management-va-esom-f9270036\n\nKnow someone who would fit? Tag them in the comments.\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
+      "text": "🔥 QA job of the day\n\nAssociate Salesforce QA Engineer\n🏢 i4DM\n📍 Remote (USA)\n💰 65,000–75,000 USD/year\n\nApply here 👇\nhttps://www.qajobboard.com/jobs/associate-salesforce-qa-engineer-6da4bbb8\n\nKnow someone who would fit? Tag them in the comments.\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
     },
     {
       "time_utc": "15:30",
       "type": "theme",
-      "text": "📊 QA job market this week\n\n194 new QA and testing jobs on QA Job Board\n131 of them remote\n\nMost hiring:\n▪️ Bosch Group (10)\n▪️ Global App Testing (10)\n▪️ SME Careers (9)\n▪️ PradeepIT Consulting Services Pvt Ltd (9)\n▪️ Mercor (6)\n\nMost wanted roles:\n▪️ QA Engineer (70)\n▪️ QA Automation Engineer (25)\n▪️ Software Tester (20)\n\nSee all: https://www.qajobboard.com/jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
+      "text": "💡 QA career tip: Junior QA: where to start\n\nLearn test design (equivalence classes, boundary values), basic SQL, Git, and one automation tool. Then test real apps and write bug reports. A portfolio of 5 good bug reports beats a certificate.\n\nWhat would you add? 👇\n\nNew QA jobs every day: https://www.qajobboard.com/jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #CareerTips"
     }
   ]
 }
