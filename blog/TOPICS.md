@@ -91,3 +91,4 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] Selenium Jobs in 2026: Still the Most Requested Tool? (→ /jobs?q=selenium) — 2026-12-05, /blog/selenium-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts, rīta raksts bija nedēļas pārskats)
 - [ ] JMeter and Load Testing Interview Questions
 - [x] Senior QA Engineer Jobs: Pay and What Seniors Are Expected to Do (→ /s/senior-qa-engineer-jobs) — 2026-12-04, /blog/senior-qa-engineer-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts, lomas tēma nepārklājas ar rīta darba devēju rakstu)
+- [x] QA Automation Engineer Jobs in 2026: Pay, Tools and Who Is Hiring (→ /s/qa-automation-engineer-jobs; jauna lomas tēma) — 2026-12-07, /blog/qa-automation-engineer-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts, lomas tēma nepārklājas ar rīta Meksikas/Kolumbijas rakstu; 365 darbi no jobs.json, 238 nakts momentuzņēmumā)
