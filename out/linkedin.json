@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "posts": [
     {
       "time_utc": "06:00",
       "type": "remote_roundup",
-      "text": "🌍 New remote QA jobs today\n\n▪️ Senior QA Automation Engineer – Pavebank · Remote (Malaysia)\n▪️ Analista QA – Periferia IT · Remote (EC)\n▪️ Remote Meteorology Software QA – Scopic · Remote (Worldwide)\n▪️ SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sa – BrowserStack · Remote (India)\n▪️ QA SAP Pleno/Sênior (Remoto) – Iconit Nextgen Solutions · Remote (Brazil)\n▪️ Automation Analyst & Quality Engineer – PuzzleHR · Remote (Colombia)\n\nAll remote QA, SDET and testing jobs:\nhttps://www.qajobboard.com/s/remote-jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #RemoteJobs"
+      "text": "🌍 New remote QA jobs today\n\n▪️ Consumer Product Testing Lead – Forbes · Remote (USA)\n▪️ Satellite Systems Integration and Test Engineer - HWIL/SWIL (Contract) – Airbus US Space & Defense · Remote (USA)\n▪️ QA Expert / Lead (Mobile & BLE) – intent · Remote (Poland) · 20,500–28,000 PLN/year\n▪️ Agentic QA Engineer – WATI · Remote (Vietnam)\n▪️ Business Systems Analyst / Performance Testing – CACI International Inc · Remote (USA) · 75,200–158,100 USD/year\n▪️ Salesforce Quality Assurance, Tester – Guidehouse · Remote (USA) · 74,000–124,000 USD/year\n\nAll remote QA, SDET and testing jobs:\nhttps://www.qajobboard.com/s/remote-jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #RemoteJobs"
     },
     {
       "time_utc": "10:30",
       "type": "job_of_the_day",
-      "text": "🔥 QA job of the day\n\nAssociate Salesforce QA Engineer\n🏢 i4DM\n📍 Remote (USA)\n💰 65,000–75,000 USD/year\n\nApply here 👇\nhttps://www.qajobboard.com/jobs/associate-salesforce-qa-engineer-6da4bbb8\n\nKnow someone who would fit? Tag them in the comments.\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
+      "text": "🔥 QA job of the day\n\nQuality Assurance Engineer - Full Stack (Mobile, Web, API, Salesforce)\n🏢 Postmedia Network Inc.\n📍 Remote (Canada)\n💰 70,000–80,000 CAD/year\n\nApply here 👇\nhttps://www.qajobboard.com/jobs/quality-assurance-engineer-full-stack-mobile-web-api-salesforce-b2fe3bd2\n\nKnow someone who would fit? Tag them in the comments.\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
     },
     {
       "time_utc": "15:30",
       "type": "theme",
-      "text": "💡 QA career tip: Junior QA: where to start\n\nLearn test design (equivalence classes, boundary values), basic SQL, Git, and one automation tool. Then test real apps and write bug reports. A portfolio of 5 good bug reports beats a certificate.\n\nWhat would you add? 👇\n\nNew QA jobs every day: https://www.qajobboard.com/jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #CareerTips"
+      "text": "🧪 SDET jobs this week\n\n▪️ Software Engineer in Test – Lifelancer · Remote (USA) · 75,000–150,000 USD/year\n▪️ [Job-32907] Senior SDET – CI&T · Remote (Brazil)\n▪️ SDET (AI-Assisted) – Productiv Team · Remote (Poland)\n▪️ Test Analyst SDET-Automation – Sequoia Connect · Remote (Mexico)\n▪️ Senior SDET - Real Estate – Truelogic · Remote (Brazil)\n\nMore SDET jobs:\nhttps://www.qajobboard.com/s/software-development-engineer-in-test-sdet-jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
     }
   ]
 }
