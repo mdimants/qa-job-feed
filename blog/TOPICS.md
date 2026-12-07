@@ -83,7 +83,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 
 ## Jaunas tēmas (pievienotas 2026-12-04; darba devēju tēmas bija izsmeltas)
 - [x] How to Write a QA Engineer Job Description (template + tools employers name) — 2026-12-04, /blog/how-to-write-a-qa-engineer-job-description-2026 (trešā kārta; prioritāšu saraksts izsmelts, piektdienas darba devēju ritms; skaitļi no 1 642 aprakstiem, nepārklājas ar rīta algu rakstu)
-- [ ] Hiring a Remote QA Engineer Abroad: Countries, Pay and Time Zones — darba devējiem
+- [x] Hiring a Remote QA Engineer Abroad: Countries, Pay and Time Zones — darba devējiem — 2026-12-07, /blog/hiring-a-remote-qa-engineer-abroad-2026 (trešā kārta; prioritāšu saraksts izsmelts, junior Europe un Baltics joprojām <15; darba devēju tēma nepārklājas ar MX/CO un QA automation rakstiem; skaitļi no 1 823 remote darbiem jobs.json pēc location_limits)
 - [ ] Contract QA Testers: Day Rates and When to Use Them — darba devējiem
 - [ ] QA Automation Take-Home Tasks: What to Ask Candidates — darba devējiem
 - [x] QA Jobs in Brazil: Remote Roles for Brazilian Testers (→ /s/brazil-jobs) — 2026-12-06, /blog/qa-jobs-in-brazil-2026 (otrā kārta; prioritāšu saraksts izsmelts: junior Europe 11, Baltics 4 joprojām <15; 87 BR darbi no jobs.json, nepārklājas ar rīta portfolio rakstu)
