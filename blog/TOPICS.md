@@ -87,7 +87,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [ ] Contract QA Testers: Day Rates and When to Use Them — darba devējiem
 - [ ] QA Automation Take-Home Tasks: What to Ask Candidates — darba devējiem
 - [x] QA Jobs in Brazil: Remote Roles for Brazilian Testers (→ /s/brazil-jobs) — 2026-12-06, /blog/qa-jobs-in-brazil-2026 (otrā kārta; prioritāšu saraksts izsmelts: junior Europe 11, Baltics 4 joprojām <15; 87 BR darbi no jobs.json, nepārklājas ar rīta portfolio rakstu)
-- [ ] QA Jobs in Mexico and Colombia (→ /s/mexico-jobs) — pārbaudīt ≥15, nepārklāt ar Latin America
+- [x] QA Jobs in Mexico and Colombia (→ /s/mexico-jobs, /s/colombia-jobs) — 2026-12-07, /blog/qa-jobs-in-mexico-and-colombia-2026 (pirmā kārta, pirmdienas tirgus datu ritms; prioritāšu saraksts izsmelts: junior Europe un Baltics joprojām <15; 42 MX + 23 CO darbi no jobs.json)
 - [x] Selenium Jobs in 2026: Still the Most Requested Tool? (→ /jobs?q=selenium) — 2026-12-05, /blog/selenium-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts, rīta raksts bija nedēļas pārskats)
 - [ ] JMeter and Load Testing Interview Questions
 - [x] Senior QA Engineer Jobs: Pay and What Seniors Are Expected to Do (→ /s/senior-qa-engineer-jobs) — 2026-12-04, /blog/senior-qa-engineer-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts, lomas tēma nepārklājas ar rīta darba devēju rakstu)

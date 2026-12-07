@@ -1,0 +1,14 @@
+Selenium appears in 47.8% of QA job ads in Colombia, compared with 28.1% across our whole board.
+
+We looked at 65 open QA jobs limited to Mexico and Colombia. A few findings:
+
+- All 65 are remote. Mexico has 42 from 24 companies, Colombia 23 from 21.
+- Mexico is mostly senior automation work placed by staffing firms on US client teams.
+- Colombia has more QA analyst and functional roles, and SQL appears in 43.5% of ads.
+- Most descriptions in both countries are written in English.
+
+If you hire testers in Latin America, what matters more to you: English or automation experience?
+
+Full article: https://www.qajobboard.com/blog/qa-jobs-in-mexico-and-colombia-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #LatAm
