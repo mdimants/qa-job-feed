@@ -544,5 +544,14 @@
   "meta_description": "What automation QA job posts ask for that manual ones don't: languages, frameworks, CI and pay. Based on 76 manual and 431 automation QA jobs.",
   "published": "2026-12-08",
   "jb_id": 3306
+ },
+ {
+  "slug": "jmeter-load-testing-interview-questions-2026",
+  "title": "JMeter and Load Testing Interview Questions (2026)",
+  "excerpt": "12 JMeter and load testing interview questions with model answers, based on what 300 QA job posts that name JMeter, k6 or Gatling actually ask for.",
+  "tags": "jmeter, load testing, performance testing, interview questions, k6, gatling, qa interview",
+  "meta_title": "JMeter & Load Testing Interview Questions 2026",
+  "meta_description": "JMeter, k6 and load testing interview questions with answers, based on 300 QA job posts: tools, metrics, bottlenecks, CI/CD and pay.",
+  "published": "2026-12-08"
  }
 ]

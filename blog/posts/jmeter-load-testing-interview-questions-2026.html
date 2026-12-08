@@ -1,0 +1,113 @@
+<p><em>Based on 1,340 open QA jobs on QA Job Board, December 2026.</em></p>
+
+<p>JMeter and load testing interviews are rarely about JMeter menus. Employers want to know whether you can design a realistic load test, read the results, find the bottleneck and explain it to developers. JMeter is named in 137 of today's QA job posts (10.6% of posts with a full description), k6 in 72 (5.6%) and Gatling in 48 (3.7%). Most of those jobs are not dedicated performance roles, so the interview usually mixes load testing questions with API, CI/CD and automation questions. This guide lists the questions you are most likely to get, with short model answers.</p>
+
+<h2>What load testing job posts ask for</h2>
+
+<p>To see what interviewers will focus on, we went through the site's published job file (2,687 listings, 2,540 with a description) and pulled every post that names a load or performance testing tool. That gave 300 posts. These are the tools they name:</p>
+
+<table>
+<thead><tr><th>Load testing tool</th><th>Posts</th><th>Share of the 300</th></tr></thead>
+<tbody>
+<tr><td>JMeter</td><td>235</td><td>78.3%</td></tr>
+<tr><td>k6</td><td>126</td><td>42.0%</td></tr>
+<tr><td>Gatling</td><td>79</td><td>26.3%</td></tr>
+<tr><td>LoadRunner</td><td>52</td><td>17.3%</td></tr>
+<tr><td>Locust</td><td>49</td><td>16.3%</td></tr>
+<tr><td>NeoLoad</td><td>16</td><td>5.3%</td></tr>
+</tbody>
+</table>
+
+<p>Two things matter here. First, 171 of the 300 posts (57.0%) name two or more load tools, often as "JMeter, k6 or Gatling". Expect at least one question comparing tools. Second, only 80 posts name JMeter as the only load tool, so knowing JMeter alone is enough for many jobs, but not for most.</p>
+
+<p>The surrounding skills are just as telling. In the same 300 posts:</p>
+
+<ul>
+<li><strong>APIs</strong> appear in 237 posts (79.0%). Most load tests today hit APIs, not browser pages.</li>
+<li><strong>CI/CD or pipelines</strong> appear in 236 posts (78.7%). Interviewers will ask how you run load tests in a pipeline.</li>
+<li><strong>Databases or SQL</strong> appear in 160 posts (53.3%), and <strong>cloud platforms</strong> (AWS, Azure or GCP) in 148 (49.3%).</li>
+<li><strong>Scalability</strong> is mentioned in 107 posts (35.7%), <strong>bottlenecks</strong> in 49 (16.3%), <strong>throughput</strong> in 35 (11.7%) and <strong>latency</strong> in 31 (10.3%).</li>
+<li>59 posts (19.7%) name a monitoring tool. Grafana leads with 39, followed by Datadog (17) and Prometheus (16).</li>
+</ul>
+
+<p>You can see the current list of jobs on the <a href="https://www.qajobboard.com/jobs?q=jmeter">JMeter jobs</a> and <a href="https://www.qajobboard.com/jobs?q=k6">k6 jobs</a> search pages. For a broader look at this market, read our <a href="https://www.qajobboard.com/blog/performance-testing-jobs-2026">performance testing jobs analysis</a>.</p>
+
+<h2>Who you will be interviewing with</h2>
+
+<p>Only 22 of today's 1,340 open QA jobs sit in our Performance Tester category, and 31 of the 300 load testing posts have "performance" or "load" in the title. The rest are general roles: 80 of the 300 posts are QA Automation Engineer jobs, 56 are QA Engineer jobs and 40 are SDET jobs. In practice, that means a hiring manager for a <a href="https://www.qajobboard.com/s/qa-automation-engineer-jobs">QA automation engineer job</a> may spend 15 minutes on load testing and the rest on test design and code. A dedicated <a href="https://www.qajobboard.com/s/performance-tester-jobs">performance tester role</a> will go much deeper into analysis and tuning.</p>
+
+<p>These roles also lean senior: 124 of the 300 posts (41.3%) have senior, lead, staff or principal in the title. Of the 47 posts that publish a yearly salary in US dollars, the median midpoint is $122,500 (middle half $112,000 to $142,500), above the board-wide median of $112,000.</p>
+
+<h2>JMeter interview questions</h2>
+
+<h3>1. What are the main parts of a JMeter test plan?</h3>
+<p>A test plan contains thread groups (the virtual users), samplers (the requests, usually HTTP Request), config elements (HTTP Request Defaults, CSV Data Set Config, Header Manager), timers (think time and pacing), assertions (Response Assertion, Duration Assertion) and listeners (results). Post-processors such as the JSON Extractor handle correlation.</p>
+
+<h3>2. How do you handle dynamic values such as session tokens?</h3>
+<p>This is correlation. Record or capture the response that contains the value, extract it with a JSON Extractor, Regular Expression Extractor or Boundary Extractor, store it in a variable and reference that variable in the next request. Verify it with one user before scaling up.</p>
+
+<h3>3. How do you parameterise test data?</h3>
+<p>Use CSV Data Set Config with one row per user or per iteration, and set the sharing mode correctly. Explain why unique data matters: if 500 virtual users log in as the same account, caches and locks make the result meaningless.</p>
+
+<h3>4. Why should you not run load tests in GUI mode?</h3>
+<p>The GUI uses a lot of memory and CPU, which distorts results. Run tests in non-GUI mode (<em>jmeter -n -t plan.jmx -l results.jtl -e -o report</em>), disable heavy listeners such as View Results Tree, and generate the HTML dashboard afterwards.</p>
+
+<h3>5. How do you generate more load than one machine can produce?</h3>
+<p>Use distributed testing with several load generators, or run JMeter in containers in the cloud. Mention that you watch CPU and network on the load generators too, because an overloaded generator looks like a slow application.</p>
+
+<h2>Load testing concepts every interviewer asks about</h2>
+
+<h3>6. What is the difference between load, stress, soak and spike testing?</h3>
+<p>A load test checks behaviour at expected peak traffic. A stress test goes beyond it until the system breaks, to find the limit and see how it fails and recovers. A soak (endurance) test runs normal load for hours to catch memory leaks and slow degradation. A spike test applies a sudden jump in traffic. Stress and soak testing each appear in 25 of the 300 posts, so be ready with an example of each.</p>
+
+<h3>7. Which metrics do you report, and why percentiles?</h3>
+<p>Report response time percentiles (p90, p95, p99), throughput (requests per second), error rate and resource usage on the servers. Averages hide the slow tail: if p99 is 4 seconds, one user in a hundred waits that long even when the average looks fine.</p>
+
+<h3>8. How do you design a realistic workload model?</h3>
+<p>Start from production data: analytics, access logs or APM traces. Work out the mix of user journeys, the peak requests per second and the think time between steps. Then use pacing or a throughput timer so the test produces the target rate rather than as many requests as possible.</p>
+
+<h3>9. Response times jumped under load. How do you find the bottleneck?</h3>
+<p>Check the load generator first, then follow the request through the system: application server CPU and memory, thread and connection pools, database queries and locks, and calls to external services. With 59 of the 300 posts naming tools such as Grafana, Datadog or Prometheus, interviewers often expect you to describe how you used dashboards and traces, not just JMeter listeners.</p>
+
+<h3>10. How do you run performance tests in CI/CD?</h3>
+<p>Run a short smoke load test on every build or nightly, with pass/fail thresholds on p95 response time and error rate, and keep longer tests for a separate stage or schedule. In k6 these are <em>thresholds</em>; in JMeter you can use assertions plus a plugin or script that fails the build.</p>
+
+<h2>JMeter vs k6 vs Gatling questions</h2>
+
+<h3>11. When would you pick k6 or Gatling over JMeter?</h3>
+<p>k6 scripts are JavaScript, which suits teams that already write tests in JavaScript or TypeScript and want tests in the same repository and pipeline. Gatling uses Scala, Java or Kotlin and is efficient for very high load. JMeter has the largest plugin ecosystem and supports many protocols beyond HTTP. In the 300 posts, JavaScript appears in 135 and Python and Java in 125 each, so be ready to write a small script in at least one of them.</p>
+
+<h3>12. Can you show a short k6 script?</h3>
+<p>Some interviewers ask for one live: import <em>http</em> and <em>check</em>, define <em>options</em> with stages or a constant arrival rate and thresholds, then in the default function send a request, check the status and sleep for think time. It takes about ten lines.</p>
+
+<h2>How to prepare</h2>
+
+<ol>
+<li>Build one small project: a JMeter plan and a k6 script against a public demo API, run from GitHub Actions, with an HTML report. Our <a href="https://www.qajobboard.com/blog/qa-portfolio-projects-2026">QA portfolio projects guide</a> shows how to present it.</li>
+<li>Prepare one bottleneck story from real work: the symptom, how you found the cause, the fix and the before/after numbers.</li>
+<li>Revise API testing, because 79.0% of these posts mention APIs. Our <a href="https://www.qajobboard.com/blog/qa-automation-engineer-interview-questions">QA automation engineer interview questions</a> cover that side.</li>
+<li>Learn to read a Grafana or Datadog dashboard, even at a basic level.</li>
+</ol>
+
+<h2>Frequently asked questions</h2>
+
+<h3>What are the most common JMeter interview questions?</h3>
+<p>The most common ones cover test plan structure, correlation of dynamic values, parameterisation with CSV files, non-GUI and distributed runs, and reading results. JMeter appears in 137 of today's QA job posts, so these questions come up in many automation interviews, not only performance roles.</p>
+
+<h3>Is JMeter still worth learning in 2026?</h3>
+<p>Yes. JMeter is the most requested load testing tool on QA Job Board, named in 235 of the 300 posts that mention any load tool. Learning k6 as well is wise, because 57.0% of those posts name two or more tools.</p>
+
+<h3>How much does a performance tester earn?</h3>
+<p>Among QA jobs that mention a load testing tool and publish a yearly US dollar salary, the median midpoint is $122,500 (47 posts). That is above the board-wide QA median of $112,000, partly because these roles lean senior.</p>
+
+<h3>What is the difference between load testing and stress testing?</h3>
+<p>Load testing checks the system at expected peak traffic; stress testing pushes past it to find the breaking point and see how it recovers. Both appear in job posts, with stress testing named in 25 of 300 load testing posts.</p>
+
+<h3>Where can I find performance testing jobs?</h3>
+<p>Dedicated roles are listed on the <a href="https://www.qajobboard.com/s/performance-tester-jobs">performance tester jobs page</a>, which has 22 open jobs today. Many more load testing roles are SDET and automation jobs, so also search <a href="https://www.qajobboard.com/jobs?q=jmeter">JMeter jobs</a> and the <a href="https://www.qajobboard.com/s/software-development-engineer-in-test-sdet-jobs">SDET jobs page</a>.</p>
+
+<h2>Methodology</h2>
+
+<p>Board-wide figures (1,340 open jobs, tool counts, the 22 Performance Tester jobs and the $112,000 median) come from QA Job Board's daily insights file of December 8, 2026. The 300 load testing posts were found by searching the descriptions in the site's published job file (2,687 listings, 2,540 with a description) for JMeter, k6, Gatling, LoadRunner, Locust, NeoLoad, BlazeMeter and Artillery; salary figures use the midpoint of yearly USD ranges only.</p>
+
+<p>Hiring QA engineers? <a href="https://www.qajobboard.com/pricing">Post a QA job</a> on QA Job Board and reach testers who know JMeter, k6 and Gatling.</p>
