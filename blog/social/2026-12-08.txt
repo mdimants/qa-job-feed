@@ -1,0 +1,15 @@
+Half of manual QA job posts already mention automation. So what actually separates the two roles?
+
+We compared 76 manual and 431 automation QA job posts on QA Job Board:
+- 80% of automation posts name a programming language. Only 21% of manual posts do.
+- 75% mention CI/CD, Jenkins or GitHub Actions, against 32% of manual posts.
+- Playwright (52%) and Selenium (45%) lead the automation posts.
+- Median advertised pay: $120k for QA Automation Engineers vs $104k for Software Testers.
+
+The easiest bridge: Postman and SQL are already in about half of manual job posts.
+
+If you moved from manual testing to automation, what was the one skill that made the difference?
+
+Full article: https://www.qajobboard.com/blog/manual-to-automation-testing-2026
+
+#QA #SoftwareTesting #TestAutomation #SDET #CareerChange
