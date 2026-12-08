@@ -534,5 +534,14 @@
   "meta_description": "Where companies hire remote QA engineers, how pay and contracts differ by region, and how to handle time zones. Based on 1,823 remote QA jobs.",
   "published": "2026-12-07",
   "jb_id": 3303
+ },
+ {
+  "slug": "manual-to-automation-testing-2026",
+  "title": "From Manual Tester to Automation Engineer: What Job Posts Ask For in 2026",
+  "excerpt": "Half of manual QA job posts already mention automation. What employers add for automation roles, the pay gap, and a step-by-step path from manual to automation.",
+  "tags": "career, manual testing, test automation, qa automation engineer, career switch, playwright, selenium",
+  "meta_title": "Manual to Automation Testing: 2026 Career Guide",
+  "meta_description": "What automation QA job posts ask for that manual ones don't: languages, frameworks, CI and pay. Based on 76 manual and 431 automation QA jobs.",
+  "published": "2026-12-08"
  }
 ]

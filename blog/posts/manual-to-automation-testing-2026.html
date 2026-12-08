@@ -1,0 +1,85 @@
+<p><em>Based on 1,340 open QA jobs on QA Job Board, December 2026.</em></p>
+<p>Short answer: the move from manual testing to test automation is mostly about three things employers name again and again. One programming language, one UI automation framework (Playwright or Selenium), and the habit of running tests in a CI pipeline. Job posts with "automation" in the title outnumber "manual" titles by more than five to one on our board, and the advertised median pay for QA Automation Engineers is $120,000 against $104,000 for Software Testers. The gap between the two roles is smaller than it looks, because half of manual job posts already mention automation.</p>
+
+<h2>How many manual and automation QA jobs are open?</h2>
+<p>In today's snapshot of 1,340 QA jobs, 240 are classified as <strong>QA Automation Engineer</strong> and 44 as <strong>QA Manual Tester</strong>. Another 70 are SDET roles, which sit one step further along the automation path. Across the full list of 2,687 listings on the site, 431 job titles contain "automation" and only 76 contain "manual".</p>
+<p>That does not mean manual testing has disappeared. Many "QA Engineer" and "Software Tester" roles (407 and 148 jobs) still include a lot of exploratory and manual work. But if you search for a job by title, automation is where most of the openings are. You can see both lists side by side: <a href="https://www.qajobboard.com/s/qa-manual-tester-jobs">browse manual QA tester jobs</a> or <a href="https://www.qajobboard.com/s/qa-automation-engineer-jobs">browse QA automation engineer jobs</a>.</p>
+<p>We looked at manual testing on its own in <a href="https://www.qajobboard.com/blog/manual-qa-tester-jobs-2026">Manual QA Tester Jobs: Where They Still Hire</a>. This article is about the step from one role to the other.</p>
+
+<h2>What manual QA job posts already ask for</h2>
+<p>We read the descriptions of the 76 jobs with "manual" in the title (and not "automation"). These are the skills they mention most often:</p>
+<table>
+<tr><th>Skill or tool</th><th>Share of manual QA job posts</th></tr>
+<tr><td>Jira</td><td>55%</td></tr>
+<tr><td>Postman</td><td>53%</td></tr>
+<tr><td>SQL</td><td>45%</td></tr>
+<tr><td>Selenium</td><td>30%</td></tr>
+<tr><td>TestRail</td><td>29%</td></tr>
+<tr><td>Playwright</td><td>25%</td></tr>
+<tr><td>Cypress</td><td>21%</td></tr>
+</table>
+<p>Two things stand out. First, 51% of manual job posts use the word "automation" somewhere in the description, and 37% name a UI automation framework. Employers hiring manual testers often want someone who can read, run or extend existing automated tests, even if writing them is not the main job. Second, Postman (53%) and SQL (45%) are almost as common as Jira. API testing and database checks are part of manual testing now, and they are also the easiest bridge into automation.</p>
+<p>Only 21% of manual posts name a programming language. That is the clearest difference from automation roles.</p>
+
+<h2>What automation job posts ask for</h2>
+<p>We ran the same check on the 431 jobs with "automation" in the title, 401 of which have a full description:</p>
+<table>
+<tr><th>Requirement</th><th>Manual QA posts</th><th>Automation QA posts</th></tr>
+<tr><td>Names a programming language</td><td>21%</td><td>80%</td></tr>
+<tr><td>Names a UI framework (Selenium, Playwright, Cypress, Appium, WebdriverIO)</td><td>37%</td><td>74%</td></tr>
+<tr><td>Mentions CI/CD, Jenkins or GitHub Actions</td><td>32%</td><td>75%</td></tr>
+<tr><td>Mentions APIs</td><td>41%</td><td>57%</td></tr>
+<tr><td>Mentions manual testing</td><td>49%</td><td>19%</td></tr>
+<tr><td>Median years of experience asked (where stated)</td><td>3 (n=54)</td><td>5 (n=219)</td></tr>
+</table>
+<p>The most named tools in automation posts are Playwright (52%) and Selenium (45%), followed by SQL (30%), Cypress (27%) and Jenkins (24%). Languages are spread evenly: JavaScript and Python each appear in 39% of posts, Java in 36% and TypeScript in 29%.</p>
+<p>Across all 1,294 QA job descriptions in today's data, the picture is similar: Selenium appears in 28.4% and Playwright in 25.3%, while Python (24.3%), JavaScript (20.8%) and Java (20.2%) lead the languages. We compared the languages in more detail in <a href="https://www.qajobboard.com/blog/python-vs-java-vs-typescript-test-automation-jobs-2026">Python vs Java vs TypeScript for Test Automation Jobs</a>.</p>
+
+<h2>A practical path from manual to automation</h2>
+<p>The data points to an order of learning that builds on what manual testers already do.</p>
+<h3>1. Start with API tests and SQL</h3>
+<p>Postman and SQL are already in about half of manual job posts. Write Postman collections with assertions, run them from the command line with Newman, and learn to check results in the database. This is real automation, it uses your domain knowledge, and it shows up in 57% of automation posts.</p>
+<h3>2. Pick one language and stay with it</h3>
+<p>80% of automation posts name a language, but no single language dominates. Choose the one your current team uses. If you have no team to copy, pick JavaScript/TypeScript if you want Playwright or Cypress roles, Python if you also want data or AI testing work, and Java if you are targeting large enterprises and banks that run Selenium suites.</p>
+<h3>3. Learn one UI framework properly</h3>
+<p>Playwright and Selenium together cover most of the market. Playwright appears in more automation titles today; Selenium still has the larger installed base across all QA jobs. Learn one of them well enough to build a small framework with page objects, test data setup and reporting, rather than a little of everything. Browse <a href="https://www.qajobboard.com/jobs?q=playwright">Playwright jobs</a> or <a href="https://www.qajobboard.com/jobs?q=selenium">Selenium jobs</a> to see which one your target employers use.</p>
+<h3>4. Run your tests in CI</h3>
+<p>Three out of four automation posts mention CI/CD, Jenkins or GitHub Actions. A test suite that only runs on your laptop is not what employers are paying for. Put your project on GitHub, run it with GitHub Actions on every push, and publish the report as an artifact.</p>
+<h3>5. Show it in public</h3>
+<p>A small, working repository beats a list of courses. Our article on <a href="https://www.qajobboard.com/blog/qa-portfolio-projects-2026">QA portfolio projects that get you hired</a> lists projects that match what job posts ask for.</p>
+<h3>6. Keep your manual strengths</h3>
+<p>19% of automation posts still mention manual testing. Good automation engineers know what is worth automating, and that judgment comes from exploratory testing. Put your test design, bug reports and domain knowledge on your CV next to the new skills.</p>
+
+<h2>How much more do automation testers earn?</h2>
+<p>Salary data is limited, because only 19.1% of QA job posts list a salary. Among those that do:</p>
+<ul>
+<li><strong>Software Tester</strong>: median $104,000 (n=22, middle half $68,000 to $112,000)</li>
+<li><strong>QA Analyst</strong>: median $93,000 (n=22)</li>
+<li><strong>QA Automation Engineer</strong>: median $120,000 (n=35, middle half $93,000 to $140,000)</li>
+<li><strong>SDET</strong>: median $130,000 (n=13)</li>
+</ul>
+<p>There are too few manual-titled jobs with a salary to give a reliable separate figure, so we use Software Tester and QA Analyst as the closest comparison. The direction is consistent: automation roles pay more, and SDET roles pay more again. Most of these salaries are from US-based or US-paying jobs, so local pay in other countries will be lower, but the gap between the roles usually holds. Full numbers are in our <a href="https://www.qajobboard.com/blog/qa-engineer-salary-2026">QA engineer salary report</a>.</p>
+<p>Contracts are another difference. 32% of manual-titled jobs are contract roles, compared with 9% of automation-titled jobs. Automation work is more often offered as a permanent position.</p>
+
+<h2>Do you need an automation job title to switch?</h2>
+<p>No. Most people make the move inside their current company first: they automate a regression pack, add API checks to the pipeline, or take over a flaky test suite. After six to twelve months of that work, "QA Engineer" or "QA Automation Engineer" roles become realistic. Automation posts ask for a median of 5 years of experience where they state one, but that is total QA experience, and your manual years count.</p>
+<p>If you are applying from outside, look at hybrid roles first. "QA Engineer" jobs that mention both manual and automated testing are the easiest door. You can <a href="https://www.qajobboard.com/s/remote-jobs">browse remote QA jobs</a> and filter by the tool you are learning.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Can a manual tester become an automation engineer?</h3>
+<p>Yes, and it is the most common route into automation. Half of manual QA job posts on our board already mention automation, so many manual testers are expected to work with automated tests. Adding one language, one framework and CI experience covers what 74–80% of automation posts ask for.</p>
+<h3>How long does it take to move from manual testing to automation?</h3>
+<p>For most people it takes six to twelve months of steady practice alongside a job. Automation posts that state an experience requirement ask for a median of 5 years of total QA experience, and manual testing years count toward that. A public project that runs in CI shortens the time to first interview.</p>
+<h3>Which programming language should a manual tester learn first?</h3>
+<p>Learn the language your team or target employers already use. JavaScript and Python each appear in 39% of automation job posts on QA Job Board, and Java in 36%. JavaScript or TypeScript fits Playwright and Cypress roles; Java fits enterprise Selenium roles.</p>
+<h3>How much does a QA automation engineer earn compared to a manual tester?</h3>
+<p>Automation engineers earn more on average. The median advertised salary for QA Automation Engineers is $120,000 (n=35), compared with $104,000 for Software Testers and $93,000 for QA Analysts. Only 19.1% of QA job posts include a salary, so treat these figures as indicative.</p>
+<h3>Is Playwright or Selenium better for a career switch?</h3>
+<p>Both are safe choices. Playwright appears in 52% of automation-titled job posts and Selenium in 45%, while across all QA jobs Selenium is still slightly ahead (28.4% vs 25.3%). Pick the one used by the companies you want to join and learn it in depth.</p>
+<h3>Where can I find QA automation engineer jobs?</h3>
+<p>QA Job Board lists QA automation roles from hundreds of companies, most of them remote. Today there are 240 open QA Automation Engineer jobs in our main snapshot. <a href="https://www.qajobboard.com/s/qa-automation-engineer-jobs">Browse QA automation engineer jobs</a>.</p>
+
+<h2>Methodology</h2>
+<p>Category counts, tool and language shares across all jobs, and salaries come from QA Job Board's daily snapshot of 1,340 QA jobs on December 8, 2026. The manual vs automation comparison uses the 2,687 listings in qajobboard.com/jobs.json: 76 jobs with "manual" in the title and 431 with "automation" in the title (16 with both were excluded), with tools, languages and experience requirements found by keyword matching in job descriptions. Salaries are converted to annual USD and only listings that state a salary are included.</p>
+
+<p>Hiring QA engineers? Post a QA job on QA Job Board and reach testers who are building exactly these skills: <a href="https://www.qajobboard.com/pricing">see pricing</a>.</p>
