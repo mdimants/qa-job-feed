@@ -96,7 +96,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 
 ## Jaunas tēmas (pievienotas 2026-12-09; rīku un karjeras tēmas bija izsmeltas)
 - [x] CI/CD Skills for QA Engineers: Jenkins, GitHub Actions and Docker (→ /jobs?q=jenkins, /s/qa-automation-engineer-jobs, /s/software-development-engineer-in-test-sdet-jobs; trešdienas rīku ritms) — 2026-12-09, /blog/ci-cd-skills-for-qa-engineers-2026 (pirmā kārta; prioritāšu saraksts izsmelts: junior Europe un Baltics joprojām <15; 893 CI/CD apraksti no 2 237 jobs.json pēdējās 60 dienās)
-- [ ] SQL Skills for QA Engineers: What Job Posts Ask For (→ /jobs?q=sql) — rīki
+- [x] SQL Skills for QA Engineers: What Job Posts Ask For (→ /jobs?q=sql) — rīki — 2026-12-09, /blog/sql-skills-for-qa-engineers-2026 (otrā kārta; prioritāšu saraksts izsmelts; rīku tēma nepārklājas ar rīta CI/CD rakstu (SQL nav CI/CD rīks); 475 SQL apraksti no 2 237 jobs.json pēdējās 60 dienās)
 - [ ] Postman Jobs: API Testers and What They Earn (→ /jobs?q=postman) — rīki
 - [ ] Jira and TestRail: Test Management Tools in QA Job Posts — rīki
 - [ ] AWS for QA Engineers: Cloud Skills in Testing Jobs (→ /jobs?q=aws) — rīki

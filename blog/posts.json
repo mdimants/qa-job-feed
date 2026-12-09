@@ -574,5 +574,14 @@
   "meta_description": "How often QA jobs ask for Jenkins, GitHub Actions, Docker and Kubernetes, which roles need CI/CD and how pay compares, from 2,237 job posts.",
   "published": "2026-12-09",
   "jb_id": 3318
+ },
+ {
+  "slug": "sql-skills-for-qa-engineers-2026",
+  "title": "SQL Skills for QA Engineers in 2026: What Job Posts Ask For",
+  "excerpt": "SQL appears in 23% of QA job descriptions and half of manual tester posts. Which databases employers name, how much SQL you need and whether it pays more.",
+  "tags": "sql, qa skills, database testing, postgresql, manual testing, api testing, data validation",
+  "meta_title": "SQL Skills for QA Engineers in 2026: What Jobs Ask",
+  "meta_description": "How often QA jobs ask for SQL, which roles and databases come up, how much SQL testers need and how pay compares, from 2,237 QA job posts.",
+  "published": "2026-12-09"
  }
 ]
