@@ -564,5 +564,14 @@
   "meta_description": "QA lead vs test manager compared using 120 job posts: scope, hands-on work, people management, risk, budget and median pay of $135k vs $176k.",
   "published": "2026-12-08",
   "jb_id": 3314
+ },
+ {
+  "slug": "ci-cd-skills-for-qa-engineers-2026",
+  "title": "CI/CD Skills for QA Engineers in 2026: Jenkins, GitHub Actions and Docker",
+  "excerpt": "40% of QA job posts mention CI/CD, rising to 86% of SDET roles. Which pipeline tools employers name, which roles need them and what they pay.",
+  "tags": "ci/cd, jenkins, github actions, docker, test automation, qa skills, sdet",
+  "meta_title": "CI/CD Skills for QA Engineers in 2026: What Jobs Ask",
+  "meta_description": "How often QA jobs ask for Jenkins, GitHub Actions, Docker and Kubernetes, which roles need CI/CD and how pay compares, from 2,237 job posts.",
+  "published": "2026-12-09"
  }
 ]

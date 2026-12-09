@@ -1,0 +1,16 @@
+86% of SDET job posts now mention CI/CD. For QA automation roles it is 73%.
+
+We checked 2,237 QA job posts from the last 60 days on QA Job Board:
+
+- 40% of all QA posts mention a CI/CD tool or "continuous integration"
+- Jenkins is still named most often (13.0% of jobs), GitHub Actions is close at 9.8%
+- Docker appears in 9.6% of QA job posts, Kubernetes in 6.5%
+- Posts that mention CI/CD advertise a median of about $118,600, against $104,000 for posts that do not
+
+Employers rarely want a QA engineer to build the delivery platform. They want tests that run on every pull request, readable reports and someone who can tell a flaky test from a broken build.
+
+Do your automated tests run in a pipeline today, or still from your laptop?
+
+Full article: https://www.qajobboard.com/blog/ci-cd-skills-for-qa-engineers-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #CICD

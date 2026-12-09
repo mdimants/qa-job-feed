@@ -93,3 +93,15 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] Senior QA Engineer Jobs: Pay and What Seniors Are Expected to Do (→ /s/senior-qa-engineer-jobs) — 2026-12-04, /blog/senior-qa-engineer-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts, lomas tēma nepārklājas ar rīta darba devēju rakstu)
 - [x] QA Automation Engineer Jobs in 2026: Pay, Tools and Who Is Hiring (→ /s/qa-automation-engineer-jobs; jauna lomas tēma) — 2026-12-07, /blog/qa-automation-engineer-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts, lomas tēma nepārklājas ar rīta Meksikas/Kolumbijas rakstu; 365 darbi no jobs.json, 238 nakts momentuzņēmumā)
 - [x] From Manual Tester to Automation Engineer: What Job Posts Ask For (→ /s/qa-automation-engineer-jobs, /s/qa-manual-tester-jobs; jauna karjeras tēma, otrdienas ritms) — 2026-12-08, /blog/manual-to-automation-testing-2026 (pirmā kārta; prioritāšu saraksts izsmelts: junior Europe un Baltics joprojām <15; 76 manual + 431 automation virsraksti no jobs.json)
+
+## Jaunas tēmas (pievienotas 2026-12-09; rīku un karjeras tēmas bija izsmeltas)
+- [x] CI/CD Skills for QA Engineers: Jenkins, GitHub Actions and Docker (→ /jobs?q=jenkins, /s/qa-automation-engineer-jobs, /s/software-development-engineer-in-test-sdet-jobs; trešdienas rīku ritms) — 2026-12-09, /blog/ci-cd-skills-for-qa-engineers-2026 (pirmā kārta; prioritāšu saraksts izsmelts: junior Europe un Baltics joprojām <15; 893 CI/CD apraksti no 2 237 jobs.json pēdējās 60 dienās)
+- [ ] SQL Skills for QA Engineers: What Job Posts Ask For (→ /jobs?q=sql) — rīki
+- [ ] Postman Jobs: API Testers and What They Earn (→ /jobs?q=postman) — rīki
+- [ ] Jira and TestRail: Test Management Tools in QA Job Posts — rīki
+- [ ] AWS for QA Engineers: Cloud Skills in Testing Jobs (→ /jobs?q=aws) — rīki
+- [ ] C# and .NET Test Automation Jobs (→ /jobs?q=c%23) — rīki
+- [ ] Cucumber and BDD Jobs: Is Gherkin Still Asked For? (→ /jobs?q=cucumber) — rīki
+- [ ] QA Jobs in Ukraine: Remote Roles for Ukrainian Testers (→ /s/ukraine-jobs) — tirgus dati, ja ≥15 darbi
+- [ ] Test Engineer Jobs: How They Differ From QA Engineer Roles (→ /s/test-engineer-jobs) — loma
+- [ ] Part-Time and Freelance QA Jobs — remote/karjera, ja ≥15 darbi
