@@ -102,6 +102,6 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [ ] AWS for QA Engineers: Cloud Skills in Testing Jobs (→ /jobs?q=aws) — rīki
 - [ ] C# and .NET Test Automation Jobs (→ /jobs?q=c%23) — rīki
 - [ ] Cucumber and BDD Jobs: Is Gherkin Still Asked For? (→ /jobs?q=cucumber) — rīki
-- [ ] QA Jobs in Ukraine: Remote Roles for Ukrainian Testers (→ /s/ukraine-jobs) — tirgus dati, ja ≥15 darbi
+- [x] QA Jobs in Ukraine: Remote Roles for Ukrainian Testers (→ /s/ukraine-jobs) — 2026-12-09, /blog/qa-jobs-in-ukraine-2026 (trešā kārta; prioritāšu saraksts izsmelts; trešdienas tirgus datu ritms; 33 UA darbi no jobs.json 11.10.–07.12.)
 - [ ] Test Engineer Jobs: How They Differ From QA Engineer Roles (→ /s/test-engineer-jobs) — loma
 - [ ] Part-Time and Freelance QA Jobs — remote/karjera, ja ≥15 darbi
