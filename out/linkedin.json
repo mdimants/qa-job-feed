@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "posts": [
     {
       "time_utc": "06:00",
       "type": "remote_roundup",
-      "text": "🌍 New remote QA jobs today\n\n▪️ Automation Test Engineer – Leidos · Remote (USA) · 75,650–136,300 USD/year\n▪️ Tester de Contenido Digital – Bitel · Remote (PE)\n▪️ Middle Manual QA Engineer – 3 Oaks Gaming · Remote (SK)\n▪️ Senior Manager QA, Remote based in North Carolina – Fortrea · Remote (USA) · 93,300–206,800 USD/year\n▪️ Business Professional - Enterprise AI Agent Testing – EVB · Remote (USA) · 25–45 USD/year\n▪️ Lead Test Automation Engineer – Labcorp · Remote (India)\n\nAll remote QA, SDET and testing jobs:\nhttps://www.qajobboard.com/s/remote-jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #RemoteJobs"
+      "text": "🌍 New remote QA jobs today\n\n▪️ Senior Manual Software Tester – Pole To Win International · Remote (Portugal)\n▪️ QA Analyst - Sportsbook – Hard Rock Digital · Remote (USA)\n▪️ Senior Test Manager - Freelance – m2q · Remote (Belgium)\n▪️ Test Engineer – VertiGIS GmbH · Remote (UK)\n▪️ Sales Training, QA and Onboarding Specialist – Hire Hangar · Remote (LATAM) · 500–1,000 USD/year\n▪️ Business Analyst/Manual Tester – WIRE IT · Remote (Europe)\n\nAll remote QA, SDET and testing jobs:\nhttps://www.qajobboard.com/s/remote-jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #RemoteJobs"
     },
     {
       "time_utc": "10:30",
       "type": "job_of_the_day",
-      "text": "🔥 QA job of the day\n\nPerformance Tester\n🏢 Endava\n📍 Remote (Worldwide)\n\nApply here 👇\nhttps://www.qajobboard.com/jobs/performance-tester-15f84b12\n\nKnow someone who would fit? Tag them in the comments.\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
+      "text": "🔥 QA job of the day\n\nManager Quality Assurance and Regulatory Affairs\n🏢 Natera\n📍 Remote (USA)\n💰 112,100–150,000 USD/year\n\nApply here 👇\nhttps://www.qajobboard.com/jobs/manager-quality-assurance-and-regulatory-affairs-f7ac6a50\n\nKnow someone who would fit? Tag them in the comments.\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
     },
     {
       "time_utc": "15:30",
       "type": "theme",
-      "text": "📊 QA job market this week\n\n203 new QA and testing jobs on QA Job Board\n153 of them remote\n\nMost hiring:\n▪️ Bosch Group (9)\n▪️ Global App Testing (9)\n▪️ Software Mind (6)\n▪️ ALTEN (6)\n▪️ Deluxe (4)\n\nMost wanted roles:\n▪️ QA Engineer (56)\n▪️ Software Tester (35)\n▪️ QA Automation Engineer (30)\n\nSee all: https://www.qajobboard.com/jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
+      "text": "💡 QA career tip: Mobile QA\n\nTest on real devices for gestures, notifications, permissions, offline mode and app updates. Use emulators for wide coverage, real phones for the last check.\n\nWhat would you add? 👇\n\nNew QA jobs every day: https://www.qajobboard.com/jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #CareerTips"
     }
   ]
 }
