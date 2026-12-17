@@ -98,7 +98,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] CI/CD Skills for QA Engineers: Jenkins, GitHub Actions and Docker (→ /jobs?q=jenkins, /s/qa-automation-engineer-jobs, /s/software-development-engineer-in-test-sdet-jobs; trešdienas rīku ritms) — 2026-12-09, /blog/ci-cd-skills-for-qa-engineers-2026 (pirmā kārta; prioritāšu saraksts izsmelts: junior Europe un Baltics joprojām <15; 893 CI/CD apraksti no 2 237 jobs.json pēdējās 60 dienās)
 - [x] SQL Skills for QA Engineers: What Job Posts Ask For (→ /jobs?q=sql) — rīki — 2026-12-09, /blog/sql-skills-for-qa-engineers-2026 (otrā kārta; prioritāšu saraksts izsmelts; rīku tēma nepārklājas ar rīta CI/CD rakstu (SQL nav CI/CD rīks); 475 SQL apraksti no 2 237 jobs.json pēdējās 60 dienās)
 - [ ] Postman Jobs: API Testers and What They Earn (→ /jobs?q=postman) — rīki
-- [ ] Jira and TestRail: Test Management Tools in QA Job Posts — rīki
+- [x] Jira and TestRail: Test Management Tools in QA Job Posts — rīki — 2026-12-17, /blog/jira-testrail-qa-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts; ceturtdienas remote tēmu nav, ņemta rīku tēma; Postman izlaists, jo pārklātos ar API testing rakstu; 1 216 apraksti no 17.12. jobs.xml)
 - [ ] AWS for QA Engineers: Cloud Skills in Testing Jobs (→ /jobs?q=aws) — rīki
 - [ ] C# and .NET Test Automation Jobs (→ /jobs?q=c%23) — rīki
 - [ ] Cucumber and BDD Jobs: Is Gherkin Still Asked For? (→ /jobs?q=cucumber) — rīki
