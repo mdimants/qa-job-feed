@@ -35,7 +35,7 @@ COUNTRY = {"US": "USA", "GB": "UK", "IN": "India", "PL": "Poland", "DE": "German
 import re
 SOFT = re.compile(r"\b(QA|SDET|Quality Assurance|Test(er|ing)?|Automation)\b", re.I)
 NOT_SOFT = re.compile(r"penetration|metrology|manufactur|mechanical|clinical|food|supplier|welding|"
-                      r"construction|laborator|chemical|electrical|hardware|pharma|medical device|call|support excellence|advocacy|clinical|GxP|GMP", re.I)
+                      r"construction|laborator|chemical|electrical|hardware|pharma|medical device|call|support excellence|advocacy|clinical|GxP|GMP|field test", re.I)
 
 
 def money(s):
