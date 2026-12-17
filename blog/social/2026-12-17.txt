@@ -1,0 +1,13 @@
+Only 4.4% of QA jobs posted in the last two months were part-time or freelance. Here is what that work actually looks like.
+
+We went through 2,463 QA listings on QA Job Board and found 109 part-time, freelance or flexible-hours roles:
+- Three crowdtesting and game localization companies posted more than half of them.
+- 68 of the 109 descriptions mention mobile, Android or iOS testing. Only 2 were automation engineer roles.
+- Just 14 listings published pay. Most hourly rates fell between $16 and $45, against a $112,000 median QA salary board-wide.
+- When hours were stated, they were usually 10 to 20 a week.
+
+Have you done freelance or crowdtesting work, and did it help you land a full-time QA role?
+
+Full article: https://www.qajobboard.com/blog/part-time-freelance-qa-jobs-2026
+
+#QA #SoftwareTesting #TestAutomation #SDET #Freelance
