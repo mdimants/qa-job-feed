@@ -1,0 +1,13 @@
+Only 10 of 2,352 recent QA job posts mention a take-home task. Most say nothing about how candidates will be tested.
+
+We read 510 QA automation and SDET job descriptions to see what a fair test task should cover:
+- 73.9% mention CI/CD, 61.2% mention APIs, 52.5% name Playwright.
+- Only 14.5% say the hire will build a framework, so "build one from scratch" tasks test the wrong thing.
+- Posts that give a time limit keep it short: about 60 minutes to 2-3 hours.
+- The median QA automation salary in posts that publish pay is $121,000.
+
+What is the best QA take-home task you have been given, or have given?
+
+Full article: https://www.qajobboard.com/blog/qa-automation-take-home-tasks-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #Hiring
