@@ -634,5 +634,14 @@
   "meta_description": "Contract QA testers charge a median $35/hour ($58 in the US) in posts we track. Contract lengths, skills and when to hire a contractor vs full-time.",
   "published": "2026-12-18",
   "jb_id": 3536
+ },
+ {
+  "slug": "csharp-dotnet-test-automation-jobs-2026",
+  "title": "C# and .NET Test Automation Jobs in 2026: Tools, Pay and Demand",
+  "excerpt": "C# appears in 7.3% of QA job descriptions. What 180 C# and .NET test jobs ask for: Selenium vs Playwright, NUnit, SpecFlow, Azure DevOps, pay and remote.",
+  "tags": "c#, .net, test automation, playwright, selenium, azure devops",
+  "meta_title": "C# and .NET Test Automation Jobs (2026): Tools and Pay",
+  "meta_description": "C# is named in 7.3% of QA job posts. What 180 C# test jobs ask for (Selenium, Playwright, NUnit, Azure DevOps), median pay and where to apply.",
+  "published": "2026-12-18"
  }
 ]
