@@ -1,0 +1,77 @@
+<p><em>Based on 1,357 open QA jobs on QA Job Board, December 2026.</em></p>
+
+<p>A good take-home task for a QA automation candidate takes two to three hours at most, uses the same stack your job post names, and asks for a small number of tests against a real UI and API rather than a framework built from scratch. It should end in a follow-up conversation where the candidate explains their choices. That is where you learn the most. Below is what automation job posts actually ask candidates to know, how often employers mention a test task at all, and four task formats you can copy.</p>
+
+<h2>The hiring market you are testing candidates in</h2>
+<p>On December 18, 2026, QA Job Board tracked <strong>1,357 open QA and software testing jobs</strong> from <strong>860 companies</strong>. <strong>92.5%</strong> of them can be done remotely. <strong>248</strong> are QA automation engineer roles and <strong>60</strong> are SDET roles. A strong automation candidate is usually talking to more than one company at the same time, so a slow or heavy assessment costs you people. You can see the competing roles on the <a href="https://www.qajobboard.com/s/qa-automation-engineer-jobs">QA automation engineer jobs</a> page.</p>
+<p>Pay sets the bar for how much of a candidate's time you can reasonably ask for. Among posts that publish a salary, the median QA automation engineer salary is <strong>$121,000</strong> a year (47 posts), and the median SDET salary is <strong>$130,000</strong> (13 posts, a small sample). Only <strong>20.1%</strong> of QA posts publish a salary at all. If your post hides the pay and also asks for a six-hour assignment, many senior testers will not start it.</p>
+<p>To see what employers test for, we also read the 510 QA automation and SDET listings with a description that were published on the board between October 20 and December 17, 2026. They come from 349 companies. The shares below come from those 510 descriptions unless we say otherwise.</p>
+
+<h2>How many QA job posts mention a test task?</h2>
+<p>Very few say anything about the assessment. Across all 2,352 QA listings with a description from the same 60 days, <strong>430 (18.3%)</strong> describe the interview or hiring process. Only <strong>104</strong> mention a technical assessment, technical test or technical interview, and just <strong>10</strong> use the words "take-home". In the 510 automation and SDET posts, 94 (18.4%) describe the process and 27 (5.3%) mention a technical assessment.</p>
+<p>The posts that do describe the task tend to give a time limit, and the limits are short: "~60 min", "~1.5 hours of work", and "capped at 2–3 hours to respect your time". Several pair the task with a review call where the candidate walks through their approach.</p>
+<p>That gives you an easy advantage. Say in the job post that there is a take-home task, how long it should take and what happens after it. Our guide on <a href="https://www.qajobboard.com/blog/how-to-write-a-qa-engineer-job-description-2026">how to write a QA engineer job description</a> covers the rest of the post.</p>
+
+<h2>What should the task test? Start from what your post asks for</h2>
+<p>The task should check the skills the job needs, not general puzzle-solving. Here is what the 510 automation and SDET descriptions name most often:</p>
+<table>
+<thead><tr><th>Skill or tool</th><th>Automation / SDET posts</th><th>Share</th></tr></thead>
+<tbody>
+<tr><td>CI/CD or continuous integration</td><td>377</td><td>73.9%</td></tr>
+<tr><td>API (testing or integration)</td><td>312</td><td>61.2%</td></tr>
+<tr><td>Playwright</td><td>268</td><td>52.5%</td></tr>
+<tr><td>Selenium</td><td>222</td><td>43.5%</td></tr>
+<tr><td>Python</td><td>211</td><td>41.4%</td></tr>
+<tr><td>JavaScript</td><td>194</td><td>38.0%</td></tr>
+<tr><td>Java</td><td>192</td><td>37.6%</td></tr>
+<tr><td>TypeScript</td><td>171</td><td>33.5%</td></tr>
+<tr><td>SQL</td><td>157</td><td>30.8%</td></tr>
+<tr><td>Cypress</td><td>145</td><td>28.4%</td></tr>
+<tr><td>Postman</td><td>125</td><td>24.5%</td></tr>
+<tr><td>Docker</td><td>114</td><td>22.4%</td></tr>
+<tr><td>Flaky tests</td><td>85</td><td>16.7%</td></tr>
+<tr><td>Building or designing a test framework</td><td>74</td><td>14.5%</td></tr>
+</tbody>
+</table>
+<p>Three things stand out. First, UI and API go together: 261 posts (51.2%) mention an API and also name Playwright, Selenium, Cypress or WebdriverIO. A task that only covers the browser misses half the job. Second, CI matters more than any single tool. Asking the candidate to make the tests run with one command, or in a simple GitHub Actions workflow, is a fair check. Third, Playwright now appears in more automation posts than Selenium, and 185 posts pair Playwright with TypeScript or JavaScript. If that is your stack, <a href="https://www.qajobboard.com/jobs?q=playwright">Playwright jobs</a> show how other teams describe it.</p>
+<p>Across all 1,357 open QA jobs the picture is the same at a lower level, because manual roles are included: Selenium appears in 27.5% of descriptions, Playwright in 23.6% and Python in 23.3%.</p>
+
+<h2>Four take-home task formats that work</h2>
+<h3>1. Small UI plus API suite against a public demo app</h3>
+<p>Give a public demo shop or to-do app and its API. Ask for five to eight UI tests and three to five API tests, a README and one command to run everything. Time box: two to three hours. You learn how they choose what to test, how they structure tests and whether they can make the suite run for someone else.</p>
+<h3>2. Fix a flaky test suite</h3>
+<p>Share a small repository with four or five tests, two of which fail at random because of hard waits, shared test data or bad selectors. Ask the candidate to make the suite stable and explain each fix. Time box: 60 to 90 minutes. Flaky tests come up in 16.7% of automation posts, and this task shows real debugging rather than writing from a blank page.</p>
+<h3>3. Review a pull request</h3>
+<p>Send a pull request that adds tests with obvious and subtle problems: duplicated setup, assertions that can never fail, secrets in the code, no cleanup. Ask for written review comments. Time box: 45 to 60 minutes. This suits senior and lead hires, where code review is part of the job; it is mentioned in 13.5% of automation posts.</p>
+<h3>4. Test plan plus a few automated checks</h3>
+<p>Describe one feature, such as password reset or checkout with a discount code. Ask for a short risk-based test plan and automation for the three cases the candidate thinks matter most. Time box: about two hours. This works for QA engineers who split time between exploratory and automated testing, and it shows judgement better than a long suite does.</p>
+
+<h2>What not to do</h2>
+<ul>
+<li><strong>Do not ask for a full framework.</strong> Only 14.5% of automation posts say the hire will build or design a framework. If the job is to extend an existing one, the task should be too.</li>
+<li><strong>Do not use your production product.</strong> Candidates worry about free work, and they do not have your test data or accounts.</li>
+<li><strong>Do not skip the debrief.</strong> A 30 to 45 minute call where the candidate walks through the code shows whether they wrote it and how they think about trade-offs.</li>
+<li><strong>Do not send the task before the first call.</strong> Asking for hours of work before anyone has spoken to the candidate loses people early, especially when you are not one of the <a href="https://www.qajobboard.com/best-software-companies-to-work-for">best-known software companies to work for</a>.</li>
+<li><strong>Do not grade on tool trivia.</strong> Use a short rubric instead: test selection, readability, stability, how to run it, and the README.</li>
+</ul>
+
+<h2>Take-home task or live coding?</h2>
+<p>Both appear in job posts, but rarely: the words "live coding" or "coding challenge" show up in only 7 QA descriptions in our 60-day sample. A take-home task suits candidates who freeze in live sessions and gives you code to discuss. A live session takes less of the candidate's total time and is harder to outsource. A practical middle ground is a short take-home task followed by a live session where the candidate adds one more test to their own code. For live questions, see our list of <a href="https://www.qajobboard.com/blog/qa-automation-engineer-interview-questions">QA automation engineer interview questions</a>.</p>
+<p>Senior hires deserve extra care. 213 of the 510 automation posts have senior, lead, staff or principal in the title, and these candidates have the most options. For them, the pull request review or the flaky suite usually works better than a build-from-scratch task.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How long should a QA automation take-home task take?</h3>
+<p>Two to three hours at most. Job posts on QA Job Board that give a time limit use "~60 min", "~1.5 hours" or "capped at 2–3 hours". With a median QA automation salary of $121,000 in posts that publish pay, candidates expect their time to be respected.</p>
+<h3>Should I pay candidates for a take-home assignment?</h3>
+<p>Paying is fair if the task is longer than three hours or you hire for senior roles. Most posts do not mention payment, so offering it can help your post stand out. Keeping the task short is the simpler fix.</p>
+<h3>What tools should a QA automation test task use?</h3>
+<p>Use the tools named in your own job post, in the language your team uses. In 510 recent automation and SDET posts, 73.9% mention CI/CD, 61.2% mention APIs and 52.5% name Playwright, so a small UI plus API suite that runs with one command fits most roles.</p>
+<h3>Do QA job posts mention the take-home task?</h3>
+<p>Rarely. Only 18.3% of 2,352 recent QA job descriptions describe the hiring process, and only 10 use the word "take-home". Stating the task and its length in the post is an easy way to stand out.</p>
+<h3>Where can I find QA automation engineers to hire?</h3>
+<p>QA Job Board lists 248 open QA automation engineer roles, so automation testers already look for work there. You can compare competing <a href="https://www.qajobboard.com/s/qa-automation-engineer-jobs">QA automation engineer jobs</a> and <a href="https://www.qajobboard.com/s/software-development-engineer-in-test-sdet-jobs">SDET jobs</a>, then <a href="https://www.qajobboard.com/pricing">post your own QA job</a>.</p>
+
+<h2>Methodology</h2>
+<p>Market totals, role counts, salary medians and overall tool shares come from QA Job Board's daily snapshot of 1,357 open QA jobs on December 18, 2026. Skill shares, hiring process mentions and time limits were calculated with Python from the 510 QA automation and SDET listings (and 2,352 QA listings overall) with a description that were published on QA Job Board between October 20 and December 17, 2026, using keyword matching, so shares are estimates rather than exact counts. The task formats are our recommendations, not data.</p>
+
+<p>Hiring QA automation engineers? A clear post with the stack, the pay and a short, honest test task gets more strong applicants. <a href="https://www.qajobboard.com/pricing">Post a QA job on QA Job Board</a> and reach testers who are looking right now.</p>

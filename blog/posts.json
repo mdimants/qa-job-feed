@@ -614,5 +614,14 @@
   "meta_description": "Jira appears in 22.2% of QA job posts and TestRail in 5.5%. See which QA roles ask for them, the tools that come with them and what those jobs pay.",
   "published": "2026-12-17",
   "jb_id": 3510
+ },
+ {
+  "slug": "qa-automation-take-home-tasks-2026",
+  "title": "QA Automation Take-Home Tasks: What to Ask Candidates (2026)",
+  "excerpt": "Only 10 of 2,352 QA job posts mention a take-home task. What automation posts ask for, how long a test task should take and four formats you can copy.",
+  "tags": "hiring, take-home task, qa automation, sdet, interview process, employers",
+  "meta_title": "QA Automation Take-Home Tasks: What to Ask (2026)",
+  "meta_description": "What to put in a QA automation take-home task: skills 510 automation job posts ask for, sensible time limits and four task formats employers can copy.",
+  "published": "2026-12-18"
  }
 ]
