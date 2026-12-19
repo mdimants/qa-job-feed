@@ -47,6 +47,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 ## Tēmas
 - [x] QA Jobs Weekly: November 28, 2026 (sestdienas pārskats; prioritāšu saraksts izsmelts) — 2026-11-28, /blog/qa-jobs-weekly-2026-11-28
 - [x] QA Jobs Weekly: December 5, 2026 (sestdienas pārskats; prioritāšu saraksts izsmelts, junior Europe un Baltics joprojām <15) — 2026-12-05, /blog/qa-jobs-weekly-2026-12-05
+- [x] QA Jobs Weekly: December 19, 2026 (sestdienas pārskats; prioritāšu saraksts izsmelts: atlikušās tēmas <15 darbu vai dublētu esošos; salīdzinājums ar 12.12. datiem, 267 vs 349 publiskie darbi 11.–17.12. pret 4.–10.12.) — 2026-12-19, /blog/qa-jobs-weekly-2026-12-19
 - [x] QA Engineer Salary in 2026: What QA Job Posts Actually Pay — 2026-11-05, /blog/qa-engineer-salary-2026
 - [x] The Most In-Demand QA Automation Tools in 2026 (from Real Job Posts) — 2026-11-05, /blog/most-in-demand-qa-automation-tools-2026
 - [x] Remote QA Jobs in 2026: Who's Hiring and Where You Can Work From — 2026-11-05, /blog/remote-qa-jobs-2026-who-is-hiring

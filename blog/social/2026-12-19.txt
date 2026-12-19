@@ -1,0 +1,14 @@
+New QA job postings fell from 333 to 259 in a week. Here is what the December slowdown looks like.
+
+- QA Job Board lists 1,323 open QA and software testing jobs from 843 companies, almost the same as a week ago.
+- 267 new jobs were published between 11 and 17 December, down from 349 the week before. US-only listings fell from 117 to 71.
+- The median advertised QA salary is $112,000. The senior median rose from $118,000 to $126,000.
+- AI and LLM testing was the only major skill that grew, now named in 179 job descriptions.
+
+The weekly report also lists 10 new QA jobs, from Zeta Global and Claroty to ClickHouse and Lingaro.
+
+Are you still applying in December, or waiting for January?
+
+Full article: https://www.qajobboard.com/blog/qa-jobs-weekly-2026-12-19
+
+#QA #SoftwareTesting #SDET #TestAutomation #QAJobs
