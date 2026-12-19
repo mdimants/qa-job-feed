@@ -100,7 +100,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] SQL Skills for QA Engineers: What Job Posts Ask For (→ /jobs?q=sql) — rīki — 2026-12-09, /blog/sql-skills-for-qa-engineers-2026 (otrā kārta; prioritāšu saraksts izsmelts; rīku tēma nepārklājas ar rīta CI/CD rakstu (SQL nav CI/CD rīks); 475 SQL apraksti no 2 237 jobs.json pēdējās 60 dienās)
 - [ ] Postman Jobs: API Testers and What They Earn (→ /jobs?q=postman) — rīki
 - [x] Jira and TestRail: Test Management Tools in QA Job Posts — rīki — 2026-12-17, /blog/jira-testrail-qa-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts; ceturtdienas remote tēmu nav, ņemta rīku tēma; Postman izlaists, jo pārklātos ar API testing rakstu; 1 216 apraksti no 17.12. jobs.xml)
-- [ ] AWS for QA Engineers: Cloud Skills in Testing Jobs (→ /jobs?q=aws) — rīki
+- [x] AWS for QA Engineers: Cloud Skills in Testing Jobs (→ /jobs?q=aws) — rīki — 2026-12-19, /blog/aws-for-qa-engineers-2026 (otrā kārta; prioritāšu saraksts izsmelts, rīta raksts bija nedēļas pārskats; rīku tēma nepārklājas; 140 AWS darbi no 1 213 19.12. jobs.xml)
 - [x] C# and .NET Test Automation Jobs (→ /jobs?q=c%23) — rīki — 2026-12-18, /blog/csharp-dotnet-test-automation-jobs-2026 (trešā kārta; prioritāšu saraksts izsmelts; rīku tēma nepārklājas ar rīta take-home un contract darba devēju rakstiem; 180 C#/.NET darbi no 2 515 jobs.json 19.10.–17.12.)
 - [ ] Cucumber and BDD Jobs: Is Gherkin Still Asked For? (→ /jobs?q=cucumber) — rīki
 - [x] QA Jobs in Ukraine: Remote Roles for Ukrainian Testers (→ /s/ukraine-jobs) — 2026-12-09, /blog/qa-jobs-in-ukraine-2026 (trešā kārta; prioritāšu saraksts izsmelts; trešdienas tirgus datu ritms; 33 UA darbi no jobs.json 11.10.–07.12.)

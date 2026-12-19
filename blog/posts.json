@@ -654,5 +654,14 @@
   "meta_description": "This week's QA job market: 1,323 open jobs, new postings down to 259 ahead of the holidays, $112k median salary, AI testing up, plus 10 new QA jobs.",
   "published": "2026-12-19",
   "jb_id": 3648
+ },
+ {
+  "slug": "aws-for-qa-engineers-2026",
+  "title": "AWS for QA Engineers: Cloud Skills in Testing Jobs (2026)",
+  "excerpt": "AWS is named in 11.2% of QA job descriptions and 35% of SDET posts. What 140 AWS QA jobs ask for, which clouds they accept, pay and where to apply.",
+  "tags": "aws, cloud, sdet, test automation, docker, ci/cd",
+  "meta_title": "AWS for QA Engineers (2026): Cloud Skills in Testing Jobs",
+  "meta_description": "AWS appears in 11.2% of QA job posts and 35% of SDET posts. What 140 AWS testing jobs ask for, Azure vs AWS, median pay and where to find them.",
+  "published": "2026-12-19"
  }
 ]
