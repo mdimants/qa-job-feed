@@ -1,0 +1,16 @@
+Cucumber or BDD shows up in 7.9% of QA job descriptions. It is not growing, but it is not going away either.
+
+We looked at 177 QA jobs from the last two months that mention Cucumber, Gherkin or BDD:
+
+71% of them also ask for Selenium, and 51% for Java. TestNG is eight times more common here than across all QA jobs.
+Only 2 of the 177 have a junior title, while 36% are senior, lead or staff roles.
+93% are remote, from 134 different companies.
+Pay is about the same as the rest of the board: a $112,500 median in posts with a US dollar range.
+
+So Gherkin alone will not get you hired, but on top of a Java and Selenium stack it opens more doors.
+
+Does your team still write feature files, or did you drop BDD for plain test code?
+
+Full article: https://www.qajobboard.com/blog/cucumber-bdd-jobs-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #BDD

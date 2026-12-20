@@ -664,5 +664,14 @@
   "meta_description": "AWS appears in 11.2% of QA job posts and 35% of SDET posts. What 140 AWS testing jobs ask for, Azure vs AWS, median pay and where to find them.",
   "published": "2026-12-19",
   "jb_id": 3649
+ },
+ {
+  "slug": "cucumber-bdd-jobs-2026",
+  "title": "Cucumber and BDD Jobs in 2026: Is Gherkin Still Asked For?",
+  "excerpt": "Cucumber or BDD is named in 7.9% of QA job descriptions. What 177 BDD jobs ask for (Java, Selenium, TestNG), who hires, pay and interview questions.",
+  "tags": "cucumber, bdd, gherkin, test automation, selenium, java",
+  "meta_title": "Cucumber and BDD Jobs (2026): Is Gherkin Still Asked For?",
+  "meta_description": "Cucumber/BDD appears in 7.9% of QA job posts. What 177 BDD testing jobs ask for, the Java and Selenium stack, median pay and where to apply.",
+  "published": "2026-12-20"
  }
 ]
