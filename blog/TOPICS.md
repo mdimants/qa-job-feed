@@ -106,3 +106,15 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] QA Jobs in Ukraine: Remote Roles for Ukrainian Testers (→ /s/ukraine-jobs) — 2026-12-09, /blog/qa-jobs-in-ukraine-2026 (trešā kārta; prioritāšu saraksts izsmelts; trešdienas tirgus datu ritms; 33 UA darbi no jobs.json 11.10.–07.12.)
 - [x] Test Engineer Jobs: How They Differ From QA Engineer Roles (→ /s/test-engineer-jobs) — loma — 2026-12-20, /blog/test-engineer-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts: junior Europe 1 (<15); lomas tēma nepārklājas ar rīta Cucumber rīku rakstu; 281 Test Engineer + 464 QA Engineer virsraksti no 2 584 jobs.json 22.10.–19.12.)
 - [x] Part-Time and Freelance QA Jobs — remote/karjera, ja ≥15 darbi — 2026-12-17, /blog/part-time-freelance-qa-jobs-2026 (pirmā kārta; prioritāšu saraksts izsmelts: junior Europe un Baltics (5) joprojām <15; ceturtdienas remote ritms; 109 part-time/freelance/flexible darbi no 2 463 jobs.json 17.10.–16.12.)
+
+## Jaunas tēmas (pievienotas 2026-12-20; visas iepriekšējās tēmas izsmeltas, <15 darbu vai dublētu esošos)
+- [x] Playwright Interview Questions (with answers from job post data) (→ /jobs?q=playwright) — intervijas — 2026-12-20, /blog/playwright-interview-questions-2026 (trešā kārta; prioritāšu saraksts izsmelts; svētdienas intervijas ritms, nepārklājas ar rīta Cucumber un Test Engineer rakstiem; 614 Playwright darbi no 2 584 jobs.json 21.10.–19.12.)
+- [ ] SDET Interview Questions: Coding, System Design and Testing (→ /s/software-development-engineer-in-test-sdet-jobs) — intervijas
+- [ ] API Testing Interview Questions: REST, Postman and Contract Tests (→ /jobs?q=postman) — intervijas
+- [ ] QA Engineer Cover Letter: What Hiring Managers Look For — CV
+- [ ] QA Engineer LinkedIn Profile: Keywords From Real Job Posts — CV
+- [ ] Fintech QA Jobs: Testing Payments and Banking Software (→ /jobs?q=fintech) — tirgus, ja ≥15 darbi
+- [ ] Healthcare QA Jobs: Testing Regulated Software (→ /jobs?q=healthcare) — tirgus, ja ≥15 darbi
+- [ ] Accessibility Testing Jobs: WCAG Skills in QA Job Posts (→ /jobs?q=accessibility) — rīki
+- [ ] How to Hire an SDET: Skills, Pay and Interview Loop — darba devējiem, ar /pricing
+- [ ] QA Jobs in Argentina: Remote Roles for Argentine Testers (→ /s/argentina-jobs) — tirgus, ja ≥15 darbi

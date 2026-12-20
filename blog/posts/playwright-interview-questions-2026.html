@@ -1,0 +1,103 @@
+<p><em>Based on 1,336 open QA jobs on QA Job Board, December 2026.</em></p>
+
+<p>Short answer: a Playwright interview in 2026 is rarely only about Playwright. We read 614 QA job posts that mention Playwright and found that 73.5% also ask for CI/CD experience, 51.3% ask for API testing, and more than half also name Selenium or Cypress. So expect questions on locators and auto-waiting, but also on running the suite in a pipeline, testing APIs in the same framework, and explaining why you would pick Playwright over another tool.</p>
+
+<p>If you want to see the roles these questions are for, <a href="https://www.qajobboard.com/jobs?q=playwright">browse open Playwright jobs</a>.</p>
+
+<h2>How common is Playwright in QA job posts?</h2>
+
+<p>In our insights snapshot of 20 December 2026, 300 of the 1,291 QA jobs with a full description mention Playwright (23.2%). Only Selenium appears more often, in 355 posts. For a wider view of how the two compare, see our <a href="https://www.qajobboard.com/blog/playwright-vs-selenium-vs-cypress-2026">Playwright vs Selenium vs Cypress breakdown</a>.</p>
+
+<p>Of 2,584 QA jobs published on the board between 21 October and 19 December 2026, 614 mention Playwright in the title or description. The numbers below come from that larger set.</p>
+
+<table>
+<thead><tr><th>What the Playwright post also asks for</th><th>Posts</th><th>Share of 614</th></tr></thead>
+<tbody>
+<tr><td>CI/CD experience</td><td>451</td><td>73.5%</td></tr>
+<tr><td>Selenium</td><td>336</td><td>54.7%</td></tr>
+<tr><td>API testing</td><td>315</td><td>51.3%</td></tr>
+<tr><td>Test strategy or test plans</td><td>311</td><td>50.7%</td></tr>
+<tr><td>Cypress</td><td>308</td><td>50.2%</td></tr>
+<tr><td>TypeScript</td><td>281</td><td>45.8%</td></tr>
+<tr><td>Postman</td><td>248</td><td>40.4%</td></tr>
+<tr><td>Python</td><td>224</td><td>36.5%</td></tr>
+<tr><td>Flaky tests</td><td>128</td><td>20.8%</td></tr>
+<tr><td>Accessibility testing</td><td>110</td><td>17.9%</td></tr>
+</tbody>
+</table>
+
+<p>Only 185 of the 614 posts (30.1%) mention Playwright without also naming Selenium or Cypress. Most employers list several frameworks.</p>
+
+<h2>Playwright fundamentals</h2>
+
+<h3>1. How does auto-waiting work, and when do you still need an explicit wait?</h3>
+<p>Before an action such as click or fill, Playwright checks that the element is attached, visible, stable, enabled and able to receive events, and it retries until the timeout. Web-first assertions like toBeVisible() or toHaveText() also retry. You still need to wait on purpose for things the DOM does not show, for example a network response (waitForResponse) or a download. A fixed waitForTimeout should not survive in a finished test.</p>
+
+<h3>2. Which locators do you prefer and why?</h3>
+<p>The expected answer is user-facing locators first: getByRole, getByLabel, getByText, then getByTestId when the UI has no stable accessible name. CSS and XPath come last because they break when markup changes. Role-based locators also surface accessibility gaps, and 17.9% of Playwright posts ask for accessibility testing.</p>
+
+<h3>3. What are fixtures and when would you write your own?</h3>
+<p>Fixtures are how Playwright Test gives each test what it needs (page, request, context) and cleans up after it. You write your own when several tests need the same setup, such as a seeded user, an API client or a page object. Fixtures are named in only 37 posts (6.0%), but they come up often in live coding, because they show whether you know the test runner or only the browser API.</p>
+
+<h2>Framework design and test data</h2>
+
+<h3>4. How would you structure a Playwright project for a team?</h3>
+<p>Talk about folders by feature, a small set of page objects or component helpers, custom fixtures, test data builders, and one config with projects for browsers or environments. Page objects are mentioned in only 31 posts (5.0%), so do not oversell them. What employers do write, in 311 posts, is "test strategy" or "test plans": they want to hear why you test what you test, not only how the code is organised.</p>
+
+<h3>5. How do you test APIs with Playwright?</h3>
+<p>Use the built-in request fixture or APIRequestContext to call endpoints, assert on status and body, and use API calls to create test data before a UI test. Since 51.3% of Playwright posts also ask for API testing and 40.4% name Postman, expect a follow-up like "When would you use Postman and when Playwright for the same API?" Our <a href="https://www.qajobboard.com/blog/api-testing-jobs-2026">API testing skills article</a> covers what else these roles ask for.</p>
+
+<h3>6. How do you mock a network response, and when should you not?</h3>
+<p>page.route() lets you fulfil, modify or abort requests, which is useful for error states and slow third-party services. Mocking shows up in 42 posts (6.8%). The good answer includes the limit: if every test mocks the backend, you are no longer testing the integration, so keep a smaller set of end-to-end tests that hit the real API.</p>
+
+<h2>CI/CD, speed and flaky tests</h2>
+
+<h3>7. How do you run Playwright in CI?</h3>
+<p>This is the most likely question on the list, because CI/CD appears in 73.5% of Playwright posts. Describe the official Docker image or npx playwright install --with-deps, running headless, setting workers, sharding across machines with --shard, uploading the HTML report and traces as artifacts, and retrying only in CI. Name the CI tool you have used: GitHub Actions appears in 174 of these posts (28.3%) and Jenkins in 140 (22.8%).</p>
+
+<h3>8. A test passes locally and fails in CI. What do you do?</h3>
+<p>Open the trace from the failed run first. Playwright's trace viewer shows each action, the DOM snapshot, console logs and network calls at the moment of failure. Then check the usual causes: timing that depends on a slower machine, shared test data between parallel workers, a different viewport or time zone, and missing environment variables. Flaky tests are named in 128 posts (20.8%), so have a real example ready.</p>
+
+<h2>Comparison and language questions</h2>
+
+<h3>9. Why Playwright instead of Selenium or Cypress?</h3>
+<p>Keep it factual: built-in auto-waiting, one API for Chromium, Firefox and WebKit, multiple tabs and origins in one test, a test runner with parallelism and tracing included. Then show balance: Selenium has a bigger ecosystem and more languages, and Cypress has a very good local debugging experience. With 54.7% of Playwright posts also naming Selenium, the interviewer may be planning a migration, so ask about it.</p>
+
+<h3>10. Which language do you write Playwright in?</h3>
+<p>Among the 614 posts, TypeScript is mentioned in 45.8%, JavaScript in 41.9%, Python in 36.5%, Java in 27.9% and C# or .NET in 13.5%. Across the whole board, TypeScript appears in 176 posts in the latest snapshot, still behind Python, JavaScript and Java. If the job post names a language, prepare your live-coding answers in it.</p>
+
+<h3>11. Have you used Playwright with AI tools?</h3>
+<p>This question is new. 258 of the 614 posts (42.0%) mention LLMs, generative AI or AI agents somewhere in the text, and 37 (6.0%) mention MCP, often "Playwright MCP" or AI test agents. A good answer is concrete: what you generated with an AI tool, how you reviewed it, and where it failed.</p>
+
+<h2>What Playwright roles pay and who they are for</h2>
+
+<p>Of the 614 posts, 95 list a yearly salary in US dollars. The median midpoint is $120,000, with the middle half between $95,000 and $140,400. For the other 382 QA posts with a yearly USD salary in the same period, the median is $110,000. In the latest insights snapshot, the median across all 257 QA jobs with a salary is $112,000.</p>
+
+<p>Playwright roles lean senior. By title, 245 of the 614 posts (39.9%) are senior, lead, staff or principal roles, and only 7 (1.1%) are junior. 552 (89.9%) are remote and 84 (13.7%) are contracts. The largest group sits in the <a href="https://www.qajobboard.com/s/qa-automation-engineer-jobs">QA Automation Engineer</a> category (196 posts), followed by QA Engineer (158) and SDET (64); see <a href="https://www.qajobboard.com/s/software-development-engineer-in-test-sdet-jobs">open SDET jobs</a>. If you are earlier in your career, our guide to <a href="https://www.qajobboard.com/blog/qa-portfolio-projects-2026">QA portfolio projects</a> shows how to build a Playwright project you can talk through in interviews.</p>
+
+<h2>How to prepare</h2>
+
+<p>Build a small suite against a public demo app with role-based locators, one custom fixture, a saved login state and one API test. Run it in GitHub Actions with sharding and an uploaded report, then break a test on purpose and debug it with the trace viewer. That one project answers the most common questions with something you can show. Before the interview, prepare a story about a flaky test you fixed, and use our list of <a href="https://www.qajobboard.com/blog/questions-to-ask-in-a-qa-interview-2026">questions to ask in a QA interview</a>.</p>
+
+<h2>Frequently asked questions</h2>
+
+<h3>What questions are asked in a Playwright interview?</h3>
+<p>Most interviews cover locators and auto-waiting, fixtures and login state, API testing, and running tests in CI. CI/CD is the most common extra requirement: 73.5% of the 614 Playwright job posts we analysed mention it. Expect at least one question about debugging a failed CI run.</p>
+
+<h3>Is Playwright in demand in 2026?</h3>
+<p>Yes. 300 of the 1,291 QA jobs with a description in our 20 December snapshot mention Playwright (23.2%), second only to Selenium. Over the last two months, 614 posts on the board named it.</p>
+
+<h3>How much does a Playwright automation engineer earn?</h3>
+<p>The median advertised yearly salary in Playwright job posts is $120,000, based on 95 posts with a USD salary. That is above the $112,000 median for all QA jobs with a salary in our latest snapshot. Most of these roles are remote and mid-level or senior.</p>
+
+<h3>Should I learn Playwright with TypeScript or Python?</h3>
+<p>TypeScript is the safer default: it appears in 45.8% of Playwright posts, against 36.5% for Python. If you already work in Python or Java, Playwright supports both, so match the language named in the job post.</p>
+
+<h3>Where can I find Playwright jobs?</h3>
+<p>QA Job Board lists Playwright roles from many sources in one place, and most of them are remote. <a href="https://www.qajobboard.com/jobs?q=playwright">Browse open Playwright jobs</a>, or filter for <a href="https://www.qajobboard.com/s/remote-jobs">remote QA jobs</a>.</p>
+
+<h2>Methodology</h2>
+
+<p>Board-wide figures (300 Playwright posts, 1,291 posts with a description, TypeScript in 176 posts, $112,000 median salary) come from our daily insights snapshot of 20 December 2026. The Playwright-specific figures come from 614 of 2,584 QA jobs in QA Job Board's public jobs.json published between 21 October and 19 December 2026 whose title or description mentions Playwright; skills were counted by keyword match in the description, and salaries use the midpoint of yearly USD ranges. Seniority was read from job titles, so some senior roles without "senior" in the title are counted as mid-level.</p>
+
+<p>Hiring QA engineers? <a href="https://www.qajobboard.com/pricing">Post a QA job</a> on QA Job Board and reach testers who already work with Playwright, Selenium and Cypress.</p>

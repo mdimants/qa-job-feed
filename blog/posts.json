@@ -1,688 +1,697 @@
 [
- {
-  "slug": "qa-engineer-salary-2026",
-  "title": "QA Engineer Salary in 2026: What 1,000+ QA Job Posts Actually Pay",
-  "excerpt": "We analysed every QA job post with a published salary. Median pay, ranges by seniority and role, and what pushes a QA salary up.",
-  "tags": "salary, qa engineer, sdet, career",
-  "meta_title": "QA Engineer Salary 2026: $110k Median (Real Job Post Data)",
-  "meta_description": "QA engineer salaries in 2026 from real job posts: $110k median, SDET $121k, junior $85k. Pay by seniority and role, updated November 29.",
-  "published": "2026-11-05",
-  "jb_id": 3009,
-  "updated": "2026-11-29"
- },
- {
-  "slug": "most-in-demand-qa-automation-tools-2026",
-  "title": "The Most In-Demand QA Automation Tools in 2026 (From 1,146 Job Posts)",
-  "excerpt": "Selenium, Playwright or Cypress? We counted which testing tools and languages employers ask for in real QA job descriptions.",
-  "tags": "playwright, selenium, cypress, test automation, skills",
-  "meta_title": "QA Automation Tools & Languages Employers Want in 2026",
-  "meta_description": "Which test automation tools, languages, API, performance and CI/CD skills employers ask for in 2026, counted from 1,000+ real QA job posts.",
-  "published": "2026-11-05",
-  "jb_id": 3010,
-  "updated": "2026-11-18"
- },
- {
-  "slug": "how-to-get-your-first-qa-job-2026",
-  "title": "How to Get Your First QA Job in 2026: A Junior QA Roadmap",
-  "excerpt": "Only 4% of QA jobs are junior. Here is the skills order, portfolio and job search plan that gets beginners hired.",
-  "tags": "junior qa, career, software tester, beginners",
-  "meta_title": "How to Get a QA Job With No Experience (2026 Roadmap)",
-  "meta_description": "Only 4% of QA jobs are junior. The skills, portfolio and job search plan that get beginners hired as QA testers in 2026, with real salary data.",
-  "published": "2026-11-05",
-  "jb_id": 3011,
-  "updated": "2026-12-06"
- },
- {
-  "slug": "remote-qa-jobs-2026-who-is-hiring",
-  "title": "Remote QA Jobs in 2026: Who's Hiring and Where You Can Actually Work From",
-  "excerpt": "Only 1.3% of remote QA jobs accept candidates from anywhere. Where remote QA jobs are open, who is hiring and how to find one you can actually get.",
-  "tags": "remote jobs, qa engineer, job search, career",
-  "meta_title": "Remote QA Jobs 2026: 710 Companies Hiring Testers Now",
-  "meta_description": "1,038 remote QA jobs from 710 companies: who is hiring remote QA engineers and testers, which countries they hire in and what they pay (Nov 2026).",
-  "published": "2026-11-05",
-  "jb_id": 3012,
-  "updated": "2026-11-22"
- },
- {
-  "slug": "how-to-hire-a-qa-engineer-2026",
-  "title": "How to Hire a QA Engineer in 2026: A Guide for Startups",
-  "excerpt": "What 769 companies hiring QA ask for: which QA role to hire first, salary ranges by level, the tools to name in your job post and a practical interview process.",
-  "tags": "hiring, employers, qa engineer, salary",
-  "meta_title": "How to Hire a QA Engineer in 2026 (Startup Guide)",
-  "meta_description": "Hiring your first QA engineer? Salary ranges, in-demand tools and interview steps based on 1,199 open QA jobs from 769 companies (Nov 2026).",
-  "published": "2026-11-06",
-  "jb_id": 3015,
-  "updated": "2026-12-20"
- },
- {
-  "slug": "qa-automation-engineer-interview-questions",
-  "title": "QA Automation Engineer Interview Questions (with Answers) for 2026",
-  "excerpt": "13 QA automation interview questions with answers, chosen from what 239 automation and SDET job posts ask for: Playwright, Selenium, API testing, CI/CD and LLM testing.",
-  "tags": "interview, qa automation, sdet, playwright, selenium",
-  "meta_title": "QA Automation Interview Questions & Answers (2026)",
-  "meta_description": "13 QA automation interview questions with answers, based on 1,081 open QA jobs: Playwright vs Selenium, flaky tests, API testing, CI/CD and LLM testing.",
-  "published": "2026-11-15",
-  "jb_id": 3076,
-  "updated": "2026-11-15"
- },
- {
-  "slug": "best-qa-job-boards-2026",
-  "title": "Best QA Job Boards in 2026: Where to Find Software Testing Jobs",
-  "excerpt": "Where to find QA, SDET and software testing jobs in 2026: niche QA job boards, communities and general job sites compared, plus where employers should post.",
-  "tags": "job search, qa jobs, remote jobs, career, hiring",
-  "meta_title": "Best QA Job Boards 2026: Where to Find Software Testing Jobs",
-  "meta_description": "QA job boards compared: niche boards, Ministry of Testing, LinkedIn, Indeed and Dice. Where to find software testing and remote QA jobs in 2026.",
-  "published": "2026-11-15",
-  "jb_id": 3077
- },
- {
-  "slug": "playwright-jobs-2026",
-  "title": "Playwright Jobs in 2026: Who Hires Playwright Testers and What They Pay",
-  "excerpt": "Playwright appears in 26.1% of QA job posts and 52.6% of automation and SDET roles. Who hires Playwright testers, what else they ask for and what they pay.",
-  "tags": "playwright, test automation, qa jobs, salary, remote jobs",
-  "meta_title": "Playwright Jobs 2026: Who Hires and What They Pay",
-  "meta_description": "Playwright is in 26.1% of QA job posts and 52.6% of automation roles. See who hires Playwright testers, required skills, remote share and salaries.",
-  "published": "2026-11-16",
-  "jb_id": 3081
- },
- {
-  "slug": "playwright-vs-selenium-vs-cypress-2026",
-  "title": "Playwright vs Selenium vs Cypress: What Employers Ask For in 2026",
-  "excerpt": "Selenium is in 30.4% of QA job posts, Playwright 27.0%, Cypress 18.7%. In automation and SDET roles Playwright leads. Data on roles, languages and pay.",
-  "tags": "playwright, selenium, cypress, test automation, qa jobs",
-  "meta_title": "Playwright vs Selenium vs Cypress: Job Demand 2026",
-  "meta_description": "Selenium is in 30.4% of QA job posts, Playwright 27.0%, Cypress 18.7%. See which framework leads in automation roles, languages and salaries.",
-  "published": "2026-11-17",
-  "jb_id": 3086
- },
- {
-  "slug": "remote-sdet-jobs-2026",
-  "title": "Remote SDET Jobs in 2026: Companies Hiring Software Engineers in Test",
-  "excerpt": "91.5% of SDET jobs are remote and the median advertised SDET salary is $130,000. Who is hiring, where you can work from and which skills they ask for.",
-  "tags": "sdet, remote qa jobs, software engineer in test, test automation, qa jobs",
-  "meta_title": "Remote SDET Jobs 2026: Who Hires and What They Pay",
-  "meta_description": "91.5% of SDET jobs are remote and the median SDET salary is $130,000. See which companies hire SDETs, where you can work from and which skills they want.",
-  "published": "2026-11-18",
-  "jb_id": 3095
- },
- {
-  "slug": "qa-jobs-in-germany-2026",
-  "title": "QA Jobs in Germany 2026: Who Is Hiring, Skills and Remote Options",
-  "excerpt": "141 open QA jobs in Germany from 96 companies. Which roles are hiring, how many are remote, how often German and ISTQB are required, and what they pay.",
-  "tags": "germany, qa jobs, software testing, istqb, test manager",
-  "meta_title": "QA Jobs in Germany 2026: Roles, Skills and Remote Options",
-  "meta_description": "141 QA jobs in Germany from 96 companies: 17% remote, 38% ask for German, 36% mention ISTQB. Roles, skills and pay, updated November 2026.",
-  "published": "2026-11-18",
-  "jb_id": 3096
- },
- {
-  "slug": "qa-jobs-in-poland-2026",
-  "title": "QA Jobs in Poland 2026: Remote Roles, Skills and Salaries",
-  "excerpt": "58 open QA jobs in Poland from 45 companies. 86% are remote, 60% mention English, Playwright beats Selenium, and posted pay ranges in PLN by role.",
-  "tags": "poland, qa jobs, software testing, remote qa jobs, b2b",
-  "meta_title": "QA Jobs in Poland 2026: Remote Roles, Skills, Pay",
-  "meta_description": "58 QA jobs in Poland from 45 companies: 86% remote, 31% mention B2B, Playwright in 31% of posts. Roles, skills and PLN salaries, November 2026.",
-  "published": "2026-11-18",
-  "jb_id": 3097
- },
- {
-  "slug": "quality-assurance-jobs-2026",
-  "title": "Quality Assurance Jobs in 2026: Roles, Pay and Where to Find Them",
-  "excerpt": "1,119 open QA jobs from 755 companies: which quality assurance roles are hiring, what they pay (median $110k), how many are junior, and where to find them.",
-  "tags": "quality assurance, qa jobs, qa analyst, software testing, salary",
-  "meta_title": "Quality Assurance Jobs 2026: Roles, Pay, Where to Look",
-  "meta_description": "1,119 QA jobs from 755 companies: 92% remote, median pay $110k, only 4% junior. Roles, salaries, skills and where to find quality assurance jobs.",
-  "published": "2026-11-19",
-  "jb_id": 3098
- },
- {
-  "slug": "qa-jobs-in-romania-2026",
-  "title": "QA Jobs in Romania 2026: Remote Roles, Skills and Employers",
-  "excerpt": "27 open QA jobs in Romania from 18 companies. 93% are remote, Java appears in 48% of posts, German opens senior consulting roles, and there are no junior roles.",
-  "tags": "romania, qa jobs, software testing, remote qa jobs, java",
-  "meta_title": "QA Jobs in Romania 2026: Remote Roles, Skills, Employers",
-  "meta_description": "27 QA jobs in Romania from 18 companies: 93% remote, Java in 48% of posts, 6 ask for German. Roles, skills and employers, November 2026.",
-  "published": "2026-11-19",
-  "jb_id": 3099
- },
- {
-  "slug": "software-testing-jobs-2026",
-  "title": "Software Testing Jobs in 2026: Manual, Automation and SDET",
-  "excerpt": "157 manual and general tester jobs, 196 automation roles and 66 SDET roles: how the three software testing tracks differ in tools, contracts, seniority and pay.",
-  "tags": "software testing, software tester, manual testing, qa automation, sdet",
-  "meta_title": "Software Testing Jobs 2026: Manual, Automation, SDET",
-  "meta_description": "Software testing jobs compared: 157 manual tester, 196 automation and 66 SDET roles open now, with tools, contract share, remote options and salaries.",
-  "published": "2026-11-19",
-  "jb_id": 3105
- },
- {
-  "slug": "qa-jobs-for-freshers-2026",
-  "title": "QA Jobs for Freshers in 2026: Entry-Level Testing Roles You Can Apply For Now",
-  "excerpt": "We found 56 entry-level QA jobs from 48 companies, 40 of them remote. Where they are, what they pay and which skills juniors need to get hired.",
-  "tags": "junior qa, qa jobs for freshers, entry level qa, qa internship, software testing",
-  "meta_title": "QA Jobs for Freshers 2026: Entry-Level Testing Roles",
-  "meta_description": "56 entry-level QA jobs open now from 48 companies, 40 remote. Junior QA salaries, locations and the skills employers ask freshers for.",
-  "published": "2026-11-20",
-  "jb_id": 3104
- },
- {
-  "slug": "manual-qa-tester-jobs-2026",
-  "title": "Manual QA Tester Jobs in 2026: Who Still Hires and What They Ask For",
-  "excerpt": "Manual testing is 3.5% of QA jobs, but 42 of 49 manual listings are remote. Here is who hires manual testers in 2026 and the skills they expect.",
-  "tags": "manual testing, manual qa tester, qa jobs, software testing, remote qa jobs",
-  "meta_title": "Manual QA Tester Jobs in 2026: Who Hires and Skills",
-  "meta_description": "49 manual QA tester jobs analysed: where they are, which companies hire, and why Postman, SQL and Jira matter more than automation tools.",
-  "published": "2026-11-20",
-  "jb_id": 3106
- },
- {
-  "slug": "qa-jobs-in-portugal-and-spain-2026",
-  "title": "QA Jobs in Portugal and Spain for English Speakers (2026)",
-  "excerpt": "33 open QA jobs in Portugal and Spain: which ones are in English, what they pay, which tools they ask for and how remote they really are.",
-  "tags": "portugal, spain, qa jobs, remote qa jobs, software testing",
-  "meta_title": "QA Jobs in Portugal and Spain for English Speakers (2026)",
-  "meta_description": "33 open QA jobs in Portugal and Spain: 15 of 17 Portugal ads are in English, half of Spain's need Spanish. Pay, tools and remote rules.",
-  "published": "2026-11-20",
-  "jb_id": 3108
- },
- {
-  "slug": "qa-jobs-in-canada-2026",
-  "title": "QA Jobs in Canada: Remote Roles and Salaries (2026)",
-  "excerpt": "89 open QA jobs in Canada: 75 are remote for Canadian residents, the median advertised salary is CAD 112,500, and Playwright now leads Selenium.",
-  "tags": "canada, qa jobs, remote qa jobs, qa salary, software testing",
-  "meta_title": "QA Jobs in Canada: Remote Roles and Salaries (2026)",
-  "meta_description": "89 open QA jobs in Canada: 75 remote for Canadian residents, median advertised pay CAD 112,500, Playwright ahead of Selenium. Where to apply.",
-  "published": "2026-11-21",
-  "jb_id": 3110
- },
- {
-  "slug": "test-manager-jobs-2026",
-  "title": "Test Manager Jobs in 2026: Salaries and Remote Openings",
-  "excerpt": "34 software test manager and QA manager jobs: 29 are remote, US ads with pay have a median of about $164,000, and most want test strategy plus automation.",
-  "tags": "test manager, qa manager, qa jobs, qa salary, remote qa jobs",
-  "meta_title": "Test Manager Jobs 2026: Salaries and Remote Openings",
-  "meta_description": "34 open test manager and QA manager jobs: 29 remote, US median pay about $164,000, 8 years typical experience. Skills employers ask for and where to apply.",
-  "published": "2026-11-22",
-  "jb_id": 3113
- },
- {
-  "slug": "qa-lead-jobs-2026",
-  "title": "QA Lead Jobs in 2026: What Companies Expect From a QA Lead",
-  "excerpt": "We analysed 115 open QA lead, test lead and lead QA engineer jobs: duties, tools, salaries (US median about $138,000) and where the remote roles are.",
-  "tags": "qa lead, test lead, career, salary, remote",
-  "meta_title": "QA Lead Jobs 2026: Skills, Salary and Remote Roles",
-  "meta_description": "115 open QA lead jobs analysed: what companies expect, which tools they ask for, US median pay of about $138,000 and where the remote roles are.",
-  "published": "2026-11-23",
-  "jb_id": 3115
- },
- {
-  "slug": "cypress-jobs-2026",
-  "title": "Cypress Jobs in 2026: Who Hires Cypress Testers and What They Pay",
-  "excerpt": "Cypress appears in 17.5% of QA job posts. We looked at 187 Cypress jobs: roles, remote share, languages, salaries and why 77.5% also ask for Playwright.",
-  "tags": "cypress, test automation, qa jobs, javascript, remote qa jobs",
-  "meta_title": "Cypress Jobs in 2026: Roles, Pay and Remote Openings",
-  "meta_description": "Cypress is in 17.5% of QA job posts. See who hires Cypress testers, the $110k median salary, remote share and what other skills employers ask for.",
-  "published": "2026-11-23",
-  "jb_id": 3116
- },
- {
-  "slug": "salesforce-qa-jobs-2026",
-  "title": "Salesforce QA Jobs in 2026: Skills, Pay and Who Is Hiring",
-  "excerpt": "We analysed 37 Salesforce QA jobs: 91.9% remote, a $110k median salary, and why Apex, Flows and certifications matter more than the test framework.",
-  "tags": "salesforce, salesforce qa, qa jobs, qa salary, remote qa jobs",
-  "meta_title": "Salesforce QA Jobs in 2026: Skills, Pay and Hiring",
-  "meta_description": "37 Salesforce QA jobs analysed: $110k median salary, 91.9% remote, top skills (Apex, Flows, Copado) and the companies hiring Salesforce testers now.",
-  "published": "2026-11-23",
-  "jb_id": 3117
- },
- {
-  "slug": "game-tester-jobs-2026",
-  "title": "Game Tester Jobs in 2026: Game QA, LQA and Who Is Hiring",
-  "excerpt": "We analysed 25 game QA jobs: 84% remote, 60% contract, nearly half LQA roles that need a language rather than experience, and the studios hiring now.",
-  "tags": "game tester, game qa, lqa, qa jobs, remote qa jobs",
-  "meta_title": "Game Tester Jobs in 2026: Game QA, LQA and Hiring",
-  "meta_description": "25 game QA jobs analysed: 84% remote, 60% contract, 12 LQA roles, the skills studios ask for and where to find game tester jobs now.",
-  "published": "2026-11-24",
-  "jb_id": 3128
- },
- {
-  "slug": "performance-testing-jobs-2026",
-  "title": "Performance Testing Jobs in 2026: JMeter, k6 and Gatling Demand",
-  "excerpt": "We analysed 146 QA job posts that mention load testing tools: JMeter leads, k6 suits TypeScript teams, 97.3% are remote and the median salary is $131.5k.",
-  "tags": "performance testing, jmeter, k6, gatling, qa jobs, load testing",
-  "meta_title": "Performance Testing Jobs 2026: JMeter, k6, Gatling",
-  "meta_description": "146 QA jobs mention load testing tools: JMeter in 118 posts, k6 in 67, Gatling in 44. Roles, skills, remote share and a $131.5k median salary.",
-  "published": "2026-11-24",
-  "jb_id": 3131
- },
- {
-  "slug": "qa-jobs-in-latin-america-2026",
-  "title": "QA Jobs in Latin America in 2026: Remote Roles With US Companies",
-  "excerpt": "175 open QA jobs for Latin American candidates, all remote: Brazil leads with 53, then Mexico and Colombia. Who hires, English needs, tools and pay.",
-  "tags": "qa jobs, latin america, latam, remote qa jobs, brazil, mexico, colombia, nearshore",
-  "meta_title": "QA Jobs in Latin America 2026: Remote US Roles",
-  "meta_description": "175 remote QA jobs for Latin America: Brazil 53, Mexico 36, Colombia 19. Who hires, English requirements, top tools and salary examples.",
-  "published": "2026-11-26",
-  "jb_id": 3147
- },
- {
-  "slug": "qa-jobs-in-india-2026",
-  "title": "QA Jobs in India in 2026: Remote Roles You Can Apply For",
-  "excerpt": "137 remote QA jobs open to candidates in India from 91 companies. Who hires, which skills they want, how much experience and what the published pay looks like.",
-  "tags": "qa jobs, india, remote qa jobs, sdet, qa automation, software testing jobs india",
-  "meta_title": "QA Jobs in India 2026: Remote Roles to Apply For",
-  "meta_description": "137 remote QA jobs for India from 91 companies: API testing in 58%, Selenium 46%, Playwright 40%. Who hires, experience needed and pay examples.",
-  "published": "2026-11-26",
-  "jb_id": 3148
- },
- {
-  "slug": "qa-jobs-in-the-united-states-2026",
-  "title": "QA Jobs in the United States in 2026: Salaries and Remote Options",
-  "excerpt": "558 remote QA jobs limited to the US from 385 companies. Median advertised pay, salary by role, the skills employers ask for and how often clearance or citizenship is required.",
-  "tags": "qa jobs, united states, usa, remote qa jobs, qa salary, sdet, qa automation",
-  "meta_title": "QA Jobs in the United States 2026: Salaries and Remote",
-  "meta_description": "558 remote US QA jobs from 385 companies: median pay $116,650, half list salary, 18% need clearance. Pay by role, top skills and who hires.",
-  "published": "2026-11-26",
-  "jb_id": 3149
- },
- {
-  "slug": "qa-engineer-cost-salary-benchmarks-2026",
-  "title": "How Much Does a QA Engineer Cost in 2026? Salary Benchmarks for Employers",
-  "excerpt": "A mid-level QA engineer is advertised at a median of $102,000. Benchmarks by level, role, region and skill from 1,171 open QA jobs, for employers setting a budget.",
-  "tags": "hiring, salary, employers",
-  "meta_title": "QA Engineer Cost in 2026: Salary Benchmarks for Employers",
-  "meta_description": "What a QA engineer costs in 2026: median $102k mid-level, $116k senior, $140k lead. Benchmarks by role, region and skill from 1,171 QA job posts.",
-  "published": "2026-11-27",
-  "jb_id": 3155
- },
- {
-  "slug": "mobile-qa-jobs-2026",
-  "title": "Mobile QA Jobs in 2026: Appium, Espresso, XCUITest and Who Is Hiring",
-  "excerpt": "322 QA job posts ask for mobile testing, but only 48 say mobile in the title. Tools, pay, remote share and how to find mobile QA jobs in 2026.",
-  "tags": "mobile testing, appium, mobile qa, qa jobs, test automation, remote qa jobs",
-  "meta_title": "Mobile QA Jobs 2026: Appium, Espresso, XCUITest",
-  "meta_description": "Mobile QA jobs in 2026: Appium is in 46.6% of 322 mobile testing posts, median pay about $119k, 88.5% remote. Tools, pay and where to find roles.",
-  "published": "2026-11-27",
-  "jb_id": 3156
- },
- {
-  "slug": "api-testing-jobs-2026",
-  "title": "API Testing Jobs in 2026: Postman, REST Assured and the Skills Employers Want",
-  "excerpt": "611 of 1,862 QA job posts (32.8%) ask for API testing, but only 6 say API in the title. Tools, languages, pay and where to find these roles.",
-  "tags": "api testing, postman, rest assured, qa jobs, test automation, remote qa jobs",
-  "meta_title": "API Testing Jobs 2026: Postman & REST Assured Demand",
-  "meta_description": "One in three QA jobs asks for API testing. See which tools employers want, the $116k median salary and where to find remote API testing jobs.",
-  "published": "2026-11-27",
-  "jb_id": 3159
- },
- {
-  "slug": "qa-jobs-weekly-2026-11-28",
-  "title": "QA Jobs Weekly: November 28, 2026",
-  "excerpt": "1,204 open QA jobs from 811 companies, a steady $110k median salary, AI testing up 28% in a week, and 10 of the best new QA jobs posted this week.",
-  "tags": "qa jobs weekly, qa jobs, remote qa jobs, qa salary, playwright, ai testing",
-  "meta_title": "QA Jobs Weekly: November 28, 2026 | 1,204 Open QA Jobs",
-  "meta_description": "This week's QA job market: 1,204 open jobs, $110k median salary, 91.7% remote, Playwright and AI testing growth, plus 10 new QA jobs worth applying for.",
-  "published": "2026-11-28",
-  "jb_id": 3162
- },
- {
-  "slug": "sdet-vs-qa-engineer-2026",
-  "title": "SDET vs QA Engineer in 2026: Skills, Salary and Demand Compared",
-  "excerpt": "SDET posts pay a median $121k vs $98k for QA engineers and ask for CI/CD 84% vs 30% of the time. Skills, seniority and demand from 1,204 QA jobs.",
-  "tags": "sdet, qa engineer, qa salary, test automation, career, qa jobs",
-  "meta_title": "SDET vs QA Engineer 2026: Skills, Salary, Demand",
-  "meta_description": "SDET jobs pay a median $121k vs $98k for QA engineers. Compare skills, tools, seniority and demand from 1,204 real QA job posts.",
-  "published": "2026-11-28",
-  "jb_id": 3163
- },
- {
-  "slug": "qa-engineer-resume-2026",
-  "title": "How to Write a QA Engineer Resume That Gets Interviews (2026)",
-  "excerpt": "We read 1,117 QA job descriptions to see what employers ask for: automation in 73%, a median of 4 years' experience, and the tools to name on your resume.",
-  "tags": "resume, cv, qa engineer, career",
-  "meta_title": "QA Engineer Resume 2026: What 1,100+ Job Posts Ask For",
-  "meta_description": "What to put on a QA engineer resume, from 1,117 job posts: automation in 73%, Selenium 29%, Playwright 26%, median 4 years. Structure, examples, FAQ.",
-  "published": "2026-11-29",
-  "jb_id": 3165
- },
- {
-  "slug": "qa-jobs-in-europe-2026",
-  "title": "QA Jobs in Europe: Countries With the Most Openings (2026)",
-  "excerpt": "412 open QA jobs in Europe from 257 companies: Poland leads with 63, then the UK (44) and Germany (33). Roles, tools, contracts and where to apply.",
-  "tags": "europe, qa jobs, remote, poland, germany, uk",
-  "meta_title": "QA Jobs in Europe 2026: Countries With the Most Openings",
-  "meta_description": "412 open QA jobs in Europe: Poland 63, UK 44, Germany 33. Playwright beats Selenium in Europe (26.5% vs 23.3%). Roles, contracts, salaries and FAQ.",
-  "published": "2026-11-30",
-  "jb_id": 3176
- },
- {
-  "slug": "python-vs-java-vs-typescript-test-automation-jobs-2026",
-  "title": "Python vs Java vs TypeScript for Test Automation Jobs (2026)",
-  "excerpt": "Python is named in 25.2% of QA job posts, Java in 19.8%, TypeScript in 16.4%. Which frameworks, salaries and remote shares go with each language.",
-  "tags": "python, java, typescript, test automation, playwright, selenium",
-  "meta_title": "Python vs Java vs TypeScript for QA Automation Jobs 2026",
-  "meta_description": "Python appears in 25.2% of QA job posts, Java 19.8%, TypeScript 16.4%. Framework pairs, salaries and remote share by language, from real QA job data.",
-  "published": "2026-11-30",
-  "jb_id": 3179
- },
- {
-  "slug": "qa-jobs-in-the-uk-2026",
-  "title": "QA Jobs in the UK (2026): Remote Roles, Pay and Top Employers",
-  "excerpt": "75 open QA jobs in the UK from 60 employers: 41 remote UK-only roles, salary examples from GBP 40,000 to 90,200, and the skills UK employers ask for.",
-  "tags": "uk, united kingdom, qa jobs, remote, penetration testing, ir35",
-  "meta_title": "QA Jobs in the UK 2026: Remote Roles, Pay, Employers",
-  "meta_description": "75 open QA jobs in the UK from 60 employers. 41 are remote UK-only, pay examples GBP 40k to 90k, and the CI/CD, API and Python skills employers want.",
-  "published": "2026-12-02",
-  "jb_id": 3193
- },
- {
-  "slug": "ai-testing-jobs-2026",
-  "title": "AI Testing Jobs in 2026: QA Roles That Ask for LLM Testing Skills",
-  "excerpt": "150 of 1,166 QA jobs (12.9%) mention LLMs or GenAI. What AI testing roles ask for, how senior they are, what they pay and how to show the skill on your CV.",
-  "tags": "ai testing, llm testing, genai, qa jobs, playwright, python",
-  "meta_title": "AI Testing Jobs 2026: QA Roles Asking for LLM Skills",
-  "meta_description": "12.9% of QA jobs now mention LLMs or GenAI. See the skills AI testing roles ask for, seniority, remote share, salaries and how to get hired.",
-  "published": "2026-12-02",
-  "jb_id": 3195
- },
- {
-  "slug": "contract-vs-full-time-qa-jobs-2026",
-  "title": "Contract vs Full-Time QA Jobs in 2026: Pay, Remote Work and Demand",
-  "excerpt": "168 of 1,208 open QA jobs are contracts. We compare contract and full-time QA roles: remote share, hourly rates, skills and where contracts are open.",
-  "tags": "contract qa jobs, freelance qa, qa salary, remote qa jobs, manual testing, b2b",
-  "meta_title": "Contract vs Full-Time QA Jobs 2026: Pay and Demand",
-  "meta_description": "168 of 1,208 QA jobs are contracts and 95% are remote. Compare contract hourly rates with full-time QA salaries, skills and where contracts are open.",
-  "published": "2026-12-02",
-  "jb_id": 3197
- },
- {
-  "slug": "istqb-certification-worth-it-2026",
-  "title": "ISTQB in 2026: Is QA Certification Still Worth It? (Job Post Data)",
-  "excerpt": "Only 11.6% of described QA job listings mention ISTQB, and most call it a plus. See which roles and countries still ask for it, and what it does to pay.",
-  "tags": "istqb, qa certification, software testing certification, test manager, qa career, europe qa jobs",
-  "meta_title": "Is ISTQB Worth It in 2026? What QA Job Posts Show",
-  "meta_description": "272 of 2,337 QA listings mention ISTQB, mostly as a plus. See which roles and countries ask for it most and whether it raises QA salaries.",
-  "published": "2026-12-03",
-  "jb_id": 3233
- },
- {
-  "slug": "qa-jobs-in-the-philippines-2026",
-  "title": "QA Jobs in the Philippines: Remote Software Testing Roles in 2026",
-  "excerpt": "We analysed 50 QA jobs open to candidates in the Philippines: 35 remote software testing roles from 27 companies. Tools, experience, pay and shifts.",
-  "tags": "philippines, qa jobs, remote qa jobs, software testing, playwright, work from home",
-  "meta_title": "QA Jobs in the Philippines (2026): Remote Testing Roles",
-  "meta_description": "35 remote software QA jobs open to the Philippines: who hires, Playwright in 49% of ads, a 3-year median experience ask, and what pay ads show.",
-  "published": "2026-12-03",
-  "jb_id": 3234
- },
- {
-  "slug": "qa-analyst-jobs-2026",
-  "title": "QA Analyst Jobs in 2026: Salary, Skills and Who's Hiring",
-  "excerpt": "88 of 1,195 open QA jobs are QA Analyst roles. Median advertised pay is $88,000, and half of the ads focus on test cases and regression, not code.",
-  "tags": "qa analyst, qa analyst jobs, qa analyst salary, software testing, remote qa jobs",
-  "meta_title": "QA Analyst Jobs in 2026: Salary, Skills, Who's Hiring",
-  "meta_description": "88 open QA Analyst jobs analysed: $88k median advertised pay, the tools ads ask for, remote share and how the role compares with QA Engineer.",
-  "published": "2026-12-03",
-  "jb_id": 3243
- },
- {
-  "slug": "salary-in-qa-job-posts-2026",
-  "title": "Should You Put the Salary in a QA Job Post? What the Data Shows",
-  "excerpt": "Only 18% of 1,106 open QA jobs publish a salary. Where pay is shown, how wide QA salary ranges are, and what range to put on your own QA job post.",
-  "tags": "qa hiring, salary transparency, qa job post, qa engineer salary, hiring qa engineers",
-  "meta_title": "Salary in QA Job Posts: Should Employers Show Pay?",
-  "meta_description": "Only 18% of open QA jobs show a salary. Data on who publishes pay, typical range width (35%) and what range to put on your QA job post.",
-  "published": "2026-12-04",
-  "jb_id": 3254
- },
- {
-  "slug": "senior-qa-engineer-jobs-2026",
-  "title": "Senior QA Engineer Jobs in 2026: Pay, Skills and Who Is Hiring",
-  "excerpt": "531 open QA jobs carry a senior title. Median pay for Senior QA Engineer roles is $128k, most ask for 5 years, and CI/CD shows up in almost half of the posts.",
-  "tags": "senior qa engineer, senior qa jobs, qa engineer salary, playwright, ci/cd, remote qa jobs",
-  "meta_title": "Senior QA Engineer Jobs 2026: Salary, Skills, Hiring",
-  "meta_description": "Data from 531 senior QA job posts: median salary $128k, 5 years of experience, 70% remote, and the skills (CI/CD, Playwright, mentoring) employers ask for.",
-  "published": "2026-12-04",
-  "jb_id": 3255
- },
- {
-  "slug": "how-to-write-a-qa-engineer-job-description-2026",
-  "title": "How to Write a QA Engineer Job Description (2026 Template)",
-  "excerpt": "What 1,642 real QA job descriptions contain, where they fall short, and a template you can copy: length, tools, experience, pay and the interview process.",
-  "tags": "hiring, employers, job description, qa engineer",
-  "meta_title": "QA Engineer Job Description: Template and Data (2026)",
-  "meta_description": "A QA engineer job description template based on 1,642 real QA posts: ideal length, which tools to name, years of experience, salary and interview process.",
-  "published": "2026-12-04",
-  "jb_id": 3275
- },
- {
-  "slug": "qa-jobs-weekly-2026-12-05",
-  "title": "QA Jobs Weekly: December 5, 2026",
-  "excerpt": "1,254 open QA jobs, contract roles up from 165 to 217, a $112k median salary, Brazil up from 29 to 49 jobs, and 10 new QA jobs worth applying for.",
-  "tags": "qa jobs weekly, qa jobs, contract qa jobs, remote qa jobs, qa salary, brazil qa jobs",
-  "meta_title": "QA Jobs Weekly: December 5, 2026 | 1,254 Open QA Jobs",
-  "meta_description": "This week's QA job market: 1,254 open jobs, contract roles up 52, $112k median salary, Brazil's jump to 49 jobs, plus 10 new QA jobs worth applying for.",
-  "published": "2026-12-05",
-  "jb_id": 3276
- },
- {
-  "slug": "selenium-jobs-2026",
-  "title": "Selenium Jobs in 2026: Still the Most Requested QA Tool?",
-  "excerpt": "Selenium is named in 28.5% of QA job posts, but Playwright now leads in newer posts. Who hires Selenium testers, what they pay ($110k median) and what else they ask for.",
-  "tags": "selenium jobs, selenium, test automation jobs, qa automation, playwright, java selenium",
-  "meta_title": "Selenium Jobs in 2026: Demand, Salary and Skills",
-  "meta_description": "Selenium is in 28.5% of QA job posts and pays a $110k median. See which roles ask for it, the languages and tools paired with it, and where to apply.",
-  "published": "2026-12-05",
-  "jb_id": 3281
- },
- {
-  "slug": "qa-portfolio-projects-2026",
-  "title": "QA Portfolio Projects That Get You Hired in 2026",
-  "excerpt": "Five QA portfolio projects built from what 1,190 job posts ask for: a UI suite, API tests, a CI pipeline, a test plan with bug reports, and one specialist add-on.",
-  "tags": "qa portfolio, qa portfolio projects, test automation portfolio, junior qa, qa jobs, playwright, selenium",
-  "meta_title": "QA Portfolio Projects That Get You Hired (2026)",
-  "meta_description": "53% of QA job posts ask for test plans and 43.7% for CI/CD. Five portfolio projects that match what employers want, and what juniors should build first.",
-  "published": "2026-12-06",
-  "jb_id": 3295
- },
- {
-  "slug": "qa-jobs-in-brazil-2026",
-  "title": "QA Jobs in Brazil: Remote Software Testing Roles in 2026",
-  "excerpt": "87 remote QA jobs are open to testers in Brazil from 54 companies. Who is hiring, which tools they ask for, PJ vs CLT, and whether you need English.",
-  "tags": "qa jobs brazil, vagas qa remoto, software testing jobs brazil, remote qa jobs, cypress, playwright, latin america",
-  "meta_title": "QA Jobs in Brazil: Remote Testing Roles (2026)",
-  "meta_description": "87 remote QA jobs open to testers in Brazil. Cypress appears in 36.8% of ads vs 18.1% board-wide. Employers, tools, PJ vs CLT and English needs.",
-  "published": "2026-12-06",
-  "jb_id": 3296
- },
- {
-  "slug": "questions-to-ask-in-a-qa-interview-2026",
-  "title": "Questions to Ask in a QA Interview (2026): What Job Posts Leave Out",
-  "excerpt": "Only 5.0% of QA job posts describe release cadence and 18.1% show a salary. The questions to ask in a QA interview, based on 1,374 recent job posts.",
-  "tags": "qa interview, questions to ask in an interview, qa engineer interview, qa career, remote qa jobs, qa salary",
-  "meta_title": "Questions to Ask in a QA Interview (2026 Data)",
-  "meta_description": "What to ask in a QA interview: release cadence, flaky tests, on-call, pay. Only 6.8% of QA job posts mention flaky tests and 18.1% show a salary.",
-  "published": "2026-12-06",
-  "jb_id": 3297
- },
- {
-  "slug": "qa-jobs-in-mexico-and-colombia-2026",
-  "title": "QA Jobs in Mexico and Colombia: Remote Testing Roles in 2026",
-  "excerpt": "65 remote QA jobs are open to testers in Mexico and Colombia. Who hires in each country, which tools they ask for, and why most ads are in English.",
-  "tags": "qa jobs mexico, qa jobs colombia, remote qa jobs, latin america, selenium, playwright, software testing jobs",
-  "meta_title": "QA Jobs in Mexico and Colombia: Remote Roles (2026)",
-  "meta_description": "42 remote QA jobs in Mexico and 23 in Colombia. Selenium is in 47.8% of Colombian ads vs 28.1% board-wide. Employers, tools and English needs.",
-  "published": "2026-12-07",
-  "jb_id": 3299
- },
- {
-  "slug": "qa-automation-engineer-jobs-2026",
-  "title": "QA Automation Engineer Jobs in 2026: Pay, Tools and Who Is Hiring",
-  "excerpt": "365 QA automation engineer jobs from 235 companies. Median pay $117,000, CI/CD in 76.8% of posts and Playwright now ahead of Selenium. What employers want.",
-  "tags": "qa automation engineer jobs, test automation jobs, playwright, selenium, ci/cd, remote qa jobs, qa salary",
-  "meta_title": "QA Automation Engineer Jobs 2026: Pay and Skills",
-  "meta_description": "365 QA automation engineer jobs, median salary $117,000. Playwright is in 50% of posts, CI/CD in 76.8%. Who is hiring and what they ask for.",
-  "published": "2026-12-07",
-  "jb_id": 3300
- },
- {
-  "slug": "hiring-a-remote-qa-engineer-abroad-2026",
-  "title": "Hiring a Remote QA Engineer Abroad: Countries, Pay and Time Zones",
-  "excerpt": "65% of remote QA jobs on QA Job Board hire outside the US. Where employers hire from, why pay data is thin abroad, and what to put in the post.",
-  "tags": "hiring, employers, remote qa, hire qa engineer abroad, employer of record, time zones",
-  "meta_title": "Hiring a Remote QA Engineer Abroad (2026 Data)",
-  "meta_description": "Where companies hire remote QA engineers, how pay and contracts differ by region, and how to handle time zones. Based on 1,823 remote QA jobs.",
-  "published": "2026-12-07",
-  "jb_id": 3303
- },
- {
-  "slug": "manual-to-automation-testing-2026",
-  "title": "From Manual Tester to Automation Engineer: What Job Posts Ask For in 2026",
-  "excerpt": "Half of manual QA job posts already mention automation. What employers add for automation roles, the pay gap, and a step-by-step path from manual to automation.",
-  "tags": "career, manual testing, test automation, qa automation engineer, career switch, playwright, selenium",
-  "meta_title": "Manual to Automation Testing: 2026 Career Guide",
-  "meta_description": "What automation QA job posts ask for that manual ones don't: languages, frameworks, CI and pay. Based on 76 manual and 431 automation QA jobs.",
-  "published": "2026-12-08",
-  "jb_id": 3306
- },
- {
-  "slug": "jmeter-load-testing-interview-questions-2026",
-  "title": "JMeter and Load Testing Interview Questions (2026)",
-  "excerpt": "12 JMeter and load testing interview questions with model answers, based on what 300 QA job posts that name JMeter, k6 or Gatling actually ask for.",
-  "tags": "jmeter, load testing, performance testing, interview questions, k6, gatling, qa interview",
-  "meta_title": "JMeter & Load Testing Interview Questions 2026",
-  "meta_description": "JMeter, k6 and load testing interview questions with answers, based on 300 QA job posts: tools, metrics, bottlenecks, CI/CD and pay.",
-  "published": "2026-12-08",
-  "jb_id": 3310
- },
- {
-  "slug": "qa-lead-vs-test-manager-2026",
-  "title": "QA Lead vs Test Manager: Responsibilities and Pay (2026)",
-  "excerpt": "QA lead or test manager? What 120 current job posts say about scope, hands-on work, people management and pay: about $135k for leads vs $176k for managers.",
-  "tags": "qa lead, test manager, test lead, qa career, qa salary, qa management",
-  "meta_title": "QA Lead vs Test Manager: Duties and Pay in 2026",
-  "meta_description": "QA lead vs test manager compared using 120 job posts: scope, hands-on work, people management, risk, budget and median pay of $135k vs $176k.",
-  "published": "2026-12-08",
-  "jb_id": 3314
- },
- {
-  "slug": "ci-cd-skills-for-qa-engineers-2026",
-  "title": "CI/CD Skills for QA Engineers in 2026: Jenkins, GitHub Actions and Docker",
-  "excerpt": "40% of QA job posts mention CI/CD, rising to 86% of SDET roles. Which pipeline tools employers name, which roles need them and what they pay.",
-  "tags": "ci/cd, jenkins, github actions, docker, test automation, qa skills, sdet",
-  "meta_title": "CI/CD Skills for QA Engineers in 2026: What Jobs Ask",
-  "meta_description": "How often QA jobs ask for Jenkins, GitHub Actions, Docker and Kubernetes, which roles need CI/CD and how pay compares, from 2,237 job posts.",
-  "published": "2026-12-09",
-  "jb_id": 3318
- },
- {
-  "slug": "sql-skills-for-qa-engineers-2026",
-  "title": "SQL Skills for QA Engineers in 2026: What Job Posts Ask For",
-  "excerpt": "SQL appears in 23% of QA job descriptions and half of manual tester posts. Which databases employers name, how much SQL you need and whether it pays more.",
-  "tags": "sql, qa skills, database testing, postgresql, manual testing, api testing, data validation",
-  "meta_title": "SQL Skills for QA Engineers in 2026: What Jobs Ask",
-  "meta_description": "How often QA jobs ask for SQL, which roles and databases come up, how much SQL testers need and how pay compares, from 2,237 QA job posts.",
-  "published": "2026-12-09",
-  "jb_id": 3320
- },
- {
-  "slug": "qa-jobs-in-ukraine-2026",
-  "title": "QA Jobs in Ukraine in 2026: Remote Roles, Skills and Who Is Hiring",
-  "excerpt": "33 QA jobs open to candidates in Ukraine in two months, all remote. Which roles, tools and English levels employers ask for, and where else to look.",
-  "tags": "ukraine, remote qa jobs, qa jobs by country, postman, playwright, job market",
-  "meta_title": "QA Jobs in Ukraine 2026: Remote Roles and Skills",
-  "meta_description": "QA jobs in Ukraine in 2026: 33 remote testing roles, the tools employers ask for (Postman, Playwright, API), English requirements and where to apply.",
-  "published": "2026-12-09",
-  "jb_id": 3323
- },
- {
-  "slug": "part-time-freelance-qa-jobs-2026",
-  "title": "Part-Time and Freelance QA Jobs in 2026: Who Hires, Hours and Pay",
-  "excerpt": "109 part-time, freelance and flexible-hours QA jobs in two months: who hires, what the work is, typical hours and the hourly rates listings advertise.",
-  "tags": "part-time qa jobs, freelance qa jobs, remote qa jobs, crowdtesting, software tester, job market",
-  "meta_title": "Part-Time and Freelance QA Jobs 2026: Hours and Pay",
-  "meta_description": "Part-time and freelance QA jobs in 2026: 109 flexible testing roles, who hires (crowdtesting, game LQA), typical hours, hourly rates and where to apply.",
-  "published": "2026-12-17",
-  "jb_id": 3508
- },
- {
-  "slug": "jira-testrail-qa-jobs-2026",
-  "title": "Jira and TestRail in QA Job Posts: How Often Employers Ask (2026)",
-  "excerpt": "Jira is named in 22.2% of QA job descriptions, TestRail in 5.5%. Which roles ask for them, what else those posts require and what they pay.",
-  "tags": "jira, testrail, test management, qa tools, manual testing, qa skills",
-  "meta_title": "Jira and TestRail in QA Jobs 2026: How Often Asked",
-  "meta_description": "Jira appears in 22.2% of QA job posts and TestRail in 5.5%. See which QA roles ask for them, the tools that come with them and what those jobs pay.",
-  "published": "2026-12-17",
-  "jb_id": 3510
- },
- {
-  "slug": "qa-automation-take-home-tasks-2026",
-  "title": "QA Automation Take-Home Tasks: What to Ask Candidates (2026)",
-  "excerpt": "Only 10 of 2,352 QA job posts mention a take-home task. What automation posts ask for, how long a test task should take and four formats you can copy.",
-  "tags": "hiring, take-home task, qa automation, sdet, interview process, employers",
-  "meta_title": "QA Automation Take-Home Tasks: What to Ask (2026)",
-  "meta_description": "What to put in a QA automation take-home task: skills 510 automation job posts ask for, sensible time limits and four task formats employers can copy.",
-  "published": "2026-12-18",
-  "jb_id": 3535
- },
- {
-  "slug": "contract-qa-testers-rates-2026",
-  "title": "Contract QA Testers: Hourly Rates and When to Hire One (2026)",
-  "excerpt": "212 of 1,357 open QA jobs are contract roles. What contract QA testers charge per hour, how long contracts run, and when a contractor beats a full-time hire.",
-  "tags": "hiring, contract qa, employers, qa rates, freelance qa, remote qa",
-  "meta_title": "Contract QA Tester Rates in 2026: What Employers Pay",
-  "meta_description": "Contract QA testers charge a median $35/hour ($58 in the US) in posts we track. Contract lengths, skills and when to hire a contractor vs full-time.",
-  "published": "2026-12-18",
-  "jb_id": 3536
- },
- {
-  "slug": "csharp-dotnet-test-automation-jobs-2026",
-  "title": "C# and .NET Test Automation Jobs in 2026: Tools, Pay and Demand",
-  "excerpt": "C# appears in 7.3% of QA job descriptions. What 180 C# and .NET test jobs ask for: Selenium vs Playwright, NUnit, SpecFlow, Azure DevOps, pay and remote.",
-  "tags": "c#, .net, test automation, playwright, selenium, azure devops",
-  "meta_title": "C# and .NET Test Automation Jobs (2026): Tools and Pay",
-  "meta_description": "C# is named in 7.3% of QA job posts. What 180 C# test jobs ask for (Selenium, Playwright, NUnit, Azure DevOps), median pay and where to apply.",
-  "published": "2026-12-18",
-  "jb_id": 3537
- },
- {
-  "slug": "qa-jobs-weekly-2026-12-19",
-  "title": "QA Jobs Weekly: December 19, 2026",
-  "excerpt": "1,323 open QA jobs, new postings down from 333 to 259 a week before the holidays, a $112k median salary, AI testing still growing, and 10 new QA jobs to apply for.",
-  "tags": "qa jobs weekly, qa jobs, remote qa jobs, qa salary, ai testing jobs, qa hiring december",
-  "meta_title": "QA Jobs Weekly: December 19, 2026 | 1,323 Open QA Jobs",
-  "meta_description": "This week's QA job market: 1,323 open jobs, new postings down to 259 ahead of the holidays, $112k median salary, AI testing up, plus 10 new QA jobs.",
-  "published": "2026-12-19",
-  "jb_id": 3648
- },
- {
-  "slug": "aws-for-qa-engineers-2026",
-  "title": "AWS for QA Engineers: Cloud Skills in Testing Jobs (2026)",
-  "excerpt": "AWS is named in 11.2% of QA job descriptions and 35% of SDET posts. What 140 AWS QA jobs ask for, which clouds they accept, pay and where to apply.",
-  "tags": "aws, cloud, sdet, test automation, docker, ci/cd",
-  "meta_title": "AWS for QA Engineers (2026): Cloud Skills in Testing Jobs",
-  "meta_description": "AWS appears in 11.2% of QA job posts and 35% of SDET posts. What 140 AWS testing jobs ask for, Azure vs AWS, median pay and where to find them.",
-  "published": "2026-12-19",
-  "jb_id": 3649
- },
- {
-  "slug": "cucumber-bdd-jobs-2026",
-  "title": "Cucumber and BDD Jobs in 2026: Is Gherkin Still Asked For?",
-  "excerpt": "Cucumber or BDD is named in 7.9% of QA job descriptions. What 177 BDD jobs ask for (Java, Selenium, TestNG), who hires, pay and interview questions.",
-  "tags": "cucumber, bdd, gherkin, test automation, selenium, java",
-  "meta_title": "Cucumber and BDD Jobs (2026): Is Gherkin Still Asked For?",
-  "meta_description": "Cucumber/BDD appears in 7.9% of QA job posts. What 177 BDD testing jobs ask for, the Java and Selenium stack, median pay and where to apply.",
-  "published": "2026-12-20",
-  "jb_id": 3653
- },
- {
-  "slug": "test-engineer-jobs-2026",
-  "title": "Test Engineer Jobs in 2026: How They Differ From QA Engineer Roles",
-  "excerpt": "Test Engineer vs QA Engineer in 745 job posts: Test Engineer roles mention hardware 4x as often, are less remote (59% vs 87%) and pay a median $108k.",
-  "tags": "test engineer, qa engineer, software testing jobs, embedded testing, hardware testing, salary",
-  "meta_title": "Test Engineer Jobs (2026): How They Differ From QA Engineer",
-  "meta_description": "Test Engineer vs QA Engineer from 745 job posts: skills, hardware and embedded work, remote share (59% vs 87%), median pay of $108k and where to apply.",
-  "published": "2026-12-20",
-  "jb_id": 3654
- }
+  {
+    "slug": "qa-engineer-salary-2026",
+    "title": "QA Engineer Salary in 2026: What 1,000+ QA Job Posts Actually Pay",
+    "excerpt": "We analysed every QA job post with a published salary. Median pay, ranges by seniority and role, and what pushes a QA salary up.",
+    "tags": "salary, qa engineer, sdet, career",
+    "meta_title": "QA Engineer Salary 2026: $110k Median (Real Job Post Data)",
+    "meta_description": "QA engineer salaries in 2026 from real job posts: $110k median, SDET $121k, junior $85k. Pay by seniority and role, updated November 29.",
+    "published": "2026-11-05",
+    "jb_id": 3009,
+    "updated": "2026-11-29"
+  },
+  {
+    "slug": "most-in-demand-qa-automation-tools-2026",
+    "title": "The Most In-Demand QA Automation Tools in 2026 (From 1,146 Job Posts)",
+    "excerpt": "Selenium, Playwright or Cypress? We counted which testing tools and languages employers ask for in real QA job descriptions.",
+    "tags": "playwright, selenium, cypress, test automation, skills",
+    "meta_title": "QA Automation Tools & Languages Employers Want in 2026",
+    "meta_description": "Which test automation tools, languages, API, performance and CI/CD skills employers ask for in 2026, counted from 1,000+ real QA job posts.",
+    "published": "2026-11-05",
+    "jb_id": 3010,
+    "updated": "2026-11-18"
+  },
+  {
+    "slug": "how-to-get-your-first-qa-job-2026",
+    "title": "How to Get Your First QA Job in 2026: A Junior QA Roadmap",
+    "excerpt": "Only 4% of QA jobs are junior. Here is the skills order, portfolio and job search plan that gets beginners hired.",
+    "tags": "junior qa, career, software tester, beginners",
+    "meta_title": "How to Get a QA Job With No Experience (2026 Roadmap)",
+    "meta_description": "Only 4% of QA jobs are junior. The skills, portfolio and job search plan that get beginners hired as QA testers in 2026, with real salary data.",
+    "published": "2026-11-05",
+    "jb_id": 3011,
+    "updated": "2026-12-06"
+  },
+  {
+    "slug": "remote-qa-jobs-2026-who-is-hiring",
+    "title": "Remote QA Jobs in 2026: Who's Hiring and Where You Can Actually Work From",
+    "excerpt": "Only 1.3% of remote QA jobs accept candidates from anywhere. Where remote QA jobs are open, who is hiring and how to find one you can actually get.",
+    "tags": "remote jobs, qa engineer, job search, career",
+    "meta_title": "Remote QA Jobs 2026: 710 Companies Hiring Testers Now",
+    "meta_description": "1,038 remote QA jobs from 710 companies: who is hiring remote QA engineers and testers, which countries they hire in and what they pay (Nov 2026).",
+    "published": "2026-11-05",
+    "jb_id": 3012,
+    "updated": "2026-11-22"
+  },
+  {
+    "slug": "how-to-hire-a-qa-engineer-2026",
+    "title": "How to Hire a QA Engineer in 2026: A Guide for Startups",
+    "excerpt": "What 769 companies hiring QA ask for: which QA role to hire first, salary ranges by level, the tools to name in your job post and a practical interview process.",
+    "tags": "hiring, employers, qa engineer, salary",
+    "meta_title": "How to Hire a QA Engineer in 2026 (Startup Guide)",
+    "meta_description": "Hiring your first QA engineer? Salary ranges, in-demand tools and interview steps based on 1,199 open QA jobs from 769 companies (Nov 2026).",
+    "published": "2026-11-06",
+    "jb_id": 3015,
+    "updated": "2026-12-20"
+  },
+  {
+    "slug": "qa-automation-engineer-interview-questions",
+    "title": "QA Automation Engineer Interview Questions (with Answers) for 2026",
+    "excerpt": "13 QA automation interview questions with answers, chosen from what 239 automation and SDET job posts ask for: Playwright, Selenium, API testing, CI/CD and LLM testing.",
+    "tags": "interview, qa automation, sdet, playwright, selenium",
+    "meta_title": "QA Automation Interview Questions & Answers (2026)",
+    "meta_description": "13 QA automation interview questions with answers, based on 1,081 open QA jobs: Playwright vs Selenium, flaky tests, API testing, CI/CD and LLM testing.",
+    "published": "2026-11-15",
+    "jb_id": 3076,
+    "updated": "2026-11-15"
+  },
+  {
+    "slug": "best-qa-job-boards-2026",
+    "title": "Best QA Job Boards in 2026: Where to Find Software Testing Jobs",
+    "excerpt": "Where to find QA, SDET and software testing jobs in 2026: niche QA job boards, communities and general job sites compared, plus where employers should post.",
+    "tags": "job search, qa jobs, remote jobs, career, hiring",
+    "meta_title": "Best QA Job Boards 2026: Where to Find Software Testing Jobs",
+    "meta_description": "QA job boards compared: niche boards, Ministry of Testing, LinkedIn, Indeed and Dice. Where to find software testing and remote QA jobs in 2026.",
+    "published": "2026-11-15",
+    "jb_id": 3077
+  },
+  {
+    "slug": "playwright-jobs-2026",
+    "title": "Playwright Jobs in 2026: Who Hires Playwright Testers and What They Pay",
+    "excerpt": "Playwright appears in 26.1% of QA job posts and 52.6% of automation and SDET roles. Who hires Playwright testers, what else they ask for and what they pay.",
+    "tags": "playwright, test automation, qa jobs, salary, remote jobs",
+    "meta_title": "Playwright Jobs 2026: Who Hires and What They Pay",
+    "meta_description": "Playwright is in 26.1% of QA job posts and 52.6% of automation roles. See who hires Playwright testers, required skills, remote share and salaries.",
+    "published": "2026-11-16",
+    "jb_id": 3081
+  },
+  {
+    "slug": "playwright-vs-selenium-vs-cypress-2026",
+    "title": "Playwright vs Selenium vs Cypress: What Employers Ask For in 2026",
+    "excerpt": "Selenium is in 30.4% of QA job posts, Playwright 27.0%, Cypress 18.7%. In automation and SDET roles Playwright leads. Data on roles, languages and pay.",
+    "tags": "playwright, selenium, cypress, test automation, qa jobs",
+    "meta_title": "Playwright vs Selenium vs Cypress: Job Demand 2026",
+    "meta_description": "Selenium is in 30.4% of QA job posts, Playwright 27.0%, Cypress 18.7%. See which framework leads in automation roles, languages and salaries.",
+    "published": "2026-11-17",
+    "jb_id": 3086
+  },
+  {
+    "slug": "remote-sdet-jobs-2026",
+    "title": "Remote SDET Jobs in 2026: Companies Hiring Software Engineers in Test",
+    "excerpt": "91.5% of SDET jobs are remote and the median advertised SDET salary is $130,000. Who is hiring, where you can work from and which skills they ask for.",
+    "tags": "sdet, remote qa jobs, software engineer in test, test automation, qa jobs",
+    "meta_title": "Remote SDET Jobs 2026: Who Hires and What They Pay",
+    "meta_description": "91.5% of SDET jobs are remote and the median SDET salary is $130,000. See which companies hire SDETs, where you can work from and which skills they want.",
+    "published": "2026-11-18",
+    "jb_id": 3095
+  },
+  {
+    "slug": "qa-jobs-in-germany-2026",
+    "title": "QA Jobs in Germany 2026: Who Is Hiring, Skills and Remote Options",
+    "excerpt": "141 open QA jobs in Germany from 96 companies. Which roles are hiring, how many are remote, how often German and ISTQB are required, and what they pay.",
+    "tags": "germany, qa jobs, software testing, istqb, test manager",
+    "meta_title": "QA Jobs in Germany 2026: Roles, Skills and Remote Options",
+    "meta_description": "141 QA jobs in Germany from 96 companies: 17% remote, 38% ask for German, 36% mention ISTQB. Roles, skills and pay, updated November 2026.",
+    "published": "2026-11-18",
+    "jb_id": 3096
+  },
+  {
+    "slug": "qa-jobs-in-poland-2026",
+    "title": "QA Jobs in Poland 2026: Remote Roles, Skills and Salaries",
+    "excerpt": "58 open QA jobs in Poland from 45 companies. 86% are remote, 60% mention English, Playwright beats Selenium, and posted pay ranges in PLN by role.",
+    "tags": "poland, qa jobs, software testing, remote qa jobs, b2b",
+    "meta_title": "QA Jobs in Poland 2026: Remote Roles, Skills, Pay",
+    "meta_description": "58 QA jobs in Poland from 45 companies: 86% remote, 31% mention B2B, Playwright in 31% of posts. Roles, skills and PLN salaries, November 2026.",
+    "published": "2026-11-18",
+    "jb_id": 3097
+  },
+  {
+    "slug": "quality-assurance-jobs-2026",
+    "title": "Quality Assurance Jobs in 2026: Roles, Pay and Where to Find Them",
+    "excerpt": "1,119 open QA jobs from 755 companies: which quality assurance roles are hiring, what they pay (median $110k), how many are junior, and where to find them.",
+    "tags": "quality assurance, qa jobs, qa analyst, software testing, salary",
+    "meta_title": "Quality Assurance Jobs 2026: Roles, Pay, Where to Look",
+    "meta_description": "1,119 QA jobs from 755 companies: 92% remote, median pay $110k, only 4% junior. Roles, salaries, skills and where to find quality assurance jobs.",
+    "published": "2026-11-19",
+    "jb_id": 3098
+  },
+  {
+    "slug": "qa-jobs-in-romania-2026",
+    "title": "QA Jobs in Romania 2026: Remote Roles, Skills and Employers",
+    "excerpt": "27 open QA jobs in Romania from 18 companies. 93% are remote, Java appears in 48% of posts, German opens senior consulting roles, and there are no junior roles.",
+    "tags": "romania, qa jobs, software testing, remote qa jobs, java",
+    "meta_title": "QA Jobs in Romania 2026: Remote Roles, Skills, Employers",
+    "meta_description": "27 QA jobs in Romania from 18 companies: 93% remote, Java in 48% of posts, 6 ask for German. Roles, skills and employers, November 2026.",
+    "published": "2026-11-19",
+    "jb_id": 3099
+  },
+  {
+    "slug": "software-testing-jobs-2026",
+    "title": "Software Testing Jobs in 2026: Manual, Automation and SDET",
+    "excerpt": "157 manual and general tester jobs, 196 automation roles and 66 SDET roles: how the three software testing tracks differ in tools, contracts, seniority and pay.",
+    "tags": "software testing, software tester, manual testing, qa automation, sdet",
+    "meta_title": "Software Testing Jobs 2026: Manual, Automation, SDET",
+    "meta_description": "Software testing jobs compared: 157 manual tester, 196 automation and 66 SDET roles open now, with tools, contract share, remote options and salaries.",
+    "published": "2026-11-19",
+    "jb_id": 3105
+  },
+  {
+    "slug": "qa-jobs-for-freshers-2026",
+    "title": "QA Jobs for Freshers in 2026: Entry-Level Testing Roles You Can Apply For Now",
+    "excerpt": "We found 56 entry-level QA jobs from 48 companies, 40 of them remote. Where they are, what they pay and which skills juniors need to get hired.",
+    "tags": "junior qa, qa jobs for freshers, entry level qa, qa internship, software testing",
+    "meta_title": "QA Jobs for Freshers 2026: Entry-Level Testing Roles",
+    "meta_description": "56 entry-level QA jobs open now from 48 companies, 40 remote. Junior QA salaries, locations and the skills employers ask freshers for.",
+    "published": "2026-11-20",
+    "jb_id": 3104
+  },
+  {
+    "slug": "manual-qa-tester-jobs-2026",
+    "title": "Manual QA Tester Jobs in 2026: Who Still Hires and What They Ask For",
+    "excerpt": "Manual testing is 3.5% of QA jobs, but 42 of 49 manual listings are remote. Here is who hires manual testers in 2026 and the skills they expect.",
+    "tags": "manual testing, manual qa tester, qa jobs, software testing, remote qa jobs",
+    "meta_title": "Manual QA Tester Jobs in 2026: Who Hires and Skills",
+    "meta_description": "49 manual QA tester jobs analysed: where they are, which companies hire, and why Postman, SQL and Jira matter more than automation tools.",
+    "published": "2026-11-20",
+    "jb_id": 3106
+  },
+  {
+    "slug": "qa-jobs-in-portugal-and-spain-2026",
+    "title": "QA Jobs in Portugal and Spain for English Speakers (2026)",
+    "excerpt": "33 open QA jobs in Portugal and Spain: which ones are in English, what they pay, which tools they ask for and how remote they really are.",
+    "tags": "portugal, spain, qa jobs, remote qa jobs, software testing",
+    "meta_title": "QA Jobs in Portugal and Spain for English Speakers (2026)",
+    "meta_description": "33 open QA jobs in Portugal and Spain: 15 of 17 Portugal ads are in English, half of Spain's need Spanish. Pay, tools and remote rules.",
+    "published": "2026-11-20",
+    "jb_id": 3108
+  },
+  {
+    "slug": "qa-jobs-in-canada-2026",
+    "title": "QA Jobs in Canada: Remote Roles and Salaries (2026)",
+    "excerpt": "89 open QA jobs in Canada: 75 are remote for Canadian residents, the median advertised salary is CAD 112,500, and Playwright now leads Selenium.",
+    "tags": "canada, qa jobs, remote qa jobs, qa salary, software testing",
+    "meta_title": "QA Jobs in Canada: Remote Roles and Salaries (2026)",
+    "meta_description": "89 open QA jobs in Canada: 75 remote for Canadian residents, median advertised pay CAD 112,500, Playwright ahead of Selenium. Where to apply.",
+    "published": "2026-11-21",
+    "jb_id": 3110
+  },
+  {
+    "slug": "test-manager-jobs-2026",
+    "title": "Test Manager Jobs in 2026: Salaries and Remote Openings",
+    "excerpt": "34 software test manager and QA manager jobs: 29 are remote, US ads with pay have a median of about $164,000, and most want test strategy plus automation.",
+    "tags": "test manager, qa manager, qa jobs, qa salary, remote qa jobs",
+    "meta_title": "Test Manager Jobs 2026: Salaries and Remote Openings",
+    "meta_description": "34 open test manager and QA manager jobs: 29 remote, US median pay about $164,000, 8 years typical experience. Skills employers ask for and where to apply.",
+    "published": "2026-11-22",
+    "jb_id": 3113
+  },
+  {
+    "slug": "qa-lead-jobs-2026",
+    "title": "QA Lead Jobs in 2026: What Companies Expect From a QA Lead",
+    "excerpt": "We analysed 115 open QA lead, test lead and lead QA engineer jobs: duties, tools, salaries (US median about $138,000) and where the remote roles are.",
+    "tags": "qa lead, test lead, career, salary, remote",
+    "meta_title": "QA Lead Jobs 2026: Skills, Salary and Remote Roles",
+    "meta_description": "115 open QA lead jobs analysed: what companies expect, which tools they ask for, US median pay of about $138,000 and where the remote roles are.",
+    "published": "2026-11-23",
+    "jb_id": 3115
+  },
+  {
+    "slug": "cypress-jobs-2026",
+    "title": "Cypress Jobs in 2026: Who Hires Cypress Testers and What They Pay",
+    "excerpt": "Cypress appears in 17.5% of QA job posts. We looked at 187 Cypress jobs: roles, remote share, languages, salaries and why 77.5% also ask for Playwright.",
+    "tags": "cypress, test automation, qa jobs, javascript, remote qa jobs",
+    "meta_title": "Cypress Jobs in 2026: Roles, Pay and Remote Openings",
+    "meta_description": "Cypress is in 17.5% of QA job posts. See who hires Cypress testers, the $110k median salary, remote share and what other skills employers ask for.",
+    "published": "2026-11-23",
+    "jb_id": 3116
+  },
+  {
+    "slug": "salesforce-qa-jobs-2026",
+    "title": "Salesforce QA Jobs in 2026: Skills, Pay and Who Is Hiring",
+    "excerpt": "We analysed 37 Salesforce QA jobs: 91.9% remote, a $110k median salary, and why Apex, Flows and certifications matter more than the test framework.",
+    "tags": "salesforce, salesforce qa, qa jobs, qa salary, remote qa jobs",
+    "meta_title": "Salesforce QA Jobs in 2026: Skills, Pay and Hiring",
+    "meta_description": "37 Salesforce QA jobs analysed: $110k median salary, 91.9% remote, top skills (Apex, Flows, Copado) and the companies hiring Salesforce testers now.",
+    "published": "2026-11-23",
+    "jb_id": 3117
+  },
+  {
+    "slug": "game-tester-jobs-2026",
+    "title": "Game Tester Jobs in 2026: Game QA, LQA and Who Is Hiring",
+    "excerpt": "We analysed 25 game QA jobs: 84% remote, 60% contract, nearly half LQA roles that need a language rather than experience, and the studios hiring now.",
+    "tags": "game tester, game qa, lqa, qa jobs, remote qa jobs",
+    "meta_title": "Game Tester Jobs in 2026: Game QA, LQA and Hiring",
+    "meta_description": "25 game QA jobs analysed: 84% remote, 60% contract, 12 LQA roles, the skills studios ask for and where to find game tester jobs now.",
+    "published": "2026-11-24",
+    "jb_id": 3128
+  },
+  {
+    "slug": "performance-testing-jobs-2026",
+    "title": "Performance Testing Jobs in 2026: JMeter, k6 and Gatling Demand",
+    "excerpt": "We analysed 146 QA job posts that mention load testing tools: JMeter leads, k6 suits TypeScript teams, 97.3% are remote and the median salary is $131.5k.",
+    "tags": "performance testing, jmeter, k6, gatling, qa jobs, load testing",
+    "meta_title": "Performance Testing Jobs 2026: JMeter, k6, Gatling",
+    "meta_description": "146 QA jobs mention load testing tools: JMeter in 118 posts, k6 in 67, Gatling in 44. Roles, skills, remote share and a $131.5k median salary.",
+    "published": "2026-11-24",
+    "jb_id": 3131
+  },
+  {
+    "slug": "qa-jobs-in-latin-america-2026",
+    "title": "QA Jobs in Latin America in 2026: Remote Roles With US Companies",
+    "excerpt": "175 open QA jobs for Latin American candidates, all remote: Brazil leads with 53, then Mexico and Colombia. Who hires, English needs, tools and pay.",
+    "tags": "qa jobs, latin america, latam, remote qa jobs, brazil, mexico, colombia, nearshore",
+    "meta_title": "QA Jobs in Latin America 2026: Remote US Roles",
+    "meta_description": "175 remote QA jobs for Latin America: Brazil 53, Mexico 36, Colombia 19. Who hires, English requirements, top tools and salary examples.",
+    "published": "2026-11-26",
+    "jb_id": 3147
+  },
+  {
+    "slug": "qa-jobs-in-india-2026",
+    "title": "QA Jobs in India in 2026: Remote Roles You Can Apply For",
+    "excerpt": "137 remote QA jobs open to candidates in India from 91 companies. Who hires, which skills they want, how much experience and what the published pay looks like.",
+    "tags": "qa jobs, india, remote qa jobs, sdet, qa automation, software testing jobs india",
+    "meta_title": "QA Jobs in India 2026: Remote Roles to Apply For",
+    "meta_description": "137 remote QA jobs for India from 91 companies: API testing in 58%, Selenium 46%, Playwright 40%. Who hires, experience needed and pay examples.",
+    "published": "2026-11-26",
+    "jb_id": 3148
+  },
+  {
+    "slug": "qa-jobs-in-the-united-states-2026",
+    "title": "QA Jobs in the United States in 2026: Salaries and Remote Options",
+    "excerpt": "558 remote QA jobs limited to the US from 385 companies. Median advertised pay, salary by role, the skills employers ask for and how often clearance or citizenship is required.",
+    "tags": "qa jobs, united states, usa, remote qa jobs, qa salary, sdet, qa automation",
+    "meta_title": "QA Jobs in the United States 2026: Salaries and Remote",
+    "meta_description": "558 remote US QA jobs from 385 companies: median pay $116,650, half list salary, 18% need clearance. Pay by role, top skills and who hires.",
+    "published": "2026-11-26",
+    "jb_id": 3149
+  },
+  {
+    "slug": "qa-engineer-cost-salary-benchmarks-2026",
+    "title": "How Much Does a QA Engineer Cost in 2026? Salary Benchmarks for Employers",
+    "excerpt": "A mid-level QA engineer is advertised at a median of $102,000. Benchmarks by level, role, region and skill from 1,171 open QA jobs, for employers setting a budget.",
+    "tags": "hiring, salary, employers",
+    "meta_title": "QA Engineer Cost in 2026: Salary Benchmarks for Employers",
+    "meta_description": "What a QA engineer costs in 2026: median $102k mid-level, $116k senior, $140k lead. Benchmarks by role, region and skill from 1,171 QA job posts.",
+    "published": "2026-11-27",
+    "jb_id": 3155
+  },
+  {
+    "slug": "mobile-qa-jobs-2026",
+    "title": "Mobile QA Jobs in 2026: Appium, Espresso, XCUITest and Who Is Hiring",
+    "excerpt": "322 QA job posts ask for mobile testing, but only 48 say mobile in the title. Tools, pay, remote share and how to find mobile QA jobs in 2026.",
+    "tags": "mobile testing, appium, mobile qa, qa jobs, test automation, remote qa jobs",
+    "meta_title": "Mobile QA Jobs 2026: Appium, Espresso, XCUITest",
+    "meta_description": "Mobile QA jobs in 2026: Appium is in 46.6% of 322 mobile testing posts, median pay about $119k, 88.5% remote. Tools, pay and where to find roles.",
+    "published": "2026-11-27",
+    "jb_id": 3156
+  },
+  {
+    "slug": "api-testing-jobs-2026",
+    "title": "API Testing Jobs in 2026: Postman, REST Assured and the Skills Employers Want",
+    "excerpt": "611 of 1,862 QA job posts (32.8%) ask for API testing, but only 6 say API in the title. Tools, languages, pay and where to find these roles.",
+    "tags": "api testing, postman, rest assured, qa jobs, test automation, remote qa jobs",
+    "meta_title": "API Testing Jobs 2026: Postman & REST Assured Demand",
+    "meta_description": "One in three QA jobs asks for API testing. See which tools employers want, the $116k median salary and where to find remote API testing jobs.",
+    "published": "2026-11-27",
+    "jb_id": 3159
+  },
+  {
+    "slug": "qa-jobs-weekly-2026-11-28",
+    "title": "QA Jobs Weekly: November 28, 2026",
+    "excerpt": "1,204 open QA jobs from 811 companies, a steady $110k median salary, AI testing up 28% in a week, and 10 of the best new QA jobs posted this week.",
+    "tags": "qa jobs weekly, qa jobs, remote qa jobs, qa salary, playwright, ai testing",
+    "meta_title": "QA Jobs Weekly: November 28, 2026 | 1,204 Open QA Jobs",
+    "meta_description": "This week's QA job market: 1,204 open jobs, $110k median salary, 91.7% remote, Playwright and AI testing growth, plus 10 new QA jobs worth applying for.",
+    "published": "2026-11-28",
+    "jb_id": 3162
+  },
+  {
+    "slug": "sdet-vs-qa-engineer-2026",
+    "title": "SDET vs QA Engineer in 2026: Skills, Salary and Demand Compared",
+    "excerpt": "SDET posts pay a median $121k vs $98k for QA engineers and ask for CI/CD 84% vs 30% of the time. Skills, seniority and demand from 1,204 QA jobs.",
+    "tags": "sdet, qa engineer, qa salary, test automation, career, qa jobs",
+    "meta_title": "SDET vs QA Engineer 2026: Skills, Salary, Demand",
+    "meta_description": "SDET jobs pay a median $121k vs $98k for QA engineers. Compare skills, tools, seniority and demand from 1,204 real QA job posts.",
+    "published": "2026-11-28",
+    "jb_id": 3163
+  },
+  {
+    "slug": "qa-engineer-resume-2026",
+    "title": "How to Write a QA Engineer Resume That Gets Interviews (2026)",
+    "excerpt": "We read 1,117 QA job descriptions to see what employers ask for: automation in 73%, a median of 4 years' experience, and the tools to name on your resume.",
+    "tags": "resume, cv, qa engineer, career",
+    "meta_title": "QA Engineer Resume 2026: What 1,100+ Job Posts Ask For",
+    "meta_description": "What to put on a QA engineer resume, from 1,117 job posts: automation in 73%, Selenium 29%, Playwright 26%, median 4 years. Structure, examples, FAQ.",
+    "published": "2026-11-29",
+    "jb_id": 3165
+  },
+  {
+    "slug": "qa-jobs-in-europe-2026",
+    "title": "QA Jobs in Europe: Countries With the Most Openings (2026)",
+    "excerpt": "412 open QA jobs in Europe from 257 companies: Poland leads with 63, then the UK (44) and Germany (33). Roles, tools, contracts and where to apply.",
+    "tags": "europe, qa jobs, remote, poland, germany, uk",
+    "meta_title": "QA Jobs in Europe 2026: Countries With the Most Openings",
+    "meta_description": "412 open QA jobs in Europe: Poland 63, UK 44, Germany 33. Playwright beats Selenium in Europe (26.5% vs 23.3%). Roles, contracts, salaries and FAQ.",
+    "published": "2026-11-30",
+    "jb_id": 3176
+  },
+  {
+    "slug": "python-vs-java-vs-typescript-test-automation-jobs-2026",
+    "title": "Python vs Java vs TypeScript for Test Automation Jobs (2026)",
+    "excerpt": "Python is named in 25.2% of QA job posts, Java in 19.8%, TypeScript in 16.4%. Which frameworks, salaries and remote shares go with each language.",
+    "tags": "python, java, typescript, test automation, playwright, selenium",
+    "meta_title": "Python vs Java vs TypeScript for QA Automation Jobs 2026",
+    "meta_description": "Python appears in 25.2% of QA job posts, Java 19.8%, TypeScript 16.4%. Framework pairs, salaries and remote share by language, from real QA job data.",
+    "published": "2026-11-30",
+    "jb_id": 3179
+  },
+  {
+    "slug": "qa-jobs-in-the-uk-2026",
+    "title": "QA Jobs in the UK (2026): Remote Roles, Pay and Top Employers",
+    "excerpt": "75 open QA jobs in the UK from 60 employers: 41 remote UK-only roles, salary examples from GBP 40,000 to 90,200, and the skills UK employers ask for.",
+    "tags": "uk, united kingdom, qa jobs, remote, penetration testing, ir35",
+    "meta_title": "QA Jobs in the UK 2026: Remote Roles, Pay, Employers",
+    "meta_description": "75 open QA jobs in the UK from 60 employers. 41 are remote UK-only, pay examples GBP 40k to 90k, and the CI/CD, API and Python skills employers want.",
+    "published": "2026-12-02",
+    "jb_id": 3193
+  },
+  {
+    "slug": "ai-testing-jobs-2026",
+    "title": "AI Testing Jobs in 2026: QA Roles That Ask for LLM Testing Skills",
+    "excerpt": "150 of 1,166 QA jobs (12.9%) mention LLMs or GenAI. What AI testing roles ask for, how senior they are, what they pay and how to show the skill on your CV.",
+    "tags": "ai testing, llm testing, genai, qa jobs, playwright, python",
+    "meta_title": "AI Testing Jobs 2026: QA Roles Asking for LLM Skills",
+    "meta_description": "12.9% of QA jobs now mention LLMs or GenAI. See the skills AI testing roles ask for, seniority, remote share, salaries and how to get hired.",
+    "published": "2026-12-02",
+    "jb_id": 3195
+  },
+  {
+    "slug": "contract-vs-full-time-qa-jobs-2026",
+    "title": "Contract vs Full-Time QA Jobs in 2026: Pay, Remote Work and Demand",
+    "excerpt": "168 of 1,208 open QA jobs are contracts. We compare contract and full-time QA roles: remote share, hourly rates, skills and where contracts are open.",
+    "tags": "contract qa jobs, freelance qa, qa salary, remote qa jobs, manual testing, b2b",
+    "meta_title": "Contract vs Full-Time QA Jobs 2026: Pay and Demand",
+    "meta_description": "168 of 1,208 QA jobs are contracts and 95% are remote. Compare contract hourly rates with full-time QA salaries, skills and where contracts are open.",
+    "published": "2026-12-02",
+    "jb_id": 3197
+  },
+  {
+    "slug": "istqb-certification-worth-it-2026",
+    "title": "ISTQB in 2026: Is QA Certification Still Worth It? (Job Post Data)",
+    "excerpt": "Only 11.6% of described QA job listings mention ISTQB, and most call it a plus. See which roles and countries still ask for it, and what it does to pay.",
+    "tags": "istqb, qa certification, software testing certification, test manager, qa career, europe qa jobs",
+    "meta_title": "Is ISTQB Worth It in 2026? What QA Job Posts Show",
+    "meta_description": "272 of 2,337 QA listings mention ISTQB, mostly as a plus. See which roles and countries ask for it most and whether it raises QA salaries.",
+    "published": "2026-12-03",
+    "jb_id": 3233
+  },
+  {
+    "slug": "qa-jobs-in-the-philippines-2026",
+    "title": "QA Jobs in the Philippines: Remote Software Testing Roles in 2026",
+    "excerpt": "We analysed 50 QA jobs open to candidates in the Philippines: 35 remote software testing roles from 27 companies. Tools, experience, pay and shifts.",
+    "tags": "philippines, qa jobs, remote qa jobs, software testing, playwright, work from home",
+    "meta_title": "QA Jobs in the Philippines (2026): Remote Testing Roles",
+    "meta_description": "35 remote software QA jobs open to the Philippines: who hires, Playwright in 49% of ads, a 3-year median experience ask, and what pay ads show.",
+    "published": "2026-12-03",
+    "jb_id": 3234
+  },
+  {
+    "slug": "qa-analyst-jobs-2026",
+    "title": "QA Analyst Jobs in 2026: Salary, Skills and Who's Hiring",
+    "excerpt": "88 of 1,195 open QA jobs are QA Analyst roles. Median advertised pay is $88,000, and half of the ads focus on test cases and regression, not code.",
+    "tags": "qa analyst, qa analyst jobs, qa analyst salary, software testing, remote qa jobs",
+    "meta_title": "QA Analyst Jobs in 2026: Salary, Skills, Who's Hiring",
+    "meta_description": "88 open QA Analyst jobs analysed: $88k median advertised pay, the tools ads ask for, remote share and how the role compares with QA Engineer.",
+    "published": "2026-12-03",
+    "jb_id": 3243
+  },
+  {
+    "slug": "salary-in-qa-job-posts-2026",
+    "title": "Should You Put the Salary in a QA Job Post? What the Data Shows",
+    "excerpt": "Only 18% of 1,106 open QA jobs publish a salary. Where pay is shown, how wide QA salary ranges are, and what range to put on your own QA job post.",
+    "tags": "qa hiring, salary transparency, qa job post, qa engineer salary, hiring qa engineers",
+    "meta_title": "Salary in QA Job Posts: Should Employers Show Pay?",
+    "meta_description": "Only 18% of open QA jobs show a salary. Data on who publishes pay, typical range width (35%) and what range to put on your QA job post.",
+    "published": "2026-12-04",
+    "jb_id": 3254
+  },
+  {
+    "slug": "senior-qa-engineer-jobs-2026",
+    "title": "Senior QA Engineer Jobs in 2026: Pay, Skills and Who Is Hiring",
+    "excerpt": "531 open QA jobs carry a senior title. Median pay for Senior QA Engineer roles is $128k, most ask for 5 years, and CI/CD shows up in almost half of the posts.",
+    "tags": "senior qa engineer, senior qa jobs, qa engineer salary, playwright, ci/cd, remote qa jobs",
+    "meta_title": "Senior QA Engineer Jobs 2026: Salary, Skills, Hiring",
+    "meta_description": "Data from 531 senior QA job posts: median salary $128k, 5 years of experience, 70% remote, and the skills (CI/CD, Playwright, mentoring) employers ask for.",
+    "published": "2026-12-04",
+    "jb_id": 3255
+  },
+  {
+    "slug": "how-to-write-a-qa-engineer-job-description-2026",
+    "title": "How to Write a QA Engineer Job Description (2026 Template)",
+    "excerpt": "What 1,642 real QA job descriptions contain, where they fall short, and a template you can copy: length, tools, experience, pay and the interview process.",
+    "tags": "hiring, employers, job description, qa engineer",
+    "meta_title": "QA Engineer Job Description: Template and Data (2026)",
+    "meta_description": "A QA engineer job description template based on 1,642 real QA posts: ideal length, which tools to name, years of experience, salary and interview process.",
+    "published": "2026-12-04",
+    "jb_id": 3275
+  },
+  {
+    "slug": "qa-jobs-weekly-2026-12-05",
+    "title": "QA Jobs Weekly: December 5, 2026",
+    "excerpt": "1,254 open QA jobs, contract roles up from 165 to 217, a $112k median salary, Brazil up from 29 to 49 jobs, and 10 new QA jobs worth applying for.",
+    "tags": "qa jobs weekly, qa jobs, contract qa jobs, remote qa jobs, qa salary, brazil qa jobs",
+    "meta_title": "QA Jobs Weekly: December 5, 2026 | 1,254 Open QA Jobs",
+    "meta_description": "This week's QA job market: 1,254 open jobs, contract roles up 52, $112k median salary, Brazil's jump to 49 jobs, plus 10 new QA jobs worth applying for.",
+    "published": "2026-12-05",
+    "jb_id": 3276
+  },
+  {
+    "slug": "selenium-jobs-2026",
+    "title": "Selenium Jobs in 2026: Still the Most Requested QA Tool?",
+    "excerpt": "Selenium is named in 28.5% of QA job posts, but Playwright now leads in newer posts. Who hires Selenium testers, what they pay ($110k median) and what else they ask for.",
+    "tags": "selenium jobs, selenium, test automation jobs, qa automation, playwright, java selenium",
+    "meta_title": "Selenium Jobs in 2026: Demand, Salary and Skills",
+    "meta_description": "Selenium is in 28.5% of QA job posts and pays a $110k median. See which roles ask for it, the languages and tools paired with it, and where to apply.",
+    "published": "2026-12-05",
+    "jb_id": 3281
+  },
+  {
+    "slug": "qa-portfolio-projects-2026",
+    "title": "QA Portfolio Projects That Get You Hired in 2026",
+    "excerpt": "Five QA portfolio projects built from what 1,190 job posts ask for: a UI suite, API tests, a CI pipeline, a test plan with bug reports, and one specialist add-on.",
+    "tags": "qa portfolio, qa portfolio projects, test automation portfolio, junior qa, qa jobs, playwright, selenium",
+    "meta_title": "QA Portfolio Projects That Get You Hired (2026)",
+    "meta_description": "53% of QA job posts ask for test plans and 43.7% for CI/CD. Five portfolio projects that match what employers want, and what juniors should build first.",
+    "published": "2026-12-06",
+    "jb_id": 3295
+  },
+  {
+    "slug": "qa-jobs-in-brazil-2026",
+    "title": "QA Jobs in Brazil: Remote Software Testing Roles in 2026",
+    "excerpt": "87 remote QA jobs are open to testers in Brazil from 54 companies. Who is hiring, which tools they ask for, PJ vs CLT, and whether you need English.",
+    "tags": "qa jobs brazil, vagas qa remoto, software testing jobs brazil, remote qa jobs, cypress, playwright, latin america",
+    "meta_title": "QA Jobs in Brazil: Remote Testing Roles (2026)",
+    "meta_description": "87 remote QA jobs open to testers in Brazil. Cypress appears in 36.8% of ads vs 18.1% board-wide. Employers, tools, PJ vs CLT and English needs.",
+    "published": "2026-12-06",
+    "jb_id": 3296
+  },
+  {
+    "slug": "questions-to-ask-in-a-qa-interview-2026",
+    "title": "Questions to Ask in a QA Interview (2026): What Job Posts Leave Out",
+    "excerpt": "Only 5.0% of QA job posts describe release cadence and 18.1% show a salary. The questions to ask in a QA interview, based on 1,374 recent job posts.",
+    "tags": "qa interview, questions to ask in an interview, qa engineer interview, qa career, remote qa jobs, qa salary",
+    "meta_title": "Questions to Ask in a QA Interview (2026 Data)",
+    "meta_description": "What to ask in a QA interview: release cadence, flaky tests, on-call, pay. Only 6.8% of QA job posts mention flaky tests and 18.1% show a salary.",
+    "published": "2026-12-06",
+    "jb_id": 3297
+  },
+  {
+    "slug": "qa-jobs-in-mexico-and-colombia-2026",
+    "title": "QA Jobs in Mexico and Colombia: Remote Testing Roles in 2026",
+    "excerpt": "65 remote QA jobs are open to testers in Mexico and Colombia. Who hires in each country, which tools they ask for, and why most ads are in English.",
+    "tags": "qa jobs mexico, qa jobs colombia, remote qa jobs, latin america, selenium, playwright, software testing jobs",
+    "meta_title": "QA Jobs in Mexico and Colombia: Remote Roles (2026)",
+    "meta_description": "42 remote QA jobs in Mexico and 23 in Colombia. Selenium is in 47.8% of Colombian ads vs 28.1% board-wide. Employers, tools and English needs.",
+    "published": "2026-12-07",
+    "jb_id": 3299
+  },
+  {
+    "slug": "qa-automation-engineer-jobs-2026",
+    "title": "QA Automation Engineer Jobs in 2026: Pay, Tools and Who Is Hiring",
+    "excerpt": "365 QA automation engineer jobs from 235 companies. Median pay $117,000, CI/CD in 76.8% of posts and Playwright now ahead of Selenium. What employers want.",
+    "tags": "qa automation engineer jobs, test automation jobs, playwright, selenium, ci/cd, remote qa jobs, qa salary",
+    "meta_title": "QA Automation Engineer Jobs 2026: Pay and Skills",
+    "meta_description": "365 QA automation engineer jobs, median salary $117,000. Playwright is in 50% of posts, CI/CD in 76.8%. Who is hiring and what they ask for.",
+    "published": "2026-12-07",
+    "jb_id": 3300
+  },
+  {
+    "slug": "hiring-a-remote-qa-engineer-abroad-2026",
+    "title": "Hiring a Remote QA Engineer Abroad: Countries, Pay and Time Zones",
+    "excerpt": "65% of remote QA jobs on QA Job Board hire outside the US. Where employers hire from, why pay data is thin abroad, and what to put in the post.",
+    "tags": "hiring, employers, remote qa, hire qa engineer abroad, employer of record, time zones",
+    "meta_title": "Hiring a Remote QA Engineer Abroad (2026 Data)",
+    "meta_description": "Where companies hire remote QA engineers, how pay and contracts differ by region, and how to handle time zones. Based on 1,823 remote QA jobs.",
+    "published": "2026-12-07",
+    "jb_id": 3303
+  },
+  {
+    "slug": "manual-to-automation-testing-2026",
+    "title": "From Manual Tester to Automation Engineer: What Job Posts Ask For in 2026",
+    "excerpt": "Half of manual QA job posts already mention automation. What employers add for automation roles, the pay gap, and a step-by-step path from manual to automation.",
+    "tags": "career, manual testing, test automation, qa automation engineer, career switch, playwright, selenium",
+    "meta_title": "Manual to Automation Testing: 2026 Career Guide",
+    "meta_description": "What automation QA job posts ask for that manual ones don't: languages, frameworks, CI and pay. Based on 76 manual and 431 automation QA jobs.",
+    "published": "2026-12-08",
+    "jb_id": 3306
+  },
+  {
+    "slug": "jmeter-load-testing-interview-questions-2026",
+    "title": "JMeter and Load Testing Interview Questions (2026)",
+    "excerpt": "12 JMeter and load testing interview questions with model answers, based on what 300 QA job posts that name JMeter, k6 or Gatling actually ask for.",
+    "tags": "jmeter, load testing, performance testing, interview questions, k6, gatling, qa interview",
+    "meta_title": "JMeter & Load Testing Interview Questions 2026",
+    "meta_description": "JMeter, k6 and load testing interview questions with answers, based on 300 QA job posts: tools, metrics, bottlenecks, CI/CD and pay.",
+    "published": "2026-12-08",
+    "jb_id": 3310
+  },
+  {
+    "slug": "qa-lead-vs-test-manager-2026",
+    "title": "QA Lead vs Test Manager: Responsibilities and Pay (2026)",
+    "excerpt": "QA lead or test manager? What 120 current job posts say about scope, hands-on work, people management and pay: about $135k for leads vs $176k for managers.",
+    "tags": "qa lead, test manager, test lead, qa career, qa salary, qa management",
+    "meta_title": "QA Lead vs Test Manager: Duties and Pay in 2026",
+    "meta_description": "QA lead vs test manager compared using 120 job posts: scope, hands-on work, people management, risk, budget and median pay of $135k vs $176k.",
+    "published": "2026-12-08",
+    "jb_id": 3314
+  },
+  {
+    "slug": "ci-cd-skills-for-qa-engineers-2026",
+    "title": "CI/CD Skills for QA Engineers in 2026: Jenkins, GitHub Actions and Docker",
+    "excerpt": "40% of QA job posts mention CI/CD, rising to 86% of SDET roles. Which pipeline tools employers name, which roles need them and what they pay.",
+    "tags": "ci/cd, jenkins, github actions, docker, test automation, qa skills, sdet",
+    "meta_title": "CI/CD Skills for QA Engineers in 2026: What Jobs Ask",
+    "meta_description": "How often QA jobs ask for Jenkins, GitHub Actions, Docker and Kubernetes, which roles need CI/CD and how pay compares, from 2,237 job posts.",
+    "published": "2026-12-09",
+    "jb_id": 3318
+  },
+  {
+    "slug": "sql-skills-for-qa-engineers-2026",
+    "title": "SQL Skills for QA Engineers in 2026: What Job Posts Ask For",
+    "excerpt": "SQL appears in 23% of QA job descriptions and half of manual tester posts. Which databases employers name, how much SQL you need and whether it pays more.",
+    "tags": "sql, qa skills, database testing, postgresql, manual testing, api testing, data validation",
+    "meta_title": "SQL Skills for QA Engineers in 2026: What Jobs Ask",
+    "meta_description": "How often QA jobs ask for SQL, which roles and databases come up, how much SQL testers need and how pay compares, from 2,237 QA job posts.",
+    "published": "2026-12-09",
+    "jb_id": 3320
+  },
+  {
+    "slug": "qa-jobs-in-ukraine-2026",
+    "title": "QA Jobs in Ukraine in 2026: Remote Roles, Skills and Who Is Hiring",
+    "excerpt": "33 QA jobs open to candidates in Ukraine in two months, all remote. Which roles, tools and English levels employers ask for, and where else to look.",
+    "tags": "ukraine, remote qa jobs, qa jobs by country, postman, playwright, job market",
+    "meta_title": "QA Jobs in Ukraine 2026: Remote Roles and Skills",
+    "meta_description": "QA jobs in Ukraine in 2026: 33 remote testing roles, the tools employers ask for (Postman, Playwright, API), English requirements and where to apply.",
+    "published": "2026-12-09",
+    "jb_id": 3323
+  },
+  {
+    "slug": "part-time-freelance-qa-jobs-2026",
+    "title": "Part-Time and Freelance QA Jobs in 2026: Who Hires, Hours and Pay",
+    "excerpt": "109 part-time, freelance and flexible-hours QA jobs in two months: who hires, what the work is, typical hours and the hourly rates listings advertise.",
+    "tags": "part-time qa jobs, freelance qa jobs, remote qa jobs, crowdtesting, software tester, job market",
+    "meta_title": "Part-Time and Freelance QA Jobs 2026: Hours and Pay",
+    "meta_description": "Part-time and freelance QA jobs in 2026: 109 flexible testing roles, who hires (crowdtesting, game LQA), typical hours, hourly rates and where to apply.",
+    "published": "2026-12-17",
+    "jb_id": 3508
+  },
+  {
+    "slug": "jira-testrail-qa-jobs-2026",
+    "title": "Jira and TestRail in QA Job Posts: How Often Employers Ask (2026)",
+    "excerpt": "Jira is named in 22.2% of QA job descriptions, TestRail in 5.5%. Which roles ask for them, what else those posts require and what they pay.",
+    "tags": "jira, testrail, test management, qa tools, manual testing, qa skills",
+    "meta_title": "Jira and TestRail in QA Jobs 2026: How Often Asked",
+    "meta_description": "Jira appears in 22.2% of QA job posts and TestRail in 5.5%. See which QA roles ask for them, the tools that come with them and what those jobs pay.",
+    "published": "2026-12-17",
+    "jb_id": 3510
+  },
+  {
+    "slug": "qa-automation-take-home-tasks-2026",
+    "title": "QA Automation Take-Home Tasks: What to Ask Candidates (2026)",
+    "excerpt": "Only 10 of 2,352 QA job posts mention a take-home task. What automation posts ask for, how long a test task should take and four formats you can copy.",
+    "tags": "hiring, take-home task, qa automation, sdet, interview process, employers",
+    "meta_title": "QA Automation Take-Home Tasks: What to Ask (2026)",
+    "meta_description": "What to put in a QA automation take-home task: skills 510 automation job posts ask for, sensible time limits and four task formats employers can copy.",
+    "published": "2026-12-18",
+    "jb_id": 3535
+  },
+  {
+    "slug": "contract-qa-testers-rates-2026",
+    "title": "Contract QA Testers: Hourly Rates and When to Hire One (2026)",
+    "excerpt": "212 of 1,357 open QA jobs are contract roles. What contract QA testers charge per hour, how long contracts run, and when a contractor beats a full-time hire.",
+    "tags": "hiring, contract qa, employers, qa rates, freelance qa, remote qa",
+    "meta_title": "Contract QA Tester Rates in 2026: What Employers Pay",
+    "meta_description": "Contract QA testers charge a median $35/hour ($58 in the US) in posts we track. Contract lengths, skills and when to hire a contractor vs full-time.",
+    "published": "2026-12-18",
+    "jb_id": 3536
+  },
+  {
+    "slug": "csharp-dotnet-test-automation-jobs-2026",
+    "title": "C# and .NET Test Automation Jobs in 2026: Tools, Pay and Demand",
+    "excerpt": "C# appears in 7.3% of QA job descriptions. What 180 C# and .NET test jobs ask for: Selenium vs Playwright, NUnit, SpecFlow, Azure DevOps, pay and remote.",
+    "tags": "c#, .net, test automation, playwright, selenium, azure devops",
+    "meta_title": "C# and .NET Test Automation Jobs (2026): Tools and Pay",
+    "meta_description": "C# is named in 7.3% of QA job posts. What 180 C# test jobs ask for (Selenium, Playwright, NUnit, Azure DevOps), median pay and where to apply.",
+    "published": "2026-12-18",
+    "jb_id": 3537
+  },
+  {
+    "slug": "qa-jobs-weekly-2026-12-19",
+    "title": "QA Jobs Weekly: December 19, 2026",
+    "excerpt": "1,323 open QA jobs, new postings down from 333 to 259 a week before the holidays, a $112k median salary, AI testing still growing, and 10 new QA jobs to apply for.",
+    "tags": "qa jobs weekly, qa jobs, remote qa jobs, qa salary, ai testing jobs, qa hiring december",
+    "meta_title": "QA Jobs Weekly: December 19, 2026 | 1,323 Open QA Jobs",
+    "meta_description": "This week's QA job market: 1,323 open jobs, new postings down to 259 ahead of the holidays, $112k median salary, AI testing up, plus 10 new QA jobs.",
+    "published": "2026-12-19",
+    "jb_id": 3648
+  },
+  {
+    "slug": "aws-for-qa-engineers-2026",
+    "title": "AWS for QA Engineers: Cloud Skills in Testing Jobs (2026)",
+    "excerpt": "AWS is named in 11.2% of QA job descriptions and 35% of SDET posts. What 140 AWS QA jobs ask for, which clouds they accept, pay and where to apply.",
+    "tags": "aws, cloud, sdet, test automation, docker, ci/cd",
+    "meta_title": "AWS for QA Engineers (2026): Cloud Skills in Testing Jobs",
+    "meta_description": "AWS appears in 11.2% of QA job posts and 35% of SDET posts. What 140 AWS testing jobs ask for, Azure vs AWS, median pay and where to find them.",
+    "published": "2026-12-19",
+    "jb_id": 3649
+  },
+  {
+    "slug": "cucumber-bdd-jobs-2026",
+    "title": "Cucumber and BDD Jobs in 2026: Is Gherkin Still Asked For?",
+    "excerpt": "Cucumber or BDD is named in 7.9% of QA job descriptions. What 177 BDD jobs ask for (Java, Selenium, TestNG), who hires, pay and interview questions.",
+    "tags": "cucumber, bdd, gherkin, test automation, selenium, java",
+    "meta_title": "Cucumber and BDD Jobs (2026): Is Gherkin Still Asked For?",
+    "meta_description": "Cucumber/BDD appears in 7.9% of QA job posts. What 177 BDD testing jobs ask for, the Java and Selenium stack, median pay and where to apply.",
+    "published": "2026-12-20",
+    "jb_id": 3653
+  },
+  {
+    "slug": "test-engineer-jobs-2026",
+    "title": "Test Engineer Jobs in 2026: How They Differ From QA Engineer Roles",
+    "excerpt": "Test Engineer vs QA Engineer in 745 job posts: Test Engineer roles mention hardware 4x as often, are less remote (59% vs 87%) and pay a median $108k.",
+    "tags": "test engineer, qa engineer, software testing jobs, embedded testing, hardware testing, salary",
+    "meta_title": "Test Engineer Jobs (2026): How They Differ From QA Engineer",
+    "meta_description": "Test Engineer vs QA Engineer from 745 job posts: skills, hardware and embedded work, remote share (59% vs 87%), median pay of $108k and where to apply.",
+    "published": "2026-12-20",
+    "jb_id": 3654
+  },
+  {
+    "slug": "playwright-interview-questions-2026",
+    "title": "Playwright Interview Questions in 2026 (Based on 614 Job Posts)",
+    "excerpt": "Playwright interview questions with model answers, based on 614 job posts: 73.5% also ask for CI/CD, 51.3% for API testing, and the median pay is $120k.",
+    "tags": "playwright, interview questions, qa interview, test automation, ci/cd, typescript",
+    "meta_title": "Playwright Interview Questions (2026): From 614 Job Posts",
+    "meta_description": "Playwright interview questions with answers, based on 614 QA job posts: locators, fixtures, API tests, CI, flaky tests, AI tools and a $120k median salary.",
+    "published": "2026-12-20"
+  }
 ]
