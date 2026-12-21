@@ -117,4 +117,4 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] Healthcare QA Jobs: Testing Regulated Software (→ /jobs?q=healthcare) — 2026-12-21, /blog/healthcare-qa-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts; pirmdienas tirgus ritms; 102 healthcare darbi no 1 254 aprakstiem, 66 programmatūras QA)
 - [ ] Accessibility Testing Jobs: WCAG Skills in QA Job Posts (→ /jobs?q=accessibility) — rīki
 - [ ] How to Hire an SDET: Skills, Pay and Interview Loop — darba devējiem, ar /pricing
-- [ ] QA Jobs in Argentina: Remote Roles for Argentine Testers (→ /s/argentina-jobs) — tirgus, ja ≥15 darbi
+- [x] QA Jobs in Argentina: Remote Roles for Argentine Testers (→ /s/argentina-jobs) — tirgus — 2026-12-21, /blog/qa-jobs-in-argentina-2026 (trešā kārta; prioritāšu saraksts izsmelts; pirmdienas tirgus ritms, valsts nepārklājas ar rīta fintech un healthcare rakstiem; 16 AR + 29 LATAM darbi no 1 254 21.12. jobs.xml; algu nav)
