@@ -114,7 +114,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [ ] QA Engineer Cover Letter: What Hiring Managers Look For — CV
 - [ ] QA Engineer LinkedIn Profile: Keywords From Real Job Posts — CV
 - [x] Fintech QA Jobs: Testing Payments and Banking Software (→ /jobs?q=fintech) — tirgus — 2026-12-21, /blog/fintech-qa-jobs-2026 (pirmā kārta; prioritāšu saraksts izsmelts; pirmdienas tirgus datu ritms; 88 fintech darbi no 1 254 21.12. jobs.xml aprakstiem; algu n=7, tāpēc fintech mediāna nav dota)
-- [ ] Healthcare QA Jobs: Testing Regulated Software (→ /jobs?q=healthcare) — tirgus, ja ≥15 darbi
+- [x] Healthcare QA Jobs: Testing Regulated Software (→ /jobs?q=healthcare) — 2026-12-21, /blog/healthcare-qa-jobs-2026 (otrā kārta; prioritāšu saraksts izsmelts; pirmdienas tirgus ritms; 102 healthcare darbi no 1 254 aprakstiem, 66 programmatūras QA)
 - [ ] Accessibility Testing Jobs: WCAG Skills in QA Job Posts (→ /jobs?q=accessibility) — rīki
 - [ ] How to Hire an SDET: Skills, Pay and Interview Loop — darba devējiem, ar /pricing
 - [ ] QA Jobs in Argentina: Remote Roles for Argentine Testers (→ /s/argentina-jobs) — tirgus, ja ≥15 darbi
