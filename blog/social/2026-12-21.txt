@@ -1,0 +1,14 @@
+57% of fintech QA job posts ask for API testing. Across all QA jobs it is 35%.
+
+We looked at 88 open fintech QA roles from 79 companies (banks, payment firms, lenders, trading and crypto platforms) on QA Job Board:
+
+- 93% are remote, mostly limited to the US or Canada
+- 32% mention Postman and 27% SQL, well above the board average
+- 28% are senior or above; only one of 88 is an internship
+- A third mention regulation or compliance, but only 6% name PCI DSS
+
+What was the hardest payment bug you ever caught in testing?
+
+Full article: https://www.qajobboard.com/blog/fintech-qa-jobs-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #Fintech
