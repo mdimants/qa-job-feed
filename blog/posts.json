@@ -733,5 +733,14 @@
   "meta_description": "SDET interview questions built from 57 real job posts: coding tasks, test framework design, CI/CD and flaky tests. Median SDET salary $116,000.",
   "published": "2026-12-22",
   "jb_id": 3673
+ },
+ {
+  "slug": "accessibility-testing-jobs-2026",
+  "title": "Accessibility Testing Jobs in 2026: WCAG Skills in QA Job Posts",
+  "excerpt": "74 of 1,202 QA job descriptions (6.2%) ask for accessibility testing. What WCAG, Section 508 and screen reader jobs want, where they are and what they pay.",
+  "tags": "accessibility testing, wcag, section 508, screen readers, axe, qa jobs",
+  "meta_title": "Accessibility Testing Jobs (2026): WCAG Skills in QA Posts",
+  "meta_description": "6.2% of QA job posts ask for accessibility testing. What 74 WCAG and Section 508 jobs ask for, the Playwright and axe stack, pay and where to apply.",
+  "published": "2026-12-22"
  }
 ]
