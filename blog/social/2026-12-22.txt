@@ -1,0 +1,16 @@
+Only 3 of 57 SDET job posts mention algorithms. 49 of them ask for CI/CD.
+
+We read every current SDET job post on QA Job Board to see what the interview will really test.
+
+- 60% expect you to build or extend a test framework, not just write tests in one.
+- Python and TypeScript tie at 30 posts each, Java follows with 26.
+- Docker shows up in 40% of SDET posts, against 9% of all QA posts.
+- Median advertised SDET salary: $116,000 (only 12 posts publish one).
+
+So the coding round is usually test utilities and API clients, and the design round is "how would you test this system", not "design Twitter".
+
+What was the hardest question in your last SDET interview?
+
+Full article: https://www.qajobboard.com/blog/sdet-interview-questions-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #InterviewPrep
