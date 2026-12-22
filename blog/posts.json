@@ -723,5 +723,14 @@
   "meta_title": "QA Jobs in Argentina 2026: Remote Testing Roles",
   "meta_description": "16 remote QA jobs limited to Argentina plus 29 LATAM-wide roles: who is hiring, English vs Spanish ads, Ssr levels and the testing tools employers want.",
   "published": "2026-12-21"
+ },
+ {
+  "slug": "sdet-interview-questions-2026",
+  "title": "SDET Interview Questions in 2026: Coding, System Design and Testing",
+  "excerpt": "We read 57 SDET job posts: 86% ask for CI/CD, 60% for framework building, only 3 for algorithms. The coding, design and testing questions to prepare.",
+  "tags": "sdet, sdet interview questions, interview questions, test automation, qa interview, system design",
+  "meta_title": "SDET Interview Questions 2026: Coding & System Design",
+  "meta_description": "SDET interview questions built from 57 real job posts: coding tasks, test framework design, CI/CD and flaky tests. Median SDET salary $116,000.",
+  "published": "2026-12-22"
  }
 ]

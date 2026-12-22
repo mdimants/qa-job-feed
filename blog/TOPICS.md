@@ -109,7 +109,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 
 ## Jaunas tēmas (pievienotas 2026-12-20; visas iepriekšējās tēmas izsmeltas, <15 darbu vai dublētu esošos)
 - [x] Playwright Interview Questions (with answers from job post data) (→ /jobs?q=playwright) — intervijas — 2026-12-20, /blog/playwright-interview-questions-2026 (trešā kārta; prioritāšu saraksts izsmelts; svētdienas intervijas ritms, nepārklājas ar rīta Cucumber un Test Engineer rakstiem; 614 Playwright darbi no 2 584 jobs.json 21.10.–19.12.)
-- [ ] SDET Interview Questions: Coding, System Design and Testing (→ /s/software-development-engineer-in-test-sdet-jobs) — intervijas
+- [x] SDET Interview Questions: Coding, System Design and Testing (→ /s/software-development-engineer-in-test-sdet-jobs) — intervijas — 2026-12-22, /blog/sdet-interview-questions-2026 (pirmā kārta pēc 09:00 palaišanas neveiksmes — SSH push nestrādā, lietots HTTPS caur gh; prioritāšu saraksts izsmelts; otrdienas karjeras/intervijas ritms; 58 SDET lomas, 57 apraksti no 22.12. jobs.xml; SDET alga n=12)
 - [ ] API Testing Interview Questions: REST, Postman and Contract Tests (→ /jobs?q=postman) — intervijas
 - [ ] QA Engineer Cover Letter: What Hiring Managers Look For — CV
 - [ ] QA Engineer LinkedIn Profile: Keywords From Real Job Posts — CV

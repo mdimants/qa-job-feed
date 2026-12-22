@@ -1,0 +1,120 @@
+<p><em>Based on 1,357 open QA jobs on QA Job Board, December 2026.</em></p>
+
+<p>Short answer: an SDET interview in 2026 tests you as a software engineer first and a tester second. We read 57 current SDET job posts and found that 86% ask for CI/CD experience, 67% ask for API testing and 60% expect you to build or extend a test framework, not just write tests in one. Classic algorithm puzzles are rare in the posts themselves: only 3 mention data structures or algorithms. Expect a coding round on test code, a design round about a framework or pipeline, and a testing round about strategy and flaky tests.</p>
+
+<p>If you want to see the roles these questions are for, <a href="https://www.qajobboard.com/s/software-development-engineer-in-test-sdet-jobs">browse open SDET jobs</a>.</p>
+
+<h2>How many SDET jobs are open, and what do they pay?</h2>
+
+<p>In our insights snapshot of 22 December 2026, 59 of 1,357 open QA jobs are classified as Software Development Engineer in Test. That is a small share of the market, but it is one of the better-paid titles. Among SDET posts that publish a salary, the median is $116,000 a year, with the middle half between $99,000 and $145,000. Only 12 SDET posts include a salary, so treat this as a rough guide rather than a benchmark.</p>
+
+<p>For comparison, the median across all 262 QA posts with a salary is $112,000, and the median for the plain QA Engineer title is $95,000 (63 posts). If you are deciding between the two paths, our <a href="https://www.qajobboard.com/blog/sdet-vs-qa-engineer-2026">SDET vs QA Engineer comparison</a> goes through the differences in detail.</p>
+
+<p>Most SDET roles are remote: 53 of the 58 SDET-type roles in today's feed, close to the board-wide share of 91.7%. And 28 of the 58 have senior, staff, principal or lead in the title, so about half of these interviews are pitched at a senior level.</p>
+
+<h2>What SDET job posts actually ask for</h2>
+
+<p>We counted keywords in the descriptions of 57 SDET posts in the 22 December feed. The gap between SDET posts and the wider QA market is the clearest signal of what the interview will focus on.</p>
+
+<table>
+<thead><tr><th>Skill or topic</th><th>SDET posts (of 57)</th><th>Share of SDET posts</th><th>Share of all QA posts</th></tr></thead>
+<tbody>
+<tr><td>CI/CD (any tool)</td><td>49</td><td>86%</td><td>n/a</td></tr>
+<tr><td>API testing</td><td>38</td><td>67%</td><td>n/a</td></tr>
+<tr><td>Building or designing a framework</td><td>34</td><td>60%</td><td>n/a</td></tr>
+<tr><td>Playwright</td><td>34</td><td>60%</td><td>23.7%</td></tr>
+<tr><td>Architecture</td><td>30</td><td>53%</td><td>n/a</td></tr>
+<tr><td>Python</td><td>30</td><td>53%</td><td>23.6%</td></tr>
+<tr><td>TypeScript</td><td>30</td><td>53%</td><td>14.0%</td></tr>
+<tr><td>Java</td><td>26</td><td>46%</td><td>19.1%</td></tr>
+<tr><td>Docker</td><td>23</td><td>40%</td><td>9.0%</td></tr>
+<tr><td>Selenium</td><td>19</td><td>33%</td><td>26.9%</td></tr>
+<tr><td>Jenkins</td><td>16</td><td>28%</td><td>12.8%</td></tr>
+<tr><td>Kubernetes</td><td>13</td><td>23%</td><td>5.8%</td></tr>
+</tbody>
+</table>
+
+<p>SDET posts name a programming language two to four times as often as the average QA post, and there is no single winner: Python and TypeScript tie at 30 posts, with Java close behind. Infrastructure shows up a lot too: Docker appears in 40% of SDET posts against 9.0% of all QA posts. And Playwright leads Selenium in this group, 34 posts to 19.</p>
+
+<p>The median minimum experience asked for is 4.5 years, based on the 42 posts that state a number. The most common figure is 5 years (13 posts), followed by 3 years (9 posts).</p>
+
+<h2>Coding questions</h2>
+
+<p>The coding round is usually about code you would write in the job: test helpers, API clients, data builders and small utilities. Only 3 of 57 posts mention data structures or algorithms, so heavy LeetCode preparation is a poor use of time unless the company says otherwise. Practise these instead, in the language the post names.</p>
+
+<ol>
+<li><strong>Write a function that retries an action until a condition is true or a timeout expires.</strong> Interviewers watch how you handle the timeout, the polling interval and the error message on failure. This is the core of most wait utilities.</li>
+<li><strong>Parse a JSON API response and assert on nested fields.</strong> Be ready to handle a missing key, a null value and an unexpected type without the test crashing on the wrong line.</li>
+<li><strong>Write a test data builder for a user or an order.</strong> Show sensible defaults, easy overrides and unique values so parallel tests do not collide.</li>
+<li><strong>Find the bug in this test.</strong> Usually a test that passes even when the feature is broken, because the assertion never runs.</li>
+<li><strong>Write a small HTTP client wrapper with authentication.</strong> Explain where the token comes from and how secrets stay out of the repository.</li>
+</ol>
+
+<p>Many of the same questions appear in our <a href="https://www.qajobboard.com/blog/qa-automation-engineer-interview-questions">QA automation engineer interview questions</a>, which are a good warm-up before an SDET loop.</p>
+
+<h2>System design questions for SDETs</h2>
+
+<p>Architecture is mentioned in 53% of SDET posts, and 60% ask you to build or design a framework. In practice the design round is rarely "design Twitter". It is "design how we test this system". Typical prompts:</p>
+
+<ul>
+<li><strong>Design a test automation framework for a web app with a public API.</strong> Cover layers (UI, API, unit), test data setup and cleanup, reporting, and what you would not automate.</li>
+<li><strong>Our end-to-end suite takes 90 minutes. How would you get it under 15?</strong> Talk about parallel runs, sharding, moving checks down to the API layer, removing duplicate coverage and running a smaller smoke set on each pull request.</li>
+<li><strong>How would you test a service made of several microservices?</strong> Microservices appear in 25% of SDET posts. Discuss contract tests, service virtualisation or mocks, and which few end-to-end paths still need a real environment.</li>
+<li><strong>Design a pipeline stage that blocks a release when quality drops.</strong> Mention which tests run where, how flaky tests are quarantined, and what signal a human sees when the gate fails.</li>
+<li><strong>How would you run tests in containers?</strong> With Docker named in 40% of posts and Kubernetes in 23%, expect follow-ups on isolated environments, browser containers and cleaning up after a run.</li>
+</ul>
+
+<p>Draw boxes, name trade-offs and say what you would measure. Our guide to <a href="https://www.qajobboard.com/blog/ci-cd-skills-for-qa-engineers-2026">CI/CD skills for QA engineers</a> covers the pipeline side in more depth.</p>
+
+<h2>Testing and strategy questions</h2>
+
+<p>This round checks that you still think like a tester. 37% of SDET posts mention test strategy, 33% mention observability or monitoring, and 25% mention flaky tests by name.</p>
+
+<ul>
+<li><strong>A test fails one run in twenty. What do you do?</strong> Reproduce it, collect logs, traces and screenshots, find whether the cause is timing, shared data or the environment, and decide whether to fix, quarantine or delete it.</li>
+<li><strong>How do you decide what to automate?</strong> Talk about risk, how often the path is used, how stable it is and how much a failure would cost.</li>
+<li><strong>How do you test a feature that uses an AI model?</strong> 23% of SDET posts mention LLMs, generative AI or AI agents. Discuss evaluation sets, tolerance for non-deterministic output, and checks on safety and cost.</li>
+<li><strong>How would you test performance before a launch?</strong> Load or performance testing appears in 44% of SDET posts. Know the difference between a load test, a stress test and a soak test.</li>
+</ul>
+
+<h2>Behavioural and leadership questions</h2>
+
+<p>With half the roles at senior level or above, expect questions about influence. Mentoring appears in 40% of SDET posts. Prepare short stories about a time you made developers own their tests, a framework decision you would reverse, and a release you pushed back on.</p>
+
+<p>Interviews go both ways. Our list of <a href="https://www.qajobboard.com/blog/questions-to-ask-in-a-qa-interview-2026">questions to ask in a QA interview</a> helps you judge whether the team actually treats SDETs as engineers.</p>
+
+<h2>How to prepare in two weeks</h2>
+
+<ol>
+<li>Pick the language from the job post and write five small test utilities in it from scratch.</li>
+<li>Build or clean up one public repository: a small framework with UI and API tests, run in GitHub Actions, inside Docker.</li>
+<li>Practise one design prompt out loud each day and time yourself to 30 minutes.</li>
+<li>Prepare three stories: a flaky test you fixed, a framework you improved, a release decision you influenced.</li>
+<li>Read five real SDET posts and list the tools they share. That list is your revision plan. You can start with <a href="https://www.qajobboard.com/jobs?q=playwright">Playwright jobs</a> or <a href="https://www.qajobboard.com/s/qa-automation-engineer-jobs">QA automation engineer jobs</a>, which overlap heavily with SDET work.</li>
+</ol>
+
+<h2>Frequently asked questions</h2>
+
+<h3>How much does an SDET earn in 2026?</h3>
+<p>The median advertised SDET salary on QA Job Board is $116,000 a year, with the middle half between $99,000 and $145,000. This is based on only 12 SDET posts with a salary, so ranges vary widely by company and location.</p>
+
+<h3>Do SDET interviews include LeetCode questions?</h3>
+<p>Sometimes, but less than many candidates expect. Only 3 of 57 SDET job posts we read mention data structures or algorithms. Most coding rounds focus on test utilities, API clients and refactoring test code.</p>
+
+<h3>Which programming language is best for SDET interviews?</h3>
+<p>Use the language named in the job post. Python and TypeScript each appear in 30 of 57 SDET posts and Java in 26. If the post names none, pick the one you can write fastest without looking things up.</p>
+
+<h3>How many years of experience do SDET jobs ask for?</h3>
+<p>The median minimum is 4.5 years across 42 SDET posts that state a number. The most common requirement is 5 years, and 3 years is second.</p>
+
+<h3>Are SDET jobs remote?</h3>
+<p>Most are. 53 of the 58 SDET-type roles in our 22 December feed are listed as remote, and 91.7% of all QA jobs on the board are remote. Some remote roles are limited to one country, so check the location line.</p>
+
+<h3>Where can I find SDET jobs?</h3>
+<p>QA Job Board collects SDET roles from many job sources in one place, updated every day. <a href="https://www.qajobboard.com/s/software-development-engineer-in-test-sdet-jobs">Browse open SDET jobs</a>, or look at <a href="https://www.qajobboard.com/best-software-companies-to-work-for">the software companies hiring the most QA engineers</a>.</p>
+
+<h2>Methodology</h2>
+
+<p>Board-wide figures (1,357 open jobs, 59 SDET jobs, salary medians, remote share and tool shares across all QA posts) come from our daily insights snapshot of 22 December 2026. The SDET-specific figures come from 58 roles in the same day's feed export whose category is SDET or whose title mentions SDET or "engineer in test"; skills were counted by keyword match in the 57 full descriptions, and seniority was read from job titles. The interview questions are examples built from those requirements, not questions reported by candidates.</p>
+
+<p>Hiring QA engineers? <a href="https://www.qajobboard.com/pricing">Post a QA job</a> on QA Job Board and reach SDETs and automation engineers who already work with Playwright, CI/CD and API testing.</p>
