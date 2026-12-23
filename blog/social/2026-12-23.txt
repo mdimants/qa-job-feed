@@ -1,0 +1,14 @@
+Almost half of manual tester job posts now name Postman. For automation engineers it is about one in four.
+
+We read 241 QA job posts that ask for Postman. What stood out:
+
+- 82% mention it exactly once, usually in a list of tools. Employers want API testing ability, and Postman is the example.
+- 49% also ask for SQL, against 21.6% of all QA posts.
+- In automation and SDET roles, 62 of 68 posts also name a programming language. Postman alone is not enough there.
+- The median advertised salary is about $115,000, based on 38 posts, almost all in the US.
+
+Do you still use Postman every day, or have you moved your API tests into code?
+
+Full article: https://www.qajobboard.com/blog/postman-jobs-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #Postman
