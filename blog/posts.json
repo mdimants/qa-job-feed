@@ -763,5 +763,14 @@
   "meta_description": "Hiring an SDET? See the $120,000 median advertised salary, the skills 58 SDET posts ask for, and a practical four-step interview loop.",
   "published": "2026-12-23",
   "jb_id": 3686
+ },
+ {
+  "slug": "api-testing-interview-questions-2026",
+  "title": "API Testing Interview Questions in 2026: REST, Postman and Contract Tests",
+  "excerpt": "12 API testing interview questions with answers, chosen from what 483 QA job posts ask for: REST basics, Postman, SQL checks and contract testing.",
+  "tags": "api testing, interview questions, postman, rest api, contract testing, qa interview",
+  "meta_title": "API Testing Interview Questions 2026: REST and Postman",
+  "meta_description": "12 API testing interview questions with answers, based on 483 QA job posts: REST, status codes, Postman, SQL checks and contract testing.",
+  "published": "2026-12-25"
  }
 ]

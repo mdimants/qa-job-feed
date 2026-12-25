@@ -1,0 +1,16 @@
+40% of QA job posts ask for API testing. Only about 7% of those mention contract testing.
+
+We read 1,214 QA job descriptions to see what an API testing interview is likely to cover.
+
+- Half of the API testing posts name Postman, and 40% also ask for SQL.
+- 69% ask for CI/CD, so know how to run your API tests in a pipeline.
+- 20 of 37 manual tester posts ask for API testing too. It is not only for people who code.
+- Pact is named in just 8 of 483 posts. Learn the idea, but practise SQL joins first.
+
+The article has 12 questions with answers, from 401 vs 403 to testing idempotency.
+
+Which API testing question do you always ask, or always get asked?
+
+Full article: https://www.qajobboard.com/blog/api-testing-interview-questions-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #APITesting

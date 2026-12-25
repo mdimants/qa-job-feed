@@ -1,0 +1,126 @@
+<p><em>Based on 1,359 open QA jobs on QA Job Board, December 2026.</em></p>
+
+<p>Short answer: prepare to explain how you would test one endpoint from start to finish, then back it up with a tool and a SQL query. We read 1,214 QA job descriptions from our 25 December 2026 feed, and 483 of them (39.8%) ask for API testing. Half of those name Postman, 40% also ask for SQL, and about 7% mention contract testing or API contracts. Expect most of your interview to be about REST basics, test design and debugging. Contract testing is worth learning, but it usually comes up for senior automation roles.</p>
+
+<p>To see the jobs these questions come from, <a href="https://www.qajobboard.com/jobs?q=api">browse open API testing jobs</a>.</p>
+
+<h2>Which QA interviews will include API questions?</h2>
+
+<p>It depends on the title. This is the share of posts in each category that ask for API testing.</p>
+
+<table>
+<thead><tr><th>Job category</th><th>Posts asking for API testing</th><th>Share of category</th></tr></thead>
+<tbody>
+<tr><td>SDET</td><td>41 of 59</td><td>69.5%</td></tr>
+<tr><td>QA Automation Engineer</td><td>129 of 215</td><td>60.0%</td></tr>
+<tr><td>QA Manual Tester</td><td>20 of 37</td><td>54.1%</td></tr>
+<tr><td>Junior QA Engineer</td><td>11 of 26</td><td>42.3%</td></tr>
+<tr><td>Senior QA Engineer</td><td>54 of 132</td><td>40.9%</td></tr>
+<tr><td>QA Engineer</td><td>118 of 364</td><td>32.4%</td></tr>
+<tr><td>QA Analyst</td><td>26 of 82</td><td>31.7%</td></tr>
+</tbody>
+</table>
+
+<p>The manual tester and junior groups are small, so treat those shares as rough. Even so, API testing is clearly not limited to people who write code. If you are applying for <a href="https://www.qajobboard.com/s/qa-manual-tester-jobs">manual QA tester jobs</a>, prepare the REST and Postman questions below.</p>
+
+<h2>What employers ask for next to API testing</h2>
+
+<table>
+<thead><tr><th>Skill</th><th>API testing posts (of 483)</th><th>Share</th><th>Share of all 1,214 posts</th></tr></thead>
+<tbody>
+<tr><td>CI/CD (any tool)</td><td>332</td><td>68.7%</td><td>42.8%</td></tr>
+<tr><td>Postman</td><td>241</td><td>49.9%</td><td>19.9%</td></tr>
+<tr><td>Playwright</td><td>237</td><td>49.1%</td><td>25.0%</td></tr>
+<tr><td>SQL</td><td>194</td><td>40.2%</td><td>23.7%</td></tr>
+<tr><td>Negative, boundary or edge cases</td><td>103</td><td>21.3%</td><td>11.9%</td></tr>
+<tr><td>REST Assured</td><td>98</td><td>20.3%</td><td>8.1%</td></tr>
+<tr><td>SoapUI or ReadyAPI</td><td>48</td><td>9.9%</td><td>4.1%</td></tr>
+<tr><td>Contract testing or API contracts</td><td>32</td><td>6.6%</td><td>2.9%</td></tr>
+<tr><td>GraphQL</td><td>25</td><td>5.2%</td><td>2.5%</td></tr>
+</tbody>
+</table>
+
+<p>Use this table to plan your time. SQL appears about six times as often as contract testing, so practise joins before you read about Pact.</p>
+
+<h2>REST API questions</h2>
+
+<h3>1. How would you test a POST endpoint that creates an order?</h3>
+<p>Work through it in layers. Send a valid request and check the status code, the response body and the headers. Then confirm the order exists, with a GET request or a database query. Next come the failures: a missing required field, a wrong data type, a negative quantity, an expired token, and a user who should not have access. Finish with a duplicate request. Saying what you would test first, and why, matters more than a long list.</p>
+
+<h3>2. What is the difference between 401 and 403?</h3>
+<p>A 401 means the request has no valid credentials. A 403 means the server knows who you are but you may not do this. A good follow-up is to mention that some APIs return 404 instead of 403 on purpose, so they do not reveal that a resource exists.</p>
+
+<h3>3. What is the difference between PUT, PATCH and POST?</h3>
+<p>PUT replaces a resource and should be idempotent, so sending it twice leaves the same state as sending it once. PATCH changes part of a resource and is not guaranteed to be idempotent. POST usually creates something or starts a process, and repeating it may create a second record.</p>
+
+<h3>4. How do you test idempotency?</h3>
+<p>Send the same request twice with the same idempotency key and check that only one record or payment exists. Then send the two requests at the same time, because that is where bugs tend to hide. Only 8 of the 483 posts use the word, but it is a natural question at a company that handles payments.</p>
+
+<h3>5. The API returns 200, but the data is wrong. What now?</h3>
+<p>Compare the response with the database and the specification. Check for caching, look at the logs using the request ID, and find out whether the write or the read is at fault. The point of this question is that a status code alone proves very little.</p>
+
+<h2>Postman and tool questions</h2>
+
+<h3>6. How do you pass a token from one Postman request to the next?</h3>
+<p>Read it from the login response in a post-response script, save it as an environment or collection variable, and use that variable in the authorization settings of later requests. Add that real secrets should not be committed or shared with the collection.</p>
+
+<h3>7. How do you run Postman tests in a pipeline?</h3>
+<p>Run the collection from the command line with Newman or the Postman CLI, supply the environment values from the pipeline's secret store, and fail the build when a test fails. Newman is named in only 15 posts, but CI/CD is in 68.7% of API testing posts, so the general idea is worth knowing well.</p>
+
+<h3>8. When would you move from Postman to code?</h3>
+<p>When the suite needs shared logic, code review, generated test data or many variations of the same request. 271 of the 483 posts name Postman or REST Assured, and 68 name both. Employers often want you to explore in one and automate in the other. Our article on <a href="https://www.qajobboard.com/blog/postman-jobs-2026">Postman jobs</a> shows how the two kinds of role differ.</p>
+
+<h3>9. Can you test APIs with Playwright?</h3>
+<p>Yes. Playwright has a built-in request client, so you can create data through the API and then check it in the browser, or test the endpoint directly. Nearly half of API testing posts also name Playwright. See our <a href="https://www.qajobboard.com/blog/playwright-interview-questions-2026">Playwright interview questions</a> for more.</p>
+
+<h2>SQL and data questions</h2>
+
+<h3>10. How do you check that an API call saved the right data?</h3>
+<p>Query the table by the ID in the response and compare each field, including timestamps, defaults and anything the API calculates. Check related tables too, and confirm that a failed request left nothing behind. If you are rusty, start with our guide to <a href="https://www.qajobboard.com/blog/sql-skills-for-qa-engineers-2026">SQL skills for QA engineers</a>.</p>
+
+<h2>Contract testing questions</h2>
+
+<h3>11. What is contract testing, and what does it not cover?</h3>
+<p>A contract test checks that two services agree on the shape of their requests and responses, without running both together. In the consumer-driven version, the consumer records what it needs and the provider verifies it. It does not prove that the business logic is right or that the whole user journey works, so you still need functional tests and a few end-to-end tests.</p>
+
+<h3>12. How is it different from schema validation?</h3>
+<p>Schema validation checks one response against a definition such as an OpenAPI file. A consumer-driven contract also records which fields a specific consumer depends on, so a provider can see who would break before removing one.</p>
+
+<p>Pact is the tool to know by name, although only 8 of the 483 posts mention it. If you have not used it, say so and explain the idea.</p>
+
+<h2>How to prepare in one weekend</h2>
+
+<ol>
+<li>Choose a free public API and write 15 test cases for one endpoint, with at least 8 that should fail.</li>
+<li>Build them in Postman, with variables and assertions, and run them from the command line.</li>
+<li>Rewrite three of them in the language named in the job post.</li>
+<li>Practise explaining one API bug you found: how you spotted it, how you narrowed it down and what changed afterwards.</li>
+</ol>
+
+<p>Automation roles ask for the most depth here, so read a few live <a href="https://www.qajobboard.com/s/qa-automation-engineer-jobs">QA automation engineer jobs</a> and note which tools repeat.</p>
+
+<h2>Frequently asked questions</h2>
+
+<h3>What questions are asked in an API testing interview?</h3>
+<p>Most cover HTTP methods and status codes, how you would test a given endpoint, authentication, Postman and checking data with SQL. In our data, 40.2% of posts that ask for API testing also ask for SQL. Senior automation interviews may add contract testing and pipelines.</p>
+
+<h3>Do I need to code to get an API testing job?</h3>
+<p>Not always. 20 of the 37 manual tester posts we read ask for API testing, and Postman lets you do a lot without a program. For automation and SDET roles, expect to write tests in code.</p>
+
+<h3>Is Postman enough for an API testing interview?</h3>
+<p>It can be enough for manual roles, but rarely for automation roles. Postman appears in 19.4% of all QA posts with a description, while REST Assured appears in 8.2%. Learn one code-based option if you are applying for automation jobs.</p>
+
+<h3>How much do API testing jobs pay?</h3>
+<p>The median is about $116,000 a year among the 77 API testing posts that publish a US dollar salary. 72 of those 77 are limited to the United States, so the figure says little about other countries. The median across all QA jobs with a published salary is $112,000.</p>
+
+<h3>How many years of experience do API testing jobs ask for?</h3>
+<p>Five years is the most common figure, and also the median. We found a stated number in 303 of the 483 posts, and 61 of them start at three years.</p>
+
+<h3>Where can I find API testing jobs?</h3>
+<p>Search by skill, because few job titles include the word API. You can <a href="https://www.qajobboard.com/jobs?q=postman">browse jobs that mention Postman</a>, or start with all <a href="https://www.qajobboard.com/s/remote-jobs">remote QA jobs</a> and filter from there.</p>
+
+<h2>Methodology</h2>
+
+<p>Board-wide tool shares and salary medians come from our insights snapshot of 25 December 2026, which covers 1,359 open QA jobs, 1,308 of them with a description. The API testing figures come from a keyword search of the 1,214 posts with a full description in our public job feed on the same day, so they can include a few false matches and miss unusual wording. Salaries are midpoints of the advertised range. The questions are our own, chosen to match the skills in the posts; they are not quotes from employers.</p>
+
+<p>Hiring QA engineers? <a href="https://www.qajobboard.com/pricing">Post a QA job</a> and reach testers who are looking right now.</p>
