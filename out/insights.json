@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-25",
- "total_jobs": 1359,
- "raw_found": 5638,
- "remote_jobs": 1248,
- "remote_share": 91.8,
- "new_last_7_days": 277,
- "companies": 868,
- "remote_companies": 806,
+ "generated": "2026-12-26",
+ "total_jobs": 1351,
+ "raw_found": 5403,
+ "remote_jobs": 1247,
+ "remote_share": 92.3,
+ "new_last_7_days": 264,
+ "companies": 866,
+ "remote_companies": 809,
  "categories": [
   [
    "QA Engineer",
-   410
+   412
   ],
   [
    "QA Automation Engineer",
-   246
+   241
   ],
   [
    "Software Tester",
@@ -22,61 +22,61 @@
   ],
   [
    "Senior QA Engineer",
-   142
+   140
   ],
   [
    "QA Analyst",
-   87
+   88
   ],
   [
    "Software Development Engineer in Test (SDET)",
-   63
+   65
   ],
   [
    "Test Engineer",
-   62
+   60
   ],
   [
    "QA Manual Tester",
    38
   ],
   [
-   "Performance Tester",
-   32
-  ],
-  [
    "Junior QA Engineer",
    30
+  ],
+  [
+   "Performance Tester",
+   29
+  ],
+  [
+   "QA Lead",
+   26
   ],
   [
    "Test Manager",
    26
   ],
   [
-   "QA Lead",
-   25
-  ],
-  [
    "Test Lead",
-   17
+   18
   ],
   [
    "Penetration Tester",
-   14
+   11
   ]
  ],
  "seniority": [
   [
    "Mid-level",
-   825
+   822
   ],
   [
    "Senior",
-   258
+   249
   ],
   [
    "Lead / Manager",
-   220
+   224
   ],
   [
    "Junior",
@@ -86,11 +86,11 @@
  "job_types": [
   [
    "fulltime",
-   1111
+   1102
   ],
   [
    "contract",
-   195
+   196
   ],
   [
    "temporary",
@@ -105,19 +105,19 @@
    14
   ]
  ],
- "salary_disclosed_share": 19.7,
+ "salary_disclosed_share": 20.2,
  "salary_overall": {
-  "n": 268,
+  "n": 273,
   "p25": 86000.0,
   "median": 112000.0,
   "p75": 135000.0
  },
  "salary_by_category": {
-  "Software Development Engineer in Test (SDET)": {
-   "n": 13,
-   "p25": 98000.0,
-   "median": 112000.0,
-   "p75": 137000.0
+  "Software Tester": {
+   "n": 26,
+   "p25": 59000.0,
+   "median": 93000.0,
+   "p75": 112000.0
   },
   "Test Engineer": {
    "n": 16,
@@ -125,29 +125,29 @@
    "median": 108000.0,
    "p75": 125000.0
   },
+  "Senior QA Engineer": {
+   "n": 47,
+   "p25": 115000.0,
+   "median": 128000.0,
+   "p75": 160000.0
+  },
+  "QA Engineer": {
+   "n": 69,
+   "p25": 80000.0,
+   "median": 97000.0,
+   "p75": 116000.0
+  },
+  "Software Development Engineer in Test (SDET)": {
+   "n": 14,
+   "p25": 98000.0,
+   "median": 116000.0,
+   "p75": 145000.0
+  },
   "QA Automation Engineer": {
    "n": 44,
    "p25": 95000.0,
    "median": 122000.0,
    "p75": 140000.0
-  },
-  "Software Tester": {
-   "n": 25,
-   "p25": 60000.0,
-   "median": 95000.0,
-   "p75": 112000.0
-  },
-  "QA Engineer": {
-   "n": 67,
-   "p25": 72000.0,
-   "median": 95000.0,
-   "p75": 115000.0
-  },
-  "Penetration Tester": {
-   "n": 5,
-   "p25": 40000.0,
-   "median": 102000.0,
-   "p75": 225000.0
   },
   "QA Analyst": {
    "n": 19,
@@ -161,12 +161,6 @@
    "median": 185000.0,
    "p75": 255000.0
   },
-  "Senior QA Engineer": {
-   "n": 44,
-   "p25": 115000.0,
-   "median": 130000.0,
-   "p75": 160000.0
-  },
   "QA Lead": {
    "n": 5,
    "p25": 95000.0,
@@ -174,10 +168,10 @@
    "p75": 125000.0
   },
   "Performance Tester": {
-   "n": 7,
+   "n": 6,
    "p25": 117000.0,
-   "median": 150000.0,
-   "p75": 168000.0
+   "median": 133000.0,
+   "p75": 151000.0
   },
   "Test Lead": {
    "n": 5,
@@ -188,56 +182,56 @@
  },
  "salary_by_seniority": {
   "Mid-level": {
-   "n": 141,
+   "n": 142,
    "p25": 82000.0,
    "median": 100000.0,
    "p75": 117000.0
   },
+  "Lead / Manager": {
+   "n": 63,
+   "p25": 100000.0,
+   "median": 138000.0,
+   "p75": 165000.0
+  },
   "Senior": {
-   "n": 52,
-   "p25": 105000.0,
-   "median": 128000.0,
-   "p75": 145000.0
+   "n": 53,
+   "p25": 100000.0,
+   "median": 125000.0,
+   "p75": 140000.0
   },
   "Junior": {
    "n": 15,
    "p25": 70000.0,
    "median": 86000.0,
    "p75": 111000.0
-  },
-  "Lead / Manager": {
-   "n": 60,
-   "p25": 100000.0,
-   "median": 137000.0,
-   "p75": 162000.0
   }
  },
- "jobs_with_description": 1308,
+ "jobs_with_description": 1302,
  "tools": [
   [
    "Selenium",
    358,
-   27.4
+   27.5
   ],
   [
    "Playwright",
-   309,
-   23.6
+   308,
+   23.7
   ],
   [
    "Jira",
    296,
-   22.6
+   22.7
   ],
   [
    "SQL",
-   283,
-   21.6
+   284,
+   21.8
   ],
   [
    "Postman",
    254,
-   19.4
+   19.5
   ],
   [
    "Cypress",
@@ -246,8 +240,8 @@
   ],
   [
    "AI / LLM testing",
-   180,
-   13.8
+   175,
+   13.4
   ],
   [
    "Jenkins",
@@ -256,63 +250,63 @@
   ],
   [
    "AWS",
-   155,
-   11.9
+   153,
+   11.8
   ],
   [
    "JMeter",
-   141,
-   10.8
+   138,
+   10.6
   ],
   [
    "GitHub Actions",
-   123,
-   9.4
+   124,
+   9.5
   ],
   [
    "Docker",
-   122,
-   9.3
+   120,
+   9.2
   ],
   [
    "REST Assured",
-   107,
-   8.2
+   105,
+   8.1
   ],
   [
    "Appium",
-   104,
-   8.0
+   101,
+   7.8
   ],
   [
    "Cucumber/BDD",
    97,
-   7.4
-  ],
-  [
-   "Kubernetes",
-   83,
-   6.3
-  ],
-  [
-   "k6",
-   79,
-   6.0
+   7.5
   ],
   [
    "TestRail",
+   80,
+   6.1
+  ],
+  [
+   "Kubernetes",
+   80,
+   6.1
+  ],
+  [
+   "k6",
    78,
    6.0
   ],
   [
    "Gatling",
-   33,
+   32,
    2.5
   ],
   [
    "WebdriverIO",
-   23,
-   1.8
+   22,
+   1.7
   ],
   [
    "Espresso",
@@ -322,7 +316,7 @@
   [
    "XCUITest",
    15,
-   1.1
+   1.2
   ],
   [
    "Detox",
@@ -334,32 +328,32 @@
   [
    "Python",
    308,
-   23.5
-  ],
-  [
-   "Java",
-   250,
-   19.1
+   23.7
   ],
   [
    "JavaScript",
-   248,
-   19.0
+   250,
+   19.2
+  ],
+  [
+   "Java",
+   245,
+   18.8
   ],
   [
    "TypeScript",
    173,
-   13.2
+   13.3
   ],
   [
    "C#",
-   93,
-   7.1
+   94,
+   7.2
   ],
   [
    "Kotlin",
-   17,
-   1.3
+   18,
+   1.4
   ],
   [
    "Ruby",
@@ -380,15 +374,15 @@
  "countries": [
   [
    "United States",
-   471
+   475
   ],
   [
    "India",
-   132
+   133
   ],
   [
    "Canada",
-   57
+   56
   ],
   [
    "Brazil",
@@ -396,23 +390,23 @@
   ],
   [
    "Poland",
-   45
+   46
   ],
   [
    "Philippines",
-   37
+   38
   ],
   [
    "United Kingdom",
-   33
+   31
   ],
   [
    "Spain",
-   32
+   30
   ],
   [
    "Mexico",
-   28
+   27
   ],
   [
    "Germany",
@@ -428,19 +422,19 @@
   ],
   [
    "Portugal",
-   17
+   16
   ],
   [
    "Egypt",
-   16
+   14
+  ],
+  [
+   "Pakistan",
+   13
   ],
   [
    "Argentina",
    13
-  ],
-  [
-   "Pakistan",
-   12
   ],
   [
    "Greece",
@@ -451,15 +445,15 @@
    10
   ],
   [
+   "South Africa",
+   9
+  ],
+  [
    "Romania",
-   10
+   9
   ],
   [
    "Vietnam",
-   8
-  ],
-  [
-   "South Africa",
    8
   ],
   [
@@ -480,10 +474,6 @@
   ],
   [
    "Switzerland",
-   5
-  ],
-  [
-   "Italy",
    4
   ],
   [
@@ -491,11 +481,15 @@
    4
   ],
   [
-   "Turkey",
-   4
+   "Bangladesh",
+   3
   ],
   [
-   "Hungary",
+   "Japan",
+   3
+  ],
+  [
+   "Italy",
    3
   ]
  ],
@@ -563,13 +557,13 @@
   },
   {
    "company": "Global App Testing",
-   "remote_jobs": 12,
+   "remote_jobs": 11,
    "url": "",
    "logo": "https://cdn-images.himalayas.app/7qi1vpq91e6amn45u53akirgx85m",
    "example_titles": [
     "QA Tester: Paid App Testing, Flexible Schedule",
     "QA Tester: Test Real Apps, Flexible Hours",
-    "Remote QA Tester: Work on Real Applications with Flexible Hours"
+    "QA Tester: Hands-On Testing with Flexible Working Hours"
    ],
    "where": [
     "United States",
@@ -609,22 +603,6 @@
    "median_salary_usd": 96000.0
   },
   {
-   "company": "Nagarro",
-   "remote_jobs": 8,
-   "url": "",
-   "logo": "https://cdn-images.himalayas.app/t850au6smjni0xg4l325idsg5ta4",
-   "example_titles": [
-    "QA Automation Engineer (Playwright / TypeScript)",
-    "Senior Staff Engineer, QA Automation",
-    "Staff Engineer - QA Automation"
-   ],
-   "where": [
-    "Mexico",
-    "United States"
-   ],
-   "median_salary_usd": null
-  },
-  {
    "company": "Steampunk",
    "remote_jobs": 7,
    "url": "",
@@ -652,6 +630,22 @@
    "where": [
     "Philippines",
     "India"
+   ],
+   "median_salary_usd": null
+  },
+  {
+   "company": "Nagarro",
+   "remote_jobs": 7,
+   "url": "",
+   "logo": "https://cdn-images.himalayas.app/t850au6smjni0xg4l325idsg5ta4",
+   "example_titles": [
+    "Senior Staff Engineer, QA Automation",
+    "Staff Engineer - QA Automation",
+    "Senior QA Automation"
+   ],
+   "where": [
+    "Mexico",
+    "United States"
    ],
    "median_salary_usd": null
   },
@@ -684,22 +678,6 @@
     "United States"
    ],
    "median_salary_usd": 117000.0
-  },
-  {
-   "company": "NVIDIA",
-   "remote_jobs": 6,
-   "url": "",
-   "logo": "https://cdn-images.himalayas.app/9jkqq85jdsq9vtt2fuhb5vq8y2zy",
-   "example_titles": [
-    "Test Engineer",
-    "Senior Performance Engineer",
-    "Senior QA Software Engineer, Networking"
-   ],
-   "where": [
-    "Singapore",
-    "Switzerland"
-   ],
-   "median_salary_usd": 70000.0
   },
   {
    "company": "Altia",
@@ -826,6 +804,22 @@
    "median_salary_usd": null
   },
   {
+   "company": "NVIDIA",
+   "remote_jobs": 5,
+   "url": "",
+   "logo": "https://cdn-images.himalayas.app/9jkqq85jdsq9vtt2fuhb5vq8y2zy",
+   "example_titles": [
+    "Test Engineer",
+    "Senior QA Software Engineer, Networking",
+    "Senior QA Automation Engineer, ASIC Simulation"
+   ],
+   "where": [
+    "Singapore",
+    "Poland"
+   ],
+   "median_salary_usd": 70000.0
+  },
+  {
    "company": "XKTalent Inc. - Rimutee",
    "remote_jobs": 5,
    "url": "",
@@ -838,21 +832,6 @@
    "where": [
     "Mexico",
     "4 countries"
-   ],
-   "median_salary_usd": null
-  },
-  {
-   "company": "Robusta Technology Group",
-   "remote_jobs": 4,
-   "url": "",
-   "logo": "https://cdn-images.himalayas.app/c3397d5d9w0e4rpim1vx6gzombo0",
-   "example_titles": [
-    "QA Analyst - Mobile, Web & Content Testing - 3 Months (Extendable)",
-    "Midlevel QA Security Analyst (8 Months Contract) - Octopus by RTG",
-    "Salesforce QA Consultant - 4-Month Contract | Remote | Immediate Hiring"
-   ],
-   "where": [
-    "Egypt"
    ],
    "median_salary_usd": null
   },
@@ -1011,21 +990,6 @@
    "median_salary_usd": null
   },
   {
-   "company": "robusta",
-   "remote_jobs": 4,
-   "url": "",
-   "logo": "https://cdn-images.himalayas.app/qxv2kb60zy77p1wcktgpeqnzp4k0",
-   "example_titles": [
-    "QA Analyst - Mobile, Web & Content Testing - 3 Months (Extendable)",
-    "Midlevel QA Security Analyst (8 Months Contract) - Octopus by RTG",
-    "Salesforce QA Consultant - 4-Month Contract | Remote | Immediate Hiring"
-   ],
-   "where": [
-    "Egypt"
-   ],
-   "median_salary_usd": null
-  },
-  {
    "company": "Pavago",
    "remote_jobs": 4,
    "url": "",
@@ -1073,6 +1037,37 @@
    "median_salary_usd": 34000.0
   },
   {
+   "company": "robusta",
+   "remote_jobs": 3,
+   "url": "",
+   "logo": "https://cdn-images.himalayas.app/qxv2kb60zy77p1wcktgpeqnzp4k0",
+   "example_titles": [
+    "Salesforce QA Consultant - 4-Month Contract | Remote | Immediate Hiring",
+    "QA Analyst - Mobile, Web & Content Testing - 3 Months (Extendable)",
+    "Midlevel QA Security Analyst (8 Months Contract) - Octopus by RTG"
+   ],
+   "where": [
+    "Egypt"
+   ],
+   "median_salary_usd": null
+  },
+  {
+   "company": "Fortive",
+   "remote_jobs": 3,
+   "url": "",
+   "logo": "https://cdn-images.himalayas.app/9e77ghsp5ecnrwa4kyxgufjonj1m",
+   "example_titles": [
+    "Quality Assurance Engineering",
+    "Quality Engineer",
+    "Regulatory Affairs & Quality Assurance Specialist, MEA"
+   ],
+   "where": [
+    "Brazil",
+    "United States"
+   ],
+   "median_salary_usd": null
+  },
+  {
    "company": "Dine Development",
    "remote_jobs": 3,
    "url": "",
@@ -1115,6 +1110,21 @@
    ],
    "where": [
     "Canada"
+   ],
+   "median_salary_usd": null
+  },
+  {
+   "company": "Robusta Technology Group",
+   "remote_jobs": 3,
+   "url": "",
+   "logo": "https://cdn-images.himalayas.app/c3397d5d9w0e4rpim1vx6gzombo0",
+   "example_titles": [
+    "QA Analyst - Mobile, Web & Content Testing - 3 Months (Extendable)",
+    "Midlevel QA Security Analyst (8 Months Contract) - Octopus by RTG",
+    "Salesforce QA Consultant - 4-Month Contract | Remote | Immediate Hiring"
+   ],
+   "where": [
+    "Egypt"
    ],
    "median_salary_usd": null
   },
@@ -1395,22 +1405,6 @@
    "median_salary_usd": 131000.0
   },
   {
-   "company": "Fortive",
-   "remote_jobs": 3,
-   "url": "",
-   "logo": "https://cdn-images.himalayas.app/9e77ghsp5ecnrwa4kyxgufjonj1m",
-   "example_titles": [
-    "Quality Engineer",
-    "Regulatory Affairs & Quality Assurance Specialist, MEA",
-    "Quality Assurance Engineering"
-   ],
-   "where": [
-    "United States",
-    "Portugal, Spain"
-   ],
-   "median_salary_usd": null
-  },
-  {
    "company": "LAUDE",
    "remote_jobs": 3,
    "url": "",
@@ -1486,6 +1480,21 @@
     "India"
    ],
    "median_salary_usd": 12000.0
+  },
+  {
+   "company": "Forbes",
+   "remote_jobs": 3,
+   "url": "",
+   "logo": "https://cdn-images.himalayas.app/slpidjuvxaj4m1xkcnvxb1xxxehi",
+   "example_titles": [
+    "Consumer Product Testing Lead",
+    "Product Testing Lead",
+    "Product Tester, Health"
+   ],
+   "where": [
+    "United States"
+   ],
+   "median_salary_usd": null
   },
   {
    "company": "TheHiveCareers",
@@ -1662,14 +1671,56 @@
    "url": "",
    "logo": "https://cdn-images.himalayas.app/0fgsan3hjd35cyrzrdjoru6gz1gn",
    "example_titles": [
-    "Test Engineer I (ITS15) Custom Computer Programming Services",
     "Quality Assurance Services - Standard. | Comprehensive Operational Support [DEA0",
+    "Test Engineer I (ITS15) Custom Computer Programming Services",
     "Environmental Justice Air-Quality Engineer (EJE5)"
    ],
    "where": [
     "United States"
    ],
    "median_salary_usd": null
+  },
+  {
+   "company": "PM Consulting",
+   "remote_jobs": 2,
+   "url": "",
+   "logo": "https://cdn-images.himalayas.app/6io4yu7wi9a1hwenoib07rhhromu",
+   "example_titles": [
+    "Principal Test Lead",
+    "Manhattan Tester"
+   ],
+   "where": [
+    "Philippines"
+   ],
+   "median_salary_usd": null
+  },
+  {
+   "company": "Sphera",
+   "remote_jobs": 2,
+   "url": "",
+   "logo": "https://cdn-images.himalayas.app/v20lzxm0gh9azi5qh958sxxjvhz7",
+   "example_titles": [
+    "Software Quality Engineering Manager",
+    "Software Quality Engineer"
+   ],
+   "where": [
+    "Poland"
+   ],
+   "median_salary_usd": null
+  },
+  {
+   "company": "Twin Health",
+   "remote_jobs": 2,
+   "url": "",
+   "logo": "https://cdn-images.himalayas.app/67q55cs8xjshdtgvkvyuyuvwbe3v",
+   "example_titles": [
+    "Training & Quality Assurance Manager",
+    "AI Automation QA Engineer"
+   ],
+   "where": [
+    "United States"
+   ],
+   "median_salary_usd": 119000.0
   },
   {
    "company": "MillTech",
@@ -1685,21 +1736,6 @@
     "United Kingdom"
    ],
    "median_salary_usd": 86000.0
-  },
-  {
-   "company": "Conduent",
-   "remote_jobs": 2,
-   "url": "",
-   "logo": "https://cdn-images.himalayas.app/ze095i2pohr5js9x770tdv5bfktu",
-   "example_titles": [
-    "IT Testing Engineer II",
-    "Web Application QA Analyst"
-   ],
-   "where": [
-    "Guatemala",
-    "United States"
-   ],
-   "median_salary_usd": 66000.0
   },
   {
    "company": "Quality Digital",
@@ -2003,20 +2039,6 @@
    "median_salary_usd": null
   },
   {
-   "company": "Humana",
-   "remote_jobs": 2,
-   "url": "",
-   "logo": "https://cdn-images.himalayas.app/1g3s0vd2kg0b6yshyfzsrs0lta7u",
-   "example_titles": [
-    "Associate Director, Quality Engineering",
-    "Director, Quality Engineering, Primary Care"
-   ],
-   "where": [
-    "United States"
-   ],
-   "median_salary_usd": 178000.0
-  },
-  {
    "company": "HighLevel",
    "remote_jobs": 2,
    "url": "",
@@ -2288,20 +2310,6 @@
    "median_salary_usd": 47000.0
   },
   {
-   "company": "Quantum Strides",
-   "remote_jobs": 2,
-   "url": "",
-   "logo": "https://cdn-images.himalayas.app/iicdg3s8sbwl12qgicwgcgxoqzmt",
-   "example_titles": [
-    "UAT Testing Manager",
-    "Senior Performance Test Engineer (Full time, Remote)"
-   ],
-   "where": [
-    "United States"
-   ],
-   "median_salary_usd": null
-  },
-  {
    "company": "Experience IT",
    "remote_jobs": 2,
    "url": "",
@@ -2479,20 +2487,6 @@
    "example_titles": [
     "Satellite Systems Integration and Test Engineer - HWIL/SWIL (Contract)",
     "Sr. Systems Test Engineer"
-   ],
-   "where": [
-    "United States"
-   ],
-   "median_salary_usd": null
-  },
-  {
-   "company": "Forbes",
-   "remote_jobs": 2,
-   "url": "",
-   "logo": "https://cdn-images.himalayas.app/slpidjuvxaj4m1xkcnvxb1xxxehi",
-   "example_titles": [
-    "Consumer Product Testing Lead",
-    "Product Testing Lead"
    ],
    "where": [
     "United States"
