@@ -63,7 +63,7 @@
   "meta_description": "13 QA automation interview questions with answers, based on 1,081 open QA jobs: Playwright vs Selenium, flaky tests, API testing, CI/CD and LLM testing.",
   "published": "2026-11-15",
   "jb_id": 3076,
-  "updated": "2026-11-15"
+  "updated": "2026-12-27"
  },
  {
   "slug": "best-qa-job-boards-2026",
@@ -783,5 +783,14 @@
   "meta_description": "We searched 1,212 QA job posts: 11 ask for a cover letter. See what they want to read, how to structure yours, and a sample QA cover letter.",
   "published": "2026-12-25",
   "jb_id": 3721
+ },
+ {
+  "slug": "qa-job-titles-2026",
+  "title": "QA Job Titles in 2026: Which One Should You Put in Your Job Post?",
+  "excerpt": "A third of \"QA Engineer\" posts are automation jobs and another third name no code or tools. What each QA title signals, what it pays and how to choose one.",
+  "tags": "hiring qa, qa job titles, qa engineer, sdet, qa analyst, job description",
+  "meta_title": "QA Job Titles 2026: Which One to Use When Hiring",
+  "meta_description": "QA Engineer, SDET, Analyst or Tester? We compared 1,249 QA job titles with what the posts ask for and pay, so you can pick the right one.",
+  "published": "2026-12-27"
  }
 ]

@@ -118,3 +118,16 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] Accessibility Testing Jobs: WCAG Skills in QA Job Posts (→ /jobs?q=accessibility) — rīki — 2026-12-22, /blog/accessibility-testing-jobs-2026 (otrā kārta, 17:00 palaišana; prioritāšu saraksts izsmelts; rīku tēma nepārklājas ar rīta SDET intervijas rakstu; 74 pieejamības darbi no 1 202 aprakstiem 22.12. jobs.xml, algu n=23)
 - [x] How to Hire an SDET: Skills, Pay and Interview Loop — darba devējiem, ar /pricing — 2026-12-23, /blog/how-to-hire-an-sdet-2026
 - [x] QA Jobs in Argentina: Remote Roles for Argentine Testers (→ /s/argentina-jobs) — tirgus — 2026-12-21, /blog/qa-jobs-in-argentina-2026 (trešā kārta; prioritāšu saraksts izsmelts; pirmdienas tirgus ritms, valsts nepārklājas ar rīta fintech un healthcare rakstiem; 16 AR + 29 LATAM darbi no 1 254 21.12. jobs.xml; algu nav)
+
+## Jaunas tēmas (pievienotas 2026-12-25; darba devēju tēmas bija izsmeltas)
+- [x] QA Job Titles: Which One Should You Put in Your Job Post? — darba devējiem, ar /pricing — 2026-12-27, /blog/qa-job-titles-2026 (sākta 25.12. trešajā kārtā (piektdienas darba devēju ritms), pārtraukta, publicēta 27.12. kā pirmā; 1 249 nosaukumi un 1 059 angļu apraksti no 25.12. jobs.xml)
+- [ ] How to Hire a Manual QA Tester: Skills, Pay and a Practical Test — darba devējiem, ar /pricing
+- [ ] How to Hire a Performance Test Engineer — darba devējiem, ar /pricing
+- [ ] What Benefits Do QA Job Posts Offer? — darba devējiem, ar /pricing
+- [ ] How Many Years of Experience Should a QA Job Ask For? — darba devējiem, ar /pricing
+- [ ] Manual Testing Interview Questions — intervijas (→ /s/qa-manual-tester-jobs)
+- [ ] QA Lead and Test Manager Interview Questions — intervijas (→ /s/qa-lead-jobs)
+- [ ] Python for QA Engineers: What Job Posts Ask For — rīki (→ /jobs?q=python)
+- [ ] Appium and Mobile Automation Skills in QA Job Posts — rīki (→ /jobs?q=appium)
+- [ ] Remote QA Jobs and Time Zones: Which Overlap Do Employers Want? — remote (→ /s/remote-jobs)
+- [ ] Do QA Jobs Require a Degree? — karjera

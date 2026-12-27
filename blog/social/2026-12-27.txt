@@ -1,0 +1,16 @@
+A third of "QA Engineer" job posts are really automation jobs. Another third name no programming language or automation tool at all.
+
+We compared 1,249 QA job titles with what the descriptions actually ask for.
+
+- There were 1,014 different titles. 940 of them were used only once.
+- 80% of posts with "Automation" in the title name a programming language. For QA Analyst it is 21%.
+- 38% of posts with no level in the title, but with years of experience stated, ask for 5 years or more.
+- Only 3% of titles name a tool or language, the detail that helps a tester decide fastest.
+
+If you are hiring, pick the title by the work the person will do all week, then add the level.
+
+Which QA job title do you find most misleading?
+
+Full article: https://www.qajobboard.com/blog/qa-job-titles-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #Hiring
