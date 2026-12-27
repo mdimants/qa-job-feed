@@ -1,0 +1,120 @@
+<p><em>Based on 1,330 open QA jobs on QA Job Board, December 2026.</em></p>
+
+<p>Short answer: a manual testing interview in 2026 checks four things: whether you can design test cases, whether you can write a bug report a developer can act on, whether you can test an API and check a database, and whether you can decide what to test first. We read 44 current job posts for manual testers. 73% mention test cases, 70% mention bugs or defects, 64% mention APIs and 48% name Postman. Below are 15 questions built around those requirements, with answers you can adapt to your own experience.</p>
+
+<p>To see the roles behind the numbers, <a href="https://www.qajobboard.com/s/qa-manual-tester-jobs">browse open manual QA tester jobs</a>.</p>
+
+<h2>What manual testing job posts ask for</h2>
+
+<p>The table compares the 44 manual testing posts with all 1,191 QA posts in the same feed that have a full description. Where the first number is much higher, expect a question.</p>
+
+<table>
+<thead><tr><th>Skill or topic</th><th>Manual posts (of 44)</th><th>Share of manual posts</th><th>Share of all QA posts</th></tr></thead>
+<tbody>
+<tr><td>Test cases</td><td>32</td><td>73%</td><td>42.9%</td></tr>
+<tr><td>Bugs or defects</td><td>31</td><td>70%</td><td>55.7%</td></tr>
+<tr><td>APIs</td><td>28</td><td>64%</td><td>46.9%</td></tr>
+<tr><td>Regression testing</td><td>24</td><td>55%</td><td>43.6%</td></tr>
+<tr><td>Jira</td><td>21</td><td>48%</td><td>23.8%</td></tr>
+<tr><td>Postman</td><td>21</td><td>48%</td><td>20.4%</td></tr>
+<tr><td>SQL</td><td>17</td><td>39%</td><td>22.7%</td></tr>
+<tr><td>Mobile, iOS or Android</td><td>17</td><td>39%</td><td>21.2%</td></tr>
+<tr><td>Exploratory testing</td><td>12</td><td>27%</td><td>12.8%</td></tr>
+<tr><td>DevTools or a network proxy</td><td>6</td><td>14%</td><td>3.6%</td></tr>
+</tbody>
+</table>
+
+<p>Two more things shape the interview. First, these are rarely beginner roles: 14 of the 44 titles say senior, lead or principal, and none say junior. Among the 30 posts that state years of experience, the median minimum is 4 years. Second, code is seldom the focus: Python appears in 4 posts and Java in 7.</p>
+
+<h2>Test design questions</h2>
+
+<h3>1. What is the difference between a test scenario and a test case?</h3>
+<p>A scenario says what to check, such as "a user can reset a forgotten password". A test case says how: preconditions, steps, data and expected result. One scenario usually produces several cases, including an expired link, a link used twice and an unknown email address.</p>
+
+<h3>2. A field accepts ages 18 to 65. What would you test?</h3>
+<p>Use boundary values: 17, 18, 65 and 66. Then add one value from each partition, for example 10, 40 and 80. Finish with an empty field, letters, a decimal, a negative number and spaces. Naming the techniques, boundary value analysis and equivalence partitioning, shows that you chose the values for a reason.</p>
+
+<h2>Bug report questions</h2>
+
+<h3>3. What goes into a good bug report?</h3>
+<p>A specific title, the environment and build, numbered steps, expected and actual results, and evidence such as a screenshot, video or log. Add how often it happens. Interviewers may ask you to write one on the spot, so practise with a real bug from an app you use.</p>
+
+<h3>4. What is the difference between severity and priority?</h3>
+<p>Severity is how badly the bug affects the product. Priority is how soon it should be fixed. A misspelled company name on the home page has low severity and high priority. A crash in a report that one person opens once a year can be the opposite.</p>
+
+<h3>5. A developer says "it works on my machine". What next?</h3>
+<p>Compare the differences: build, browser, account, data, permissions and feature flags. Reproduce it on a clean environment and share a recording with the network log. Keep the conversation about the evidence.</p>
+
+<h2>API, SQL and technical questions</h2>
+
+<p>Many candidates prepare too little for this part. APIs appear in 64% of the manual posts, and Postman is named more than twice as often as in QA posts overall. You can see <a href="https://www.qajobboard.com/jobs?q=postman">jobs that mention Postman</a> or go deeper with our <a href="https://www.qajobboard.com/blog/api-testing-interview-questions-2026">API testing interview questions</a>.</p>
+
+<h3>6. How do you test an API without writing code?</h3>
+<p>Send requests in Postman and check the status code, response body, headers and response time. Then try missing fields, wrong types, no token and another user's token. Confirm that the data was saved by reading it back.</p>
+
+<h3>7. What is the difference between 401 and 403?</h3>
+<p>401 means the request is not authenticated: the login or token is missing or invalid. 403 means the server knows who you are but will not allow the action. Testing both catches many permission bugs.</p>
+
+<h3>8. The page shows wrong data. Is it a front-end or a back-end bug?</h3>
+<p>Open the browser's network tab and look at the response. If the response is already wrong, the problem is in the API or the data. If it is right, the page displays it incorrectly. Putting this in the ticket saves the team a round of questions.</p>
+
+<h3>9. Write a query that finds customers with no orders.</h3>
+<p>Use a LEFT JOIN from customers to orders and keep the rows where the order ID is null. Be ready to explain why an inner join would hide those customers. SELECT, WHERE, JOIN, GROUP BY and COUNT are a sensible minimum to revise, and our guide to <a href="https://www.qajobboard.com/blog/sql-skills-for-qa-engineers-2026">SQL skills for QA engineers</a> covers what employers ask for.</p>
+
+<h3>10. What do you check on mobile that you do not check on the web?</h3>
+<p>Interruptions such as calls and notifications, lost or switching networks, permissions, moving to the background and back, rotation, low battery mode, and upgrading from the previous version. Say which devices you would pick and why, ideally from usage data.</p>
+
+<h2>Planning and judgement questions</h2>
+
+<h3>11. What is the difference between smoke, sanity and regression testing?</h3>
+<p>Smoke testing is a quick check that a build is stable enough to test. Sanity testing is a narrow check of a specific change. Regression testing confirms that existing features still work. Teams use the first two terms differently, so say how your last team used them.</p>
+
+<h3>12. The release is in two hours and you have a day of tests. What do you do?</h3>
+<p>Rank by risk: what changed, what users rely on most and what would be costly to get wrong, such as payments or data loss. Test those first, then tell the release owner what was not covered. The decision to ship should be made with that list in view.</p>
+
+<h3>13. How do you run an exploratory testing session?</h3>
+<p>Set a goal and a time limit, for example 60 minutes on editing an order after payment. Take notes on what you tried, what you found and what you want to look at next. Exploratory testing appears in 27% of manual posts, about twice the share across all QA posts.</p>
+
+<h3>14. Which tests would you automate first?</h3>
+<p>Stable checks that run often and matter to the business, such as login or checkout. Leave out features that change every week and checks that need human judgement. At least 21 of the 44 manual posts mention automation in some form, so have an answer even if you do not write scripts. If you want to move that way, read <a href="https://www.qajobboard.com/blog/manual-to-automation-testing-2026">what job posts ask of manual testers who switch to automation</a>.</p>
+
+<h3>15. How do you use AI tools in your testing?</h3>
+<p>Give one real example and explain how you checked the output, such as asking for edge cases and removing the ones that did not fit the requirement. We counted 9 manual posts that ask for or welcome experience with AI tools. One employer, Digital Forms, lists daily use as a requirement and wants candidates to check what the tools produce. Mention that you keep customer data out of them.</p>
+
+<h2>How to prepare in one evening</h2>
+
+<ol>
+<li>Read the job post and mark every tool and test type it names. Prepare one short story for each.</li>
+<li>Write one bug report and five test cases for the company's own public website or app.</li>
+<li>Send three requests to a public practice API in Postman, including one that should fail.</li>
+<li>Write one JOIN and one GROUP BY query from memory.</li>
+<li>Choose two or three <a href="https://www.qajobboard.com/blog/questions-to-ask-in-a-qa-interview-2026">questions to ask the interviewer</a>.</li>
+</ol>
+
+<p>Manual work is also advertised under other titles, so include <a href="https://www.qajobboard.com/s/software-tester-jobs">software tester jobs</a> and <a href="https://www.qajobboard.com/s/qa-analyst-jobs">QA analyst jobs</a> in your search. Our snapshot has 165 and 88 of them, compared with 38 in the manual tester category.</p>
+
+<h2>Frequently asked questions</h2>
+
+<h3>What questions are asked in a manual testing interview?</h3>
+<p>Expect questions on test case design, bug reports, regression testing, API checks and prioritising under time pressure. Test cases are mentioned in 73% of the 44 manual testing posts we read, which makes them the safest topic to prepare first.</p>
+
+<h3>Do manual testers need to know SQL and Postman?</h3>
+<p>Often, yes. Postman is named in 48% of manual testing posts and SQL in 39%. Basic use is a good starting point: sending requests, reading responses and writing simple joins.</p>
+
+<h3>Do I need to code for a manual testing interview?</h3>
+<p>Usually not. Python appears in only 4 of the 44 manual posts and Java in 7. Check the title, though, because several posts combine manual and automation work in one role.</p>
+
+<h3>How much does a manual QA tester earn?</h3>
+<p>There is too little data for a reliable median, because very few manual posts publish pay. Two US posts in our feed list $70,000 to $116,000 and $62,075 to $75,250 a year, and one US contract lists $50 to $60 an hour. For context, the median for the Software Tester category is $93,000, based on 26 posts with a salary.</p>
+
+<h3>How much experience do manual testing jobs require?</h3>
+<p>The median minimum is 4 years among the 30 posts that state a number. Five years is the most common figure, in 11 posts, while 6 posts ask for 2 years. If you are new to testing, look at <a href="https://www.qajobboard.com/s/junior-qa-engineer-jobs">junior QA engineer jobs</a> as well.</p>
+
+<h3>Where can I find manual testing jobs?</h3>
+<p>You can find them on the <a href="https://www.qajobboard.com/s/qa-manual-tester-jobs">manual QA tester jobs page</a> on QA Job Board. All 44 posts we analysed are remote, but most limit applicants to certain countries, so check the location before you apply.</p>
+
+<h2>Methodology</h2>
+
+<p>Market totals, category counts and the Software Tester salary come from our insights snapshot of 27 December 2026, which covers 1,330 open QA jobs. Skill counts come from the job feed of the same day: 44 posts with "manual" in the title or in the QA Manual Tester category, compared with all 1,191 posts that have a full description. We searched descriptions by keyword, so a mention can be a requirement or a nice-to-have, and posts written in other languages may be undercounted. The questions are our own, based on those requirements, and are not taken from any company's interview.</p>
+
+<p>Hiring QA engineers? <a href="https://www.qajobboard.com/pricing">Post a QA job</a> and reach testers who are looking now.</p>
