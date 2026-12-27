@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "posts": [
     {
       "time_utc": "06:00",
       "type": "remote_roundup",
-      "text": "🌍 New remote QA jobs today\n\n▪️ IT Testing Engineer II – Conduent · Remote (GT)\n▪️ 60437 - QA Tester Advanced – Altia · Remote (Belgium) · 58,000 EUR/year\n▪️ Migration/Independent Test Engineer II--FMxC2 – Dine Development Corporation · Remote (USA)\n▪️ Software Engineer (Test Automation) – Lynx Software Technologies · Remote (USA) · 93,800–140,800 USD/year\n▪️ Senior QA Engineer - Tebex – Overwolf · Remote (UK)\n▪️ Test Engineer – General Dynamics Information Technology · Remote (USA) · 98,495–133,259 USD/year\n\nAll remote QA, SDET and testing jobs:\nhttps://www.qajobboard.com/s/remote-jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #RemoteJobs"
+      "text": "🌍 New remote QA jobs today\n\n▪️ SDET - Automation – Refold AI · Remote (India)\n▪️ Senior QA Automation Engineer – Pavebank · Remote (GE)\n▪️ Part Time QA Tester – Brazino777 · Remote (DO)\n▪️ Manager, Quality Assurance Operations – BridgeBio Inc. · Remote (Netherlands)\n▪️ VP, Software Quality Engineering – Grant Street Group · Remote (USA) · 200,000–300,000 USD/year\n▪️ Training & Quality Assurance Manager – Twin Health · Remote (USA) · 95,000–110,000 USD/year\n\nAll remote QA, SDET and testing jobs:\nhttps://www.qajobboard.com/s/remote-jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #RemoteJobs"
     },
     {
       "time_utc": "10:30",
       "type": "job_of_the_day",
-      "text": "🔥 QA job of the day\n\nSoftware Developer in Test\n🏢 MillTech\n📍 Remote (Europe)\n💰 60,000–75,000 GBP/year\n\nApply here 👇\nhttps://www.qajobboard.com/jobs/software-developer-in-test-4fa989a4\n\nKnow someone who would fit? Tag them in the comments.\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
+      "text": "🔥 QA job of the day\n\nSr Software Quality Assurance Engineer\n🏢 Tandem Diabetes Care\n📍 Remote (USA)\n💰 112,000–126,600 USD/year\n\nApply here 👇\nhttps://www.qajobboard.com/jobs/sr-software-quality-assurance-engineer-bf7d0b99\n\nKnow someone who would fit? Tag them in the comments.\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
     },
     {
       "time_utc": "15:30",
       "type": "theme",
-      "text": "📊 QA job market this week\n\n155 new QA and testing jobs on QA Job Board\n106 of them remote\n\nMost hiring:\n▪️ Altia (5)\n▪️ Bosch Group (5)\n▪️ General Dynamics Information Technology (4)\n▪️ Robusta Technology Group (4)\n▪️ N-iX (4)\n\nMost wanted roles:\n▪️ QA Engineer (40)\n▪️ QA Automation Engineer (30)\n▪️ Test Engineer (20)\n\nSee all: https://www.qajobboard.com/jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation"
+      "text": "💡 QA career tip: Accessibility testing\n\nQuick wins: keyboard-only navigation, visible focus, alt text, colour contrast, form labels. Tools: axe DevTools, Lighthouse. Few testers do this well, so it stands out on a CV.\n\nWhat would you add? 👇\n\nNew QA jobs every day: https://www.qajobboard.com/jobs\n\n#QAJobs #SoftwareTesting #QualityAssurance #SDET #TestAutomation #CareerTips"
     }
   ]
 }
