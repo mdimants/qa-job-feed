@@ -124,7 +124,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [ ] How to Hire a Manual QA Tester: Skills, Pay and a Practical Test — darba devējiem, ar /pricing
 - [ ] How to Hire a Performance Test Engineer — darba devējiem, ar /pricing
 - [ ] What Benefits Do QA Job Posts Offer? — darba devējiem, ar /pricing
-- [ ] How Many Years of Experience Should a QA Job Ask For? — darba devējiem, ar /pricing
+- [x] How Many Years of Experience Should a QA Job Ask For? — darba devējiem, ar /pricing — 2026-12-28, /blog/qa-years-of-experience-2026 (pirmā kārta; prioritāšu saraksts izsmelts; pirmdienas tirgus datu ritms; 729 programmatūras QA apraksti no 28.12. jobs.xml, 528 ar gadu skaitu)
 - [x] Manual Testing Interview Questions — intervijas (→ /s/qa-manual-tester-jobs) — 2026-12-27, /blog/manual-testing-interview-questions-2026 (trešā kārta, publicēts 28.12. naktī, jo palaišana aizkavējās; prioritāšu saraksts izsmelts; svētdienas intervijas ritms; 44 manuālās testēšanas darbi no 1 191 apraksta 27.12. jobs.xml; push caur HTTPS ar gh)
 - [ ] QA Lead and Test Manager Interview Questions — intervijas (→ /s/qa-lead-jobs)
 - [ ] Python for QA Engineers: What Job Posts Ask For — rīki (→ /jobs?q=python)

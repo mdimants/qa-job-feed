@@ -1,0 +1,16 @@
+40% of QA job posts with no level in the title still ask for 5+ years of experience.
+
+We read 729 software QA job descriptions and pulled out the experience requirements. 528 of them state a number.
+
+- 5 years is the most common minimum, used in 35% of those posts.
+- With 4 years you meet the minimum in 41% of them. With 5 years it is 76%.
+- "Senior" usually means 5: more than half of senior posts ask for exactly that.
+- US posts asking for 3 to 4 years publish a median of $95k. At 5 to 6 years it is $117k.
+
+If you are hiring, a range such as "3 to 5 years" is clearer than an open "5+". Only 18% of posts give one.
+
+What is the strangest experience requirement you have seen in a QA job post?
+
+Full article: https://www.qajobboard.com/blog/qa-years-of-experience-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #Hiring
