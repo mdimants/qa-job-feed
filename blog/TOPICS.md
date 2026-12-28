@@ -130,4 +130,4 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [ ] Python for QA Engineers: What Job Posts Ask For — rīki (→ /jobs?q=python)
 - [ ] Appium and Mobile Automation Skills in QA Job Posts — rīki (→ /jobs?q=appium)
 - [ ] Remote QA Jobs and Time Zones: Which Overlap Do Employers Want? — remote (→ /s/remote-jobs)
-- [ ] Do QA Jobs Require a Degree? — karjera
+- [x] Do QA Jobs Require a Degree? — karjera — 2026-12-28, /blog/do-qa-jobs-require-a-degree-2026
