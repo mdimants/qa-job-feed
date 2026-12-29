@@ -843,5 +843,14 @@
   "meta_description": "14 QA lead and test manager interview questions with answers, built from 56 real job posts. See what they ask about strategy, metrics, releases and pay.",
   "published": "2026-12-29",
   "jb_id": 3807
+ },
+ {
+  "slug": "python-for-qa-engineers-2026",
+  "title": "Python for QA Engineers: What Job Posts Ask For (2026)",
+  "excerpt": "Python is named in 24.8% of QA job posts. See which roles ask for it, which libraries and tools come with it, how much you need to know and what the jobs pay.",
+  "tags": "python, test automation, qa skills",
+  "meta_title": "Python for QA Engineers: What Job Posts Ask For",
+  "meta_description": "290 Python QA job posts analyzed: roles, pytest and other libraries, CI/CD and API skills, salaries, and a four-step plan for testers new to Python.",
+  "published": "2026-12-29"
  }
 ]
