@@ -1,0 +1,119 @@
+<p><em>Based on 1,305 open QA jobs on QA Job Board, December 2026.</em></p>
+
+<p>Short answer: a QA lead or test manager interview tests five things: how you build a test strategy, how you decide whether a release can ship, which quality metrics you trust, how you develop people, and how you explain risk to stakeholders. We read 56 current job posts for QA leads, test leads and test managers. 52% mention test strategy, 55% mention stakeholders and 45% ask for mentoring or coaching. But 63% also use the phrase "hands-on", so expect technical questions too.</p>
+
+<p>Below are 14 questions built around those requirements, with answers you can adapt. To see the roles behind the numbers, <a href="https://www.qajobboard.com/s/qa-lead-jobs">browse open QA lead jobs</a>.</p>
+
+<h2>What QA lead and test manager posts ask for</h2>
+
+<p>The table compares the 56 leadership posts with all 1,166 QA posts in the same feed that have a full description. The bigger the gap, the more likely the topic is to come up in a lead interview and not in a regular QA interview.</p>
+
+<table>
+<thead><tr><th>Topic</th><th>Lead and manager posts (of 56)</th><th>Share</th><th>Share of all QA posts</th></tr></thead>
+<tbody>
+<tr><td>Defects or bugs</td><td>46</td><td>82%</td><td>56%</td></tr>
+<tr><td>Test plans</td><td>32</td><td>57%</td><td>36%</td></tr>
+<tr><td>Stakeholders</td><td>31</td><td>55%</td><td>27%</td></tr>
+<tr><td>Test strategy</td><td>29</td><td>52%</td><td>26%</td></tr>
+<tr><td>Risk</td><td>29</td><td>52%</td><td>31%</td></tr>
+<tr><td>Mentoring or coaching</td><td>25</td><td>45%</td><td>23%</td></tr>
+<tr><td>Metrics or KPIs</td><td>20</td><td>36%</td><td>21%</td></tr>
+<tr><td>User acceptance testing</td><td>19</td><td>34%</td><td>12%</td></tr>
+<tr><td>Defect triage</td><td>18</td><td>32%</td><td>12%</td></tr>
+<tr><td>Offshore teams or vendors</td><td>17</td><td>30%</td><td>10%</td></tr>
+<tr><td>Go/no-go, sign-off or release readiness</td><td>16</td><td>29%</td><td>11%</td></tr>
+</tbody>
+</table>
+
+<h2>Strategy and planning questions</h2>
+
+<h3>1. What is the difference between a test strategy and a test plan?</h3>
+<p>A strategy describes how a team or company approaches quality: test levels, automation, environments, tools and who owns what. It changes slowly. A plan covers one release or project: scope, schedule, people, risks and exit criteria. Give an example of each that you wrote yourself.</p>
+
+<h3>2. You join a team with no test strategy. What do you do in the first 90 days?</h3>
+<p>Start by looking, not by changing tools. In the first month, read recent production incidents, sit in on a release and ask developers and support what hurts most. In the second, fix one visible problem, such as an unstable regression suite. In the third, write a short strategy the team has already discussed. One employer in our data, Time Doctor, puts its expectations for the first 90 days in the job post, so check whether yours does the same.</p>
+
+<h3>3. How do you decide what to test when there is not enough time?</h3>
+<p>Rank features by how likely they are to fail and how much damage a failure would do. Test the high-risk items first, tell the product owner what will not be covered, and get that decision in writing. Interviewers want to hear that you make the gap visible.</p>
+
+<h2>Release and defect questions</h2>
+
+<h3>4. How do you make a go/no-go recommendation?</h3>
+<p>Agree the criteria before testing starts: no open critical defects, core flows passing, known issues reviewed, rollback tested. On the day, present the status against those criteria, the remaining risks and your recommendation. Ask who makes the final call, because it differs. Payoneer's QA lead post says the lead owns the decision, while Unbounce asks its QA manager for a recommendation.</p>
+
+<h3>5. The business wants to ship with a serious open bug. What do you do?</h3>
+<p>Explain the effect in business terms: who is affected, how often, and what it could cost. Then offer options, such as a feature flag, a smaller rollout, a workaround or a one-day delay. If they still choose to ship, record the decision and prepare monitoring.</p>
+
+<h3>6. How do you run defect triage?</h3>
+<p>Keep it short and regular, with product, development and QA present. For each defect, agree severity, priority, owner and target release. If the same area keeps coming back, ask for a root cause review.</p>
+
+<h3>7. A critical bug reached production. What happens next?</h3>
+<p>Help to contain it first, by confirming the scope and checking the fix. Then run a review without blame: why did it get in, why did testing miss it, and what one or two changes would catch it next time?</p>
+
+<h2>Metrics questions</h2>
+
+<h3>8. Which QA metrics do you report?</h3>
+<p>Pick a few that lead to decisions. Escaped defects are a strong first choice: 12 of the 56 posts name escaped defects, escape rate or defect leakage. Add coverage of critical flows, the flaky test rate and time from failure to triage. Say what you did when one of them got worse.</p>
+
+<h3>9. Which metrics do you avoid?</h3>
+<p>Counting bugs per tester or test cases executed per day rewards the wrong behaviour. People split one bug into three or write shallow tests.</p>
+
+<h2>People and team questions</h2>
+
+<h3>10. How do you help a tester who is underperforming?</h3>
+<p>Talk privately, use specific examples and find out the cause. It may be unclear expectations, missing skills or something outside work. Agree on two or three goals with dates, and meet weekly.</p>
+
+<h3>11. How do you lead an offshore or distributed QA team?</h3>
+<p>Write things down: a shared definition of done, a handover note and one place for test status. Keep a few hours of overlap for triage and questions. Give remote testers ownership of a product area, not just a list of cases to run.</p>
+
+<h3>12. How do you bring developers into testing?</h3>
+<p>Make it easy before you make it a rule. Join design discussions, agree which tests belong at unit, API and UI level, and run a fast suite on every pull request. CI/CD practices or tools appear in 55% of the leadership posts, so be ready to describe a pipeline you worked with.</p>
+
+<h2>Technical and AI questions</h2>
+
+<h3>13. How do you decide what to automate?</h3>
+<p>Start with stable, frequent checks on flows that make or lose money. Estimate maintenance as well as build time, and delete tests nobody trusts. Automation is mentioned in 79% of the 56 posts. Selenium is named in 20 and Playwright in 13, so revise the one in your job post with our <a href="https://www.qajobboard.com/blog/qa-automation-engineer-interview-questions">QA automation interview questions</a>.</p>
+
+<h3>14. How should a QA team use AI tools?</h3>
+<p>By our reading, 21 of the 56 posts bring AI into the QA work itself, from test generation to checking AI-written code. A good answer covers where it helps, who reviews the output and how you measure whether it saved time. Do not assume every employer agrees: Trust Payments asks for hands-on test automation experience "without using any AI tools".</p>
+
+<h2>How much experience they expect</h2>
+
+<p>37 of the 56 posts give a minimum number of years, and the median is 6. Five years is the most common figure, in 14 posts, followed by 8 and 10 years with 7 posts each. Separately, 17 posts state how many years of leadership they want. The median there is 3, and six of them accept 2.</p>
+
+<p>That helps if you are a senior tester who has led projects but never held the title. Prepare two stories in which you planned the work, assigned it and answered for the result. Compare the two paths in <a href="https://www.qajobboard.com/blog/qa-lead-vs-test-manager-2026">QA lead vs test manager</a>.</p>
+
+<h2>How to prepare</h2>
+
+<ol>
+<li>Mark every responsibility in the job post and prepare one real example for each.</li>
+<li>Write a one-page test strategy for the company's public product.</li>
+<li>Practise explaining one release decision in two minutes to someone who does not work in software.</li>
+<li>Ask who will interview you. CSC Generation, for example, tells candidates that a senior engineer covers automation depth and a product stakeholder covers collaboration.</li>
+<li>Prepare your own questions about team size, release rhythm and decision rights. Our list of <a href="https://www.qajobboard.com/blog/questions-to-ask-in-a-qa-interview-2026">questions to ask in a QA interview</a> is a good start.</li>
+</ol>
+
+<p>Titles vary a lot between companies, so search <a href="https://www.qajobboard.com/s/test-manager-jobs">test manager jobs</a> and <a href="https://www.qajobboard.com/s/test-lead-jobs">test lead jobs</a> as well as QA lead roles.</p>
+
+<h2>Frequently asked questions</h2>
+
+<h3>What questions are asked in a QA lead interview?</h3>
+<p>Expect questions on test strategy, release decisions, defect triage, quality metrics, coaching and stakeholder communication. Test strategy appears in 52% of the 56 leadership posts we read, twice the share across all QA posts.</p>
+
+<h3>Do QA leads and test managers need to code?</h3>
+<p>Often you need to understand automation, and many roles still expect you to do some of it. Automation is mentioned in 79% of leadership posts and "hands-on" in 63%. Read the job post closely, because some director roles focus on people and budgets.</p>
+
+<h3>How many years of experience do you need to become a QA lead?</h3>
+<p>Plan for about 5 to 8 years in testing. The median minimum is 6 years among the 37 posts that give a number, and the posts that ask for leadership experience want a median of 3 years.</p>
+
+<h3>How much does a QA lead or test manager earn?</h3>
+<p>Few posts publish pay, so treat these figures as a rough guide. Eight US-dollar posts for QA leads and test leads have a median of $128,000, using the middle of each advertised range. Seven posts for software QA managers and directors have a median of $185,000, and all seven are director or head-of-quality roles.</p>
+
+<h3>Where can I find QA lead jobs?</h3>
+<p>You can find them on the <a href="https://www.qajobboard.com/s/qa-lead-jobs">QA lead jobs page</a> on QA Job Board. 54 of the 56 posts we analysed are remote, but many limit applicants to one country, and 25 are open only to people in the United States. For other roles, see all <a href="https://www.qajobboard.com/s/remote-jobs">remote QA jobs</a>.</p>
+
+<h2>Methodology</h2>
+
+<p>The market total comes from our insights snapshot of 29 December 2026, which covers 1,305 open QA jobs. The other figures come from the job feed of the same day: posts in the QA Lead, Test Lead and Test Manager categories, after we removed a duplicate, pharmaceutical quality roles and a few posts that were not about software testing. We searched descriptions by keyword, so a mention can be a requirement or a nice-to-have, and posts in other languages may be undercounted. Years of experience and AI use were read by hand. The questions are our own and are not taken from any company's interview.</p>
+
+<p>Hiring QA engineers? <a href="https://www.qajobboard.com/pricing">Post a QA job</a> and reach testers who are looking now.</p>

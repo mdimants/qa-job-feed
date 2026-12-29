@@ -1,0 +1,16 @@
+63% of QA lead and test manager job posts still say "hands-on".
+
+We read 56 current posts for QA leads, test leads and test managers to see what their interviews are likely to cover.
+
+- Test strategy appears in 52% of them, twice the share across all QA posts.
+- 45% ask for mentoring or coaching.
+- 12 of the 56 name escaped defects or defect leakage, so have that metric ready.
+- The median minimum is 6 years of experience, and 3 years of leadership where a post asks for it.
+
+The article has 14 interview questions built around those requirements, with answers you can adapt.
+
+What is the best question you have been asked in a QA lead interview?
+
+Full article: https://www.qajobboard.com/blog/qa-lead-interview-questions-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #QALead
