@@ -129,5 +129,5 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 - [x] QA Lead and Test Manager Interview Questions — intervijas (→ /s/qa-lead-jobs) — 2026-12-29, /blog/qa-lead-interview-questions-2026 (pirmā kārta, 14:54 palaišana; prioritāšu saraksts izsmelts; otrdienas karjeras/intervijas ritms; 56 vadības lomas no 29.12. jobs.xml pēc farmācijas QA, dublikāta un neatbilstošu ierakstu izslēgšanas; push caur HTTPS ar gh)
 - [x] Python for QA Engineers: What Job Posts Ask For — rīki (→ /jobs?q=python) — 2026-12-29, /blog/python-for-qa-engineers-2026
 - [x] Appium and Mobile Automation Skills in QA Job Posts — rīki (→ /jobs?q=appium) — 2026-12-30, /blog/appium-skills-for-qa-engineers-2026 (pirmā kārta, 14:48 palaišana; trešdienas rīku ritms; 92 Appium sludinājumi no 1 208 aprakstiem 30.12. jobs.xml; prasmju leņķis, lai nedublētu mobile-qa-jobs-2026)
-- [ ] Remote QA Jobs and Time Zones: Which Overlap Do Employers Want? — remote (→ /s/remote-jobs)
+- [x] Remote QA Jobs and Time Zones: Which Overlap Do Employers Want? — remote (→ /s/remote-jobs) — 2026-12-30, /blog/remote-qa-jobs-time-zones-2026 (otrā kārta, 18:19 palaišana; prioritāšu saraksts un rīku tēmas izsmeltas; 101 no 1154 attālinātajiem darbiem ar laika zonu, šķiroti ar roku)
 - [x] Do QA Jobs Require a Degree? — karjera — 2026-12-28, /blog/do-qa-jobs-require-a-degree-2026
