@@ -1,0 +1,16 @@
+Appium is named in 92 of the QA job posts we checked. 50 of them never mention iOS or Android.
+
+We read every sentence about Appium in our December job feed to see what employers want from it.
+
+- In 77 of the 92 posts, Appium appears exactly once, usually in a list of accepted tools.
+- 75% of these posts also name Selenium, and 53% name Playwright.
+- Java is the most common language next to Appium, ahead of JavaScript and Python.
+- None of the 92 posts has Appium in the job title, so search the full text.
+
+If you are strong in Selenium or Playwright, many of these jobs are open to you even without years of mobile work.
+
+Do you use Appium at work, or has your team moved to another mobile tool?
+
+Full article: https://www.qajobboard.com/blog/appium-skills-for-qa-engineers-2026
+
+#QA #SoftwareTesting #SDET #TestAutomation #Appium

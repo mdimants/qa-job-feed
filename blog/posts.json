@@ -853,5 +853,14 @@
   "meta_description": "290 Python QA job posts analyzed: roles, pytest and other libraries, CI/CD and API skills, salaries, and a four-step plan for testers new to Python.",
   "published": "2026-12-29",
   "jb_id": 3816
+ },
+ {
+  "slug": "appium-skills-for-qa-engineers-2026",
+  "title": "Appium Skills for QA Engineers: What Job Posts Ask For (2026)",
+  "excerpt": "Appium is named in 7.6% of QA job posts, usually as one tool in a list. See which skills and languages come with it, how much you need to know and how to learn it.",
+  "tags": "appium, mobile testing, test automation, qa skills",
+  "meta_title": "Appium Skills for QA Engineers: What Jobs Ask For",
+  "meta_description": "92 Appium job posts analyzed: roles, languages, Selenium, CI/CD and API skills, pay, experience, and a practical plan to learn Appium in 2026.",
+  "published": "2026-12-30"
  }
 ]
