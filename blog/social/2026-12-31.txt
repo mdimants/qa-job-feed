@@ -1,0 +1,16 @@
+20 of 30 manual QA job posts never say whether the job includes automation. Only one says outright that it doesn't.
+
+We read the manual testing roles in our feed to see what employers ask for:
+
+- 60% mention APIs and 43% mention Postman, so "manual" does not mean "non-technical".
+- The median experience requirement is 3.5 years. None of the 30 has a junior title.
+- Only 3 of the 30 show pay.
+- Only 2 describe their hiring steps, and both include an exercise.
+
+The article also has a one-hour practical test you can adapt: explore a feature with planted bugs, report the worst one, then decide what blocks the release.
+
+What is the best practical task you have been given in a QA interview?
+
+Full article: https://www.qajobboard.com/blog/how-to-hire-a-manual-qa-tester-2026
+
+#QA #SoftwareTesting #ManualTesting #TestAutomation #Hiring

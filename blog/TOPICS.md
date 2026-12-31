@@ -121,7 +121,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 
 ## Jaunas tēmas (pievienotas 2026-12-25; darba devēju tēmas bija izsmeltas)
 - [x] QA Job Titles: Which One Should You Put in Your Job Post? — darba devējiem, ar /pricing — 2026-12-27, /blog/qa-job-titles-2026 (sākta 25.12. trešajā kārtā (piektdienas darba devēju ritms), pārtraukta, publicēta 27.12. kā pirmā; 1 249 nosaukumi un 1 059 angļu apraksti no 25.12. jobs.xml)
-- [ ] How to Hire a Manual QA Tester: Skills, Pay and a Practical Test — darba devējiem, ar /pricing
+- [x] How to Hire a Manual QA Tester: Skills, Pay and a Practical Test — darba devējiem, ar /pricing — 2026-12-31, /blog/how-to-hire-a-manual-qa-tester-2026 (pirmā kārta, 13:52 palaišana; prioritāšu saraksts un remote tēmas izsmeltas; 30 manuālās testēšanas sludinājumi no 31.12. jobs.xml)
 - [ ] How to Hire a Performance Test Engineer — darba devējiem, ar /pricing
 - [ ] What Benefits Do QA Job Posts Offer? — darba devējiem, ar /pricing
 - [x] How Many Years of Experience Should a QA Job Ask For? — darba devējiem, ar /pricing — 2026-12-28, /blog/qa-years-of-experience-2026 (pirmā kārta; prioritāšu saraksts izsmelts; pirmdienas tirgus datu ritms; 729 programmatūras QA apraksti no 28.12. jobs.xml, 528 ar gadu skaitu)
