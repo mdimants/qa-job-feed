@@ -1,0 +1,16 @@
+154 QA job posts in our feed ask for a load testing tool. Only 18 of them are dedicated performance roles.
+
+So most teams don't hire a specialist. For those that do, we read the 20 dedicated performance testing posts to see what employers ask for:
+
+- 75% mention finding bottlenecks, against 5% of QA posts overall.
+- 55% name a monitoring or observability tool. Across all QA posts it is 8%.
+- The median experience requirement is five years.
+- None of the 20 describes a practical exercise.
+
+The article has an exercise you can adapt: model the load for a shop, then read a results table where throughput stops growing while the servers are less than half busy.
+
+What would you check first if throughput went flat and CPU stayed at 46%?
+
+Full article: https://www.qajobboard.com/blog/how-to-hire-a-performance-test-engineer-2027
+
+#QA #SoftwareTesting #PerformanceTesting #SDET #TestAutomation
