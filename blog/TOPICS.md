@@ -134,7 +134,7 @@ Katrs raksts atbild uz meklējumu „<loma/rīks/valsts> jobs” un ved uz attie
 
 ## Jaunas tēmas (pievienotas 2027-01-01; visas iepriekšējās tēmas izsmeltas, <15 darbu vai dublētu esošos)
 - [x] QA Jobs with Visa Sponsorship — tirgus/remote (→ /s/remote-jobs, /s/germany-jobs, /s/netherlands-jobs) — 2027-01-01, /blog/qa-jobs-with-visa-sponsorship-2027 (otrā kārta, 13:04 palaišana; prioritāšu saraksts izsmelts; 111 sludinājumi ar vīzu/pilsonības noteikumiem no 1 191 apraksta 1.01. jobs.xml, šķiroti ar roku; 9 vīzas piedāvājumi no 1 000 jaunākajiem jobs.json; push caur HTTPS ar gh)
-- [ ] QA Jobs That Need a Security Clearance: Public Trust, Secret and Pay — tirgus (→ /s/united-states-jobs; ~105 sludinājumi)
+- [x] QA Jobs That Need a Security Clearance: Public Trust, Secret and Pay — tirgus (→ /s/united-states-jobs; ~105 sludinājumi) — 2027-01-01, /blog/qa-jobs-security-clearance-2027 (trešā kārta; prioritāšu saraksts izsmelts)
 - [ ] AI Tools in QA Job Posts: Copilot, Claude and Cursor Skills — rīki (~260 sludinājumi; nedublēt ai-testing-jobs-2026)
 - [ ] TypeScript for QA Engineers: What Job Posts Ask For — rīki (~160 sludinājumi)
 - [ ] Java for Test Automation: What Job Posts Ask For — rīki (~225 sludinājumi)
