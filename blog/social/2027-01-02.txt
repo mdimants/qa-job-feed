@@ -1,0 +1,16 @@
+Only 100 new QA jobs were posted in the last week of 2026. The week before, it was 264.
+
+The jobs already open mostly stayed open, though. Here is where the QA market stands on 2 January:
+
+- 1,307 open QA jobs from 831 companies, down 3% in a week.
+- The median advertised salary is still $112,000. For senior roles it is $125,000.
+- Senior QA Engineer jobs rose from 140 to 145 while the board as a whole got smaller.
+- Selenium (27.3%) and Playwright (23.4%) lead the tools. AI and LLM testing is now in 14% of job descriptions.
+
+The article also has ten jobs published since 26 December, seven of them with a salary range.
+
+Are you planning to change jobs this year, or staying where you are?
+
+Full article: https://www.qajobboard.com/blog/qa-jobs-weekly-2027-01-02
+
+#QA #SoftwareTesting #SDET #TestAutomation #QAJobs
